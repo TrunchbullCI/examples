@@ -8,5 +8,6 @@ export default {
     transformer: "../transformers/index.ts",
     sources: { documents: "../data/documents.jsonl" },
   },
-  evaluate: { kind: "container", grader: "parsebench" },
+  // The grader scores LlamaParse results on this variant only.
+  evaluate: { kind: "container", grader: "parsebench", documentParsers: true },
 }
