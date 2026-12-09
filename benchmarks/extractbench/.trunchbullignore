@@ -1,0 +1,5 @@
+# Dataset files: stored as protected Trunchbull objects in R2; Git holds only
+# pointers. The source PDFs (attachments) and the upstream reference sidecars
+# baked into the grader image.
+documents/
+grader/references/

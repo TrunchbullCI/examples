@@ -1,0 +1,2927 @@
+{
+ "long.dd1155-schedule-continuation-0011": {
+  "split": "long",
+  "stem": "dd1155_schedule_continuation_0011",
+  "pdfSha256": "92bf85531f4d525a50421f81a009b63d80987a36e7cd3481d5778f79a5d78ab5",
+  "reference": "references/long/dd1155-schedule-continuation-0011.test.json.gz",
+  "referenceSha256": "069c1f21f90237e25b46502562918ff85509eaa1c42ab9a72371497a5d18912e",
+  "referenceUncompressedSha256": "a87cbb7870527f250ea36b85e5d8660fd1853f28ed5124ee9b7e9b91a9b27534",
+  "referenceUncompressedBytes": 60703
+ },
+ "long.gov-clin-schedule-0005": {
+  "split": "long",
+  "stem": "gov_clin_schedule_0005",
+  "pdfSha256": "e0d7577e5d87907c281c0388ac96cdb00e7e794bb344af0693f358bbd1a77943",
+  "reference": "references/long/gov-clin-schedule-0005.test.json.gz",
+  "referenceSha256": "81c1fa3bfb9a093f2caeecf4652458ec0a0cb65068b648bf66ae81b0ca4f6770",
+  "referenceUncompressedSha256": "83a93f4fce9c321a58114fa28342cd7b25a4b8963566c410712f69c1cc65833c",
+  "referenceUncompressedBytes": 68753
+ },
+ "long.gov-clin-schedule-0031": {
+  "split": "long",
+  "stem": "gov_clin_schedule_0031",
+  "pdfSha256": "80c12ae1c911f821c90ce459081fd3d51305e89c77bc124e45e701869eab81f3",
+  "reference": "references/long/gov-clin-schedule-0031.test.json.gz",
+  "referenceSha256": "42877d3f6d244bd616bb17060cf399074c586e80f5add880adcddb23b4ace979",
+  "referenceUncompressedSha256": "4d926c3fee1d0e88808c453236c367a4eee970c8dfa6351f17303861067ea056",
+  "referenceUncompressedBytes": 113549
+ },
+ "long.real-credit-strategies-full": {
+  "split": "long",
+  "stem": "real_credit_strategies_full",
+  "pdfSha256": "c5cd96b35269c4d95cf5acbd56de1adebe22f2549b76188cab2fbdc3a156d853",
+  "reference": "references/long/real-credit-strategies-full.test.json.gz",
+  "referenceSha256": "01d3ce28c1cd19c5732ebde7a92f34a50cad47b69c64deba383eab1b964877d2",
+  "referenceUncompressedSha256": "c114be16ad36d6cbe70da4838cf885a1724723b8a6f169c38367e0aaebf7d7d8",
+  "referenceUncompressedBytes": 2301507
+ },
+ "long.real-freer-register-full": {
+  "split": "long",
+  "stem": "real_freer_register_full",
+  "pdfSha256": "4fc4c47e19fcaa9820f655294b824a29e51ebd66888afc9f3f04b4d4961d96ff",
+  "reference": "references/long/real-freer-register-full.test.json.gz",
+  "referenceSha256": "a8eeeccf3bf4976ceeb2e0799c45f0589b934ccd1363b60b59227dcfe2283f5c",
+  "referenceUncompressedSha256": "f71b109636a7d2edaf4db9ce57fb4d0263c51d6152f2df58bec464baca1ee25e",
+  "referenceUncompressedBytes": 8768973
+ },
+ "long.real-ftx-full": {
+  "split": "long",
+  "stem": "real_ftx_full",
+  "pdfSha256": "2c64aea406e2f7117036e7db73201299bd6317f58627fbc120333afa5984cb34",
+  "reference": "references/long/real-ftx-full.test.json.gz",
+  "referenceSha256": "6d1681a06970bd66f7e71b448cb0c7c6cb39e691e86ed277f227e234f07f4eb5",
+  "referenceUncompressedSha256": "c523d443bb2d268ab640fd0bc4ffe990fc880bfd660df4828005719132340b01",
+  "referenceUncompressedBytes": 12765627
+ },
+ "long.real-ishares-iboxx-bond-etfs": {
+  "split": "long",
+  "stem": "real_ishares_iboxx_bond_etfs",
+  "pdfSha256": "2a27528bdaab0fc6df7b4491bc10fd251ceead769a6fefa70384662d90b29320",
+  "reference": "references/long/real-ishares-iboxx-bond-etfs.test.json.gz",
+  "referenceSha256": "8fac9fd74caae9d4132f1b8a51febe7b8c2c22d784b36fc3be201294e0595215",
+  "referenceUncompressedSha256": "c1ddfcd2706362528ab563b0ffa3b622fda630ee26f6883d8510ea7947df55d9",
+  "referenceUncompressedBytes": 12638820
+ },
+ "long.real-ofac-ssi-full": {
+  "split": "long",
+  "stem": "real_ofac_ssi_full",
+  "pdfSha256": "6fca7572691d172cb907f081c5bb3bb32bc99b64d20b8c9902af50ab1958e734",
+  "reference": "references/long/real-ofac-ssi-full.test.json.gz",
+  "referenceSha256": "cb847d717c52b5de91ef9bfa915beb6945b9ce77b0d169ae144147d2b8c611e4",
+  "referenceUncompressedSha256": "e943369beb0875e95347717f9bfb941c9ce58b0b5651f08dc231b683ea461b26",
+  "referenceUncompressedBytes": 19703531
+ },
+ "long.real-sm0801-ae-full": {
+  "split": "long",
+  "stem": "real_sm0801_ae_full",
+  "pdfSha256": "f311999a7b1c9f36ecf80a1328fbc5dbd81a22f93b42983807899635b453a5c4",
+  "reference": "references/long/real-sm0801-ae-full.test.json.gz",
+  "referenceSha256": "0f53881a420d4ca15260bf6b1f1631baba298171caf6587a7fa0c752bceb7688",
+  "referenceUncompressedSha256": "137bd4830ed3e8e2d6c5874fa5c69680d21d2063827defa87bd31d5fae652488",
+  "referenceUncompressedBytes": 2969446
+ },
+ "long.real-sm0801-eco-full": {
+  "split": "long",
+  "stem": "real_sm0801_eco_full",
+  "pdfSha256": "e21e6eeb75d5aa1ce519c636de319e20445980e7a1ef28b7aa897d004af89030",
+  "reference": "references/long/real-sm0801-eco-full.test.json.gz",
+  "referenceSha256": "ab4878fac77b8b74ca9b4a74515c72d07612d1a42668c92d3402e77a43b8611a",
+  "referenceUncompressedSha256": "77d9fc491a3c573b1bcce0941fe1118e99e1098ad0e8afa1d4c3ad2cdc3cdcac",
+  "referenceUncompressedBytes": 1834481
+ },
+ "long.sec-13f-0026-brown-brothers-harriman": {
+  "split": "long",
+  "stem": "sec_13f_0026_brown_brothers_harriman",
+  "pdfSha256": "4787d70ca373866d0e595f923c9305d0759e63f7dd7128e070b78efbf3632283",
+  "reference": "references/long/sec-13f-0026-brown-brothers-harriman.test.json.gz",
+  "referenceSha256": "a2d8accd62696afc9775f4b91ddd7f8b435b38491ab18fe7896a3ef6290fcf85",
+  "referenceUncompressedSha256": "24134c18fa36b607ec8954b63312bf85c87f68636fcbf5218f3e818f4a0c31c8",
+  "referenceUncompressedBytes": 7250103
+ },
+ "long.sf1449-supplies-services-0042": {
+  "split": "long",
+  "stem": "sf1449_supplies_services_0042",
+  "pdfSha256": "5b08e5f3b7feae39f547e5afad3b4d4b9f77e9a20f432f24e37338d2777ff55a",
+  "reference": "references/long/sf1449-supplies-services-0042.test.json.gz",
+  "referenceSha256": "f0cb34dc7df199d1c86a444d31e9ef77149731c5e486fbb2edf4250d71a1af2b",
+  "referenceUncompressedSha256": "13b91d9dcb2b899e6c9ef72b5e4162ac87a70f2f1292b2a65c3d55c22eb15527",
+  "referenceUncompressedBytes": 65688
+ },
+ "long.sf1449-supplies-services-0059": {
+  "split": "long",
+  "stem": "sf1449_supplies_services_0059",
+  "pdfSha256": "8b4089e97851f6eb117c8c139229981a9a0f4c49c331ad61a3419f2e4ad47077",
+  "reference": "references/long/sf1449-supplies-services-0059.test.json.gz",
+  "referenceSha256": "4976822d2745c80a5c068f1f0721070d3939149c2a2175af8e12f5075e629ee8",
+  "referenceUncompressedSha256": "3a4c23084409fb5617ce00fac74f741d114b5315e984ae42203baae59ea7a9f6",
+  "referenceUncompressedBytes": 302526
+ },
+ "medium.13f-leonteq-securities-2025q4": {
+  "split": "medium",
+  "stem": "13f__leonteq_securities_2025q4",
+  "pdfSha256": "b487caf81b720fe913d37e3d83032af6b29d48495fea55826e6289916db77bc7",
+  "reference": "references/medium/13f-leonteq-securities-2025q4.test.json.gz",
+  "referenceSha256": "8b146f50511d78f399cf6df258f1ebb2c396e1909d8ec0a2401bdb1a21bae097",
+  "referenceUncompressedSha256": "cf6c13f2b78715355a033250ca6ab75527bb197105288a2302a03fb16c9459be",
+  "referenceUncompressedBytes": 5085154
+ },
+ "medium.13f-nalls-sherbakoff-2025q4": {
+  "split": "medium",
+  "stem": "13f__nalls_sherbakoff_2025q4",
+  "pdfSha256": "7fa98ffef906379db4b11fce751b053f830d8f1348641a40eb84ca00a14b0ac2",
+  "reference": "references/medium/13f-nalls-sherbakoff-2025q4.test.json.gz",
+  "referenceSha256": "7935a0b4bcc926b38a94d45154dcba563334d9b48de350090d605d8e2b35698e",
+  "referenceUncompressedSha256": "340b21816cd2c328fcc517deb6f0414c1fd0360d2cf77c8e026d60d4ac73ead7",
+  "referenceUncompressedBytes": 1794194
+ },
+ "medium.1g1pc5sb6e7111015-professional-valuation": {
+  "split": "medium",
+  "stem": "1G1PC5SB6E7111015_professional_valuation",
+  "pdfSha256": "305094d37586c8151d0531d1a2e5633ccdb88a8e7a6296fb7a999974fa26d313",
+  "reference": "references/medium/1g1pc5sb6e7111015-professional-valuation.test.json.gz",
+  "referenceSha256": "7f5e4889de6fe773bcbe2e7bc2c3cdfa14c23694032482698c6f495b99bbc7d5",
+  "referenceUncompressedSha256": "f278e93aeaf10aa270bd64c34b65c94febb23df217468c761dcca0ae2c252e2e",
+  "referenceUncompressedBytes": 162275
+ },
+ "medium.1g1pc5sb6e7111015-professional-valuation-corrupted": {
+  "split": "medium",
+  "stem": "1G1PC5SB6E7111015_professional_valuation_corrupted",
+  "pdfSha256": "4416e5d78772421e8042b6a2af9d0a9b0bc13dc6e8d738522b51ace4573efff8",
+  "reference": "references/medium/1g1pc5sb6e7111015-professional-valuation-corrupted.test.json.gz",
+  "referenceSha256": "be5edb447b1ac961dbec403c7289d54b1d82e8f004d1886eb23f8f07049ee00d",
+  "referenceUncompressedSha256": "05cf5a91f962c9995025f5f168fd1d28d6af84ac336fb8b1365b69d637496d9e",
+  "referenceUncompressedBytes": 145469
+ },
+ "medium.baker-hughes-earnings-deck-q4fy25": {
+  "split": "medium",
+  "stem": "baker_hughes_earnings_deck_q4fy25",
+  "pdfSha256": "0aacb98fdb9ee986940f4b1c348f403acfaa42d32621a22909c6f3abb0f75f8f",
+  "reference": "references/medium/baker-hughes-earnings-deck-q4fy25.test.json.gz",
+  "referenceSha256": "f01f192c5ea82cdc3712e0d21110eeff8cc333866667c121d509d2e0c15030f7",
+  "referenceUncompressedSha256": "a73a2f7c29ccc0dfff049a9ec2326f6bd64042c55ef735de5457995ac7b20faa",
+  "referenceUncompressedBytes": 23246
+ },
+ "medium.byline-bancorp-investor-deck-q2-2023": {
+  "split": "medium",
+  "stem": "byline_bancorp_investor_deck_q2_2023",
+  "pdfSha256": "7394b1341151868ef58567bef073f2892bd4ee23b81a17e47c883039e90174a7",
+  "reference": "references/medium/byline-bancorp-investor-deck-q2-2023.test.json.gz",
+  "referenceSha256": "302a13caa47b4ba22741bb5f23a96b59cf42f7130acaea815cc76336d1532a52",
+  "referenceUncompressedSha256": "b8692807ad02fe624d1b456caf6225427d3026c9f879a410eb62e5f9fd39f61b",
+  "referenceUncompressedBytes": 17423
+ },
+ "medium.ccc-online-0003-geico-ford-crown-victoria": {
+  "split": "medium",
+  "stem": "ccc_online_0003_geico_ford_crown_victoria",
+  "pdfSha256": "faab69cdc88b7e6a29bf1187e9acdcf5cd9fe92e5ec9c32cad42964e28f89f76",
+  "reference": "references/medium/ccc-online-0003-geico-ford-crown-victoria.test.json.gz",
+  "referenceSha256": "ee9d94b75996bcc74cdff78ec7bd49f78dd96bddfcb02a8c10eae62d5b62b217",
+  "referenceUncompressedSha256": "7462ebbb40a433476c8b4f65119bf495df62e007e4e5352466527efeaf883891",
+  "referenceUncompressedBytes": 154339
+ },
+ "medium.ccc-online-0003-geico-ford-crown-victoria-corrupted": {
+  "split": "medium",
+  "stem": "ccc_online_0003_geico_ford_crown_victoria_corrupted",
+  "pdfSha256": "b28a47cf6428c746fd585cb13c9b6efd29c9ac23c29d356412e13751634c6f6a",
+  "reference": "references/medium/ccc-online-0003-geico-ford-crown-victoria-corrupted.test.json.gz",
+  "referenceSha256": "6c2f933d79e593cfe38706eb8ab2da7c8cfc7bdf5cb980a2e3c8981237e1c0da",
+  "referenceUncompressedSha256": "4efbb109b9cb82cdcaaf8045b2d8839fa84e5bb87230900521d22c05b73eb4f4",
+  "referenceUncompressedBytes": 126852
+ },
+ "medium.ccc-online-0004-liberty-dodge-journey": {
+  "split": "medium",
+  "stem": "ccc_online_0004_liberty_dodge_journey",
+  "pdfSha256": "faf1f8ab9ca0f80d6244c2ed780027963f65e7fa6b26091e8fda3637677e1f85",
+  "reference": "references/medium/ccc-online-0004-liberty-dodge-journey.test.json.gz",
+  "referenceSha256": "462ee9e7a51d5e6d26fe1d7a27423c2e46556bd0a016443299f508afdf7a8f3e",
+  "referenceUncompressedSha256": "72d1c0050ea0dd83789188e79a9613a1866c19d68bbe1a2e44f12374a1b13c96",
+  "referenceUncompressedBytes": 103702
+ },
+ "medium.ccc-online-0004-liberty-dodge-journey-corrupted": {
+  "split": "medium",
+  "stem": "ccc_online_0004_liberty_dodge_journey_corrupted",
+  "pdfSha256": "4a5801ed3bc9662d5d191eb2f9f5b45aa8cadb1be66b7feafcbdbf2d02696dc3",
+  "reference": "references/medium/ccc-online-0004-liberty-dodge-journey-corrupted.test.json.gz",
+  "referenceSha256": "def969dc6e019d26fc2a9bfb3f759b61404100d563caf80af1747f8d6babdc50",
+  "referenceUncompressedSha256": "beb071745e4aabfde9170caf785c172db4a4213dd1ee9542206a7c786bb5160c",
+  "referenceUncompressedBytes": 85989
+ },
+ "medium.ccc-online-0008-state-farm-genesis-gv80": {
+  "split": "medium",
+  "stem": "ccc_online_0008_state_farm_genesis_gv80",
+  "pdfSha256": "6c68ae0a2445cb05ad0635c5790f405335685e49f66d118845b79e30f26a11cc",
+  "reference": "references/medium/ccc-online-0008-state-farm-genesis-gv80.test.json.gz",
+  "referenceSha256": "3453b8c129562d73ca769442b1aa841bd820a651c4a140232a52eacff202508a",
+  "referenceUncompressedSha256": "c78af7163c9b49118ee7f6d4e5b491e6161dc74847036c045709ca84e358158e",
+  "referenceUncompressedBytes": 125290
+ },
+ "medium.ccc-online-0008-state-farm-genesis-gv80-corrupted": {
+  "split": "medium",
+  "stem": "ccc_online_0008_state_farm_genesis_gv80_corrupted",
+  "pdfSha256": "54d7841cf1ea9d8b9623e13e944b5bf96e673f186340f7076ba10b237ec6cbe7",
+  "reference": "references/medium/ccc-online-0008-state-farm-genesis-gv80-corrupted.test.json.gz",
+  "referenceSha256": "6e01a2e4bfbfc3c0e24140098447186b54e455844d4bdd836d1a5ff1905efab6",
+  "referenceUncompressedSha256": "1309551ac821205762e07ff50eca68696d3021130ce869c017aebd31b9979bf2",
+  "referenceUncompressedBytes": 112904
+ },
+ "medium.ccc-online-0009-travelers-ford-f150": {
+  "split": "medium",
+  "stem": "ccc_online_0009_travelers_ford_f150",
+  "pdfSha256": "dc06b6f9c119d17866a9b1dbe076129c67189fe6e379ef699f693c84ee6a62fa",
+  "reference": "references/medium/ccc-online-0009-travelers-ford-f150.test.json.gz",
+  "referenceSha256": "5aaed454189774c395a62096da5c753b7429f5bc67d739bb12a0b7cfd71dde6c",
+  "referenceUncompressedSha256": "3603526553dce8f057bf9773c23989632f8344f359a519d9953b799f9a37b4f3",
+  "referenceUncompressedBytes": 97882
+ },
+ "medium.ccc-online-0009-travelers-ford-f150-corrupted": {
+  "split": "medium",
+  "stem": "ccc_online_0009_travelers_ford_f150_corrupted",
+  "pdfSha256": "175ab8d4a9db2d9692ad64e705cbad3fdbdf54520754114c06d6dad381bac190",
+  "reference": "references/medium/ccc-online-0009-travelers-ford-f150-corrupted.test.json.gz",
+  "referenceSha256": "234a0a4718ab49e4a17ef5ce63899322e8f27b6a8141061f6d4433d46f4debb1",
+  "referenceUncompressedSha256": "ae46487fca2bbe183b58a0a1b49a4c3ec6087f672be1af2ef19fe86351c8ffb4",
+  "referenceUncompressedBytes": 77676
+ },
+ "medium.ccc-online-0010-travelers-ford-explorer": {
+  "split": "medium",
+  "stem": "ccc_online_0010_travelers_ford_explorer",
+  "pdfSha256": "74cb8231323c04a3c201790106fd5103816e51772614f6c05b7bb62faaee78c6",
+  "reference": "references/medium/ccc-online-0010-travelers-ford-explorer.test.json.gz",
+  "referenceSha256": "de774d322ba6fcfdec7a9412d28b7278e722b9207e17b4dd4864c9579341c3b5",
+  "referenceUncompressedSha256": "b790d7a1bac1fafd6202fcc28093379e94a71d5c2e138b45b50d1666e1f3edad",
+  "referenceUncompressedBytes": 116379
+ },
+ "medium.ccc-online-0010-travelers-ford-explorer-corrupted": {
+  "split": "medium",
+  "stem": "ccc_online_0010_travelers_ford_explorer_corrupted",
+  "pdfSha256": "e3d2b6bdc676a93e595efc0574fabcf0369ceb99df3b505150f7b31de5b04aed",
+  "reference": "references/medium/ccc-online-0010-travelers-ford-explorer-corrupted.test.json.gz",
+  "referenceSha256": "66ddb24279e9cf53c7ca1b5719d358b4da7e04f41e352624f66f62b0d6e4723c",
+  "referenceUncompressedSha256": "edff0529642c4bcf28f88cc42f9fa672f82be398292a1d3bcb4d85a54a9d4d19",
+  "referenceUncompressedBytes": 93886
+ },
+ "medium.ccc-online-0011-infinity-toyota-tacoma": {
+  "split": "medium",
+  "stem": "ccc_online_0011_infinity_toyota_tacoma",
+  "pdfSha256": "2b463d63b44afc3ab3ec5ff88d3b5d281bfe16a7c0c3308d3f2f13c60bbd2553",
+  "reference": "references/medium/ccc-online-0011-infinity-toyota-tacoma.test.json.gz",
+  "referenceSha256": "98269eb3e358f102832e55451e61e8eae8f0db5b6864ce77efd8c8ddb5c307f0",
+  "referenceUncompressedSha256": "f5bda4da7bcb46df40649478096188e7307983ab295a4b4a9bb06d917b916ca6",
+  "referenceUncompressedBytes": 126615
+ },
+ "medium.ccc-online-0011-infinity-toyota-tacoma-corrupted": {
+  "split": "medium",
+  "stem": "ccc_online_0011_infinity_toyota_tacoma_corrupted",
+  "pdfSha256": "c08c2db6e7b02d783466db7d641044304eb52b5b9b9612a689862911b80a0c54",
+  "reference": "references/medium/ccc-online-0011-infinity-toyota-tacoma-corrupted.test.json.gz",
+  "referenceSha256": "e4f9c490b82d59dcb6f459d5fd895fdba6aeb3dde99e9977ef7d9ba671ca8ad5",
+  "referenceUncompressedSha256": "0c574e29503c411c6116bf0df47283e417970d60cd180582c0ad661c576ff683",
+  "referenceUncompressedBytes": 99991
+ },
+ "medium.ccc-online-0012-chubb-dodge-durango": {
+  "split": "medium",
+  "stem": "ccc_online_0012_chubb_dodge_durango",
+  "pdfSha256": "5259794a6182766ccd17ea16a34c25681b7e33154397b6b6fb8c120de10ca2e6",
+  "reference": "references/medium/ccc-online-0012-chubb-dodge-durango.test.json.gz",
+  "referenceSha256": "6c761fb632d83b5639ef891500229609e9b5613da2c682548dd76b2d8ea8291b",
+  "referenceUncompressedSha256": "310fe3a028b5de4f1bf3a4f1af69d9e472b39879fc274e530f1315af187bcdc6",
+  "referenceUncompressedBytes": 79631
+ },
+ "medium.ccc-online-0012-chubb-dodge-durango-corrupted": {
+  "split": "medium",
+  "stem": "ccc_online_0012_chubb_dodge_durango_corrupted",
+  "pdfSha256": "3b36e3cc0c65b1bfa82bc668ac92ea4c7b0bd40fb42640cd155af4877157cba1",
+  "reference": "references/medium/ccc-online-0012-chubb-dodge-durango-corrupted.test.json.gz",
+  "referenceSha256": "28aca50562565115aad3b72935635a71b8eb64b7c78f104d15c9f94b1eb1b100",
+  "referenceUncompressedSha256": "28b40008304d4afe83f0c9ffb6bc74b2ff5a7ed533510e105a05dde77f3fc5dd",
+  "referenceUncompressedBytes": 67128
+ },
+ "medium.coreweave-earnings-deck-q4fy25": {
+  "split": "medium",
+  "stem": "coreweave_earnings_deck_q4fy25",
+  "pdfSha256": "58e636235b7cbcb6c55974c50db4a9160da73b553f0bcd185b7de36af02374bb",
+  "reference": "references/medium/coreweave-earnings-deck-q4fy25.test.json.gz",
+  "referenceSha256": "80c1e82b24aa5daf286ad23c54db1420d4e9b2fa783314224c5a7ae076e4ab78",
+  "referenceUncompressedSha256": "dfef6bcceb4719b595f22f7f83d9ebf35201fbbb90e675eb071d8fd8d4e2e648",
+  "referenceUncompressedBytes": 20935
+ },
+ "medium.crh-results-deck-q4fy25": {
+  "split": "medium",
+  "stem": "crh_results_deck_q4fy25",
+  "pdfSha256": "c3157ce7a25922cdace180cba6a5facb34b195f1f5d727978412b6e30e8bdb46",
+  "reference": "references/medium/crh-results-deck-q4fy25.test.json.gz",
+  "referenceSha256": "654b3cc0e89ecabcd73b6e9dda9a6f65a3a0891fa63704e1503cff925c624b86",
+  "referenceUncompressedSha256": "81a3fc9fd72078486d9ebd9bd2b4e1d6322ec557efd9b70ef23119f66570be67",
+  "referenceUncompressedBytes": 20661
+ },
+ "medium.dd1155-schedule-continuation-0007": {
+  "split": "medium",
+  "stem": "dd1155_schedule_continuation_0007",
+  "pdfSha256": "f43cfcada8e437a17e56524a1a2b6a762a57b6eb94f9cd4a2d8bcd130aaa42ef",
+  "reference": "references/medium/dd1155-schedule-continuation-0007.test.json.gz",
+  "referenceSha256": "9d2d23708a4bec4c502d75150e907e21b9311e9eeeeb9a17a231ad05b5d6b4b2",
+  "referenceUncompressedSha256": "872fea5ec8239d099b35fa500110d6ed03de55dc91b9b4740eec7b8017c586ee",
+  "referenceUncompressedBytes": 23407
+ },
+ "medium.erie-county-2017-single-audit": {
+  "split": "medium",
+  "stem": "erie_county_2017_single_audit",
+  "pdfSha256": "e05d3adcc305a8a1431ba0576c347dd4a5aa4903ac93588e8b158c2d0168a89f",
+  "reference": "references/medium/erie-county-2017-single-audit.test.json.gz",
+  "referenceSha256": "b698b247568b65d1e96cc0fa98f2104c41e55fb94e1b44af9262b2ef2c39abd8",
+  "referenceUncompressedSha256": "d32fb84faac7158e5930d38ddc45581044603932dbb75eb01e860f440769da04",
+  "referenceUncompressedBytes": 642595
+ },
+ "medium.gov-clin-schedule-0033": {
+  "split": "medium",
+  "stem": "gov_clin_schedule_0033",
+  "pdfSha256": "86e1bfea8464ba4585bd213b8b93c5b3732b46fa2645d1bca79eb52ee37df8f8",
+  "reference": "references/medium/gov-clin-schedule-0033.test.json.gz",
+  "referenceSha256": "cc172d428107089cff63d59c828c152be4c6de18b569e818ddc16de575b263b7",
+  "referenceUncompressedSha256": "0dccdd7dca3936593440c04c974f4b90bc4054cb896e1d740a4b94b033dbf1a7",
+  "referenceUncompressedBytes": 57636
+ },
+ "medium.gov-clin-schedule-0035": {
+  "split": "medium",
+  "stem": "gov_clin_schedule_0035",
+  "pdfSha256": "2db73543b475a7d29be7953be981950ee50773ba33950e502cbe34e4c6e4bdba",
+  "reference": "references/medium/gov-clin-schedule-0035.test.json.gz",
+  "referenceSha256": "ac50aee1a66a1fa8e99bf4712098359768eecfb851f270464f026b1d72927976",
+  "referenceUncompressedSha256": "ca29cdc0840a86eb294a7af2f1efcfc55ae25089ec7f7ba43fa059a902ec80b3",
+  "referenceUncompressedBytes": 23917
+ },
+ "medium.gov-clin-schedule-0038": {
+  "split": "medium",
+  "stem": "gov_clin_schedule_0038",
+  "pdfSha256": "3a4d5806820aec63d5eec946b50dff6a1e8cf30546089d413042233047f0ae6f",
+  "reference": "references/medium/gov-clin-schedule-0038.test.json.gz",
+  "referenceSha256": "a0b8e1d18e955c07988b74beaba6098a03d17152c79d7faf52f8a9b711e92df4",
+  "referenceUncompressedSha256": "5dd01222db097af116962860612fab457e9ec60d31cc5a5e4756ab99721ff1da",
+  "referenceUncompressedBytes": 46217
+ },
+ "medium.gsa-mas-it-labor-0003": {
+  "split": "medium",
+  "stem": "gsa_mas_it_labor_0003",
+  "pdfSha256": "a18b601004bbddfda34d1064fc43d91b1273f5f3e590e20738cd113e5d068f3e",
+  "reference": "references/medium/gsa-mas-it-labor-0003.test.json.gz",
+  "referenceSha256": "e10a5d0d2bd668c6a3b6a12a0b84bb631b7c2af218f5f553d909fce920bb7dc6",
+  "referenceUncompressedSha256": "f30f9f1faee2f82b1cafbedfbd69f132288a78d94092c632f61238f137571ba0",
+  "referenceUncompressedBytes": 422285
+ },
+ "medium.gsa-mas-it-labor-0005": {
+  "split": "medium",
+  "stem": "gsa_mas_it_labor_0005",
+  "pdfSha256": "6fc4e04e54c79e2d03ad8f846a5b5510d942836ba9a5b47b0b55b1c7b9640a0e",
+  "reference": "references/medium/gsa-mas-it-labor-0005.test.json.gz",
+  "referenceSha256": "a98deebb4d08baef7c6513a712153024682bea633cd1fd82297269e9e1a1c2d1",
+  "referenceUncompressedSha256": "6a032daf6368436153d85608621b78ba5e4fe17b8bca70ab6a392371cb4d817b",
+  "referenceUncompressedBytes": 331698
+ },
+ "medium.gsa-mas-it-labor-0006": {
+  "split": "medium",
+  "stem": "gsa_mas_it_labor_0006",
+  "pdfSha256": "91328a91d0a34984bd29823ed313277f27ff952e25ebbe9cfd28ba9cc1542afa",
+  "reference": "references/medium/gsa-mas-it-labor-0006.test.json.gz",
+  "referenceSha256": "00e1267c307fba0b013fa40748656101b4d43bfdb4619f352d8827c50f73fc96",
+  "referenceUncompressedSha256": "c7f38b320aa6a1e6b328f7d28c463386c434f4491189d6381dc26058ef42ea52",
+  "referenceUncompressedBytes": 76543
+ },
+ "medium.gsa-mas-it-labor-0007": {
+  "split": "medium",
+  "stem": "gsa_mas_it_labor_0007",
+  "pdfSha256": "9ae2a372115a9503d0b6bb29cf45826727753eaae1ad1fd7e9bd62546f6e0e76",
+  "reference": "references/medium/gsa-mas-it-labor-0007.test.json.gz",
+  "referenceSha256": "e94398e897ad65432e6d168422af81f64a99ce43b7525ceefc04d22ed5f6417d",
+  "referenceUncompressedSha256": "d2f7557cfe211fc4fcb34000383748e1b544a4a27e9bcac010159ffeff45a6b8",
+  "referenceUncompressedBytes": 137821
+ },
+ "medium.gsa-mas-it-labor-0008": {
+  "split": "medium",
+  "stem": "gsa_mas_it_labor_0008",
+  "pdfSha256": "dca0441afd20b266e3e01d585cae1cded752c29eb7cfc6804ae62b70f379b806",
+  "reference": "references/medium/gsa-mas-it-labor-0008.test.json.gz",
+  "referenceSha256": "9ac0227c5e804113d4b6c9a2e9bafdf7e09f89a2f839c4827fa40942280c1b09",
+  "referenceUncompressedSha256": "1c75bdd9332465bbadf6c4dcf41caa2a7ec540868b4df3bc7574da290980cf1a",
+  "referenceUncompressedBytes": 217081
+ },
+ "medium.gsa-mas-it-labor-0010": {
+  "split": "medium",
+  "stem": "gsa_mas_it_labor_0010",
+  "pdfSha256": "f635fa705077b35a36859509c0094cf6a17f1bd6d29c830bced79183ddc3be58",
+  "reference": "references/medium/gsa-mas-it-labor-0010.test.json.gz",
+  "referenceSha256": "02cc9608e78b5545b68595fb6cca5c7bcb9210a7572c65e4c1ea7e913c345603",
+  "referenceUncompressedSha256": "1c2fdc08a26e3ce3f70dcd33bb14d36f73c8b7bd36d42906f7ac0c84f056c44d",
+  "referenceUncompressedBytes": 31768
+ },
+ "medium.gsa-mas-it-labor-0011": {
+  "split": "medium",
+  "stem": "gsa_mas_it_labor_0011",
+  "pdfSha256": "41d9185aa99a80e984ba399e73ebd32189de8c7f44e150e21ca929ebb4285a79",
+  "reference": "references/medium/gsa-mas-it-labor-0011.test.json.gz",
+  "referenceSha256": "e61dd09839ab495770b93a6d8feaa99e19aa6c04063b7acb96e199b9da5a401b",
+  "referenceUncompressedSha256": "524f954b6af547a5926ae92ed8a787f48b2eb6a4c4c7d434638d2340146a81e8",
+  "referenceUncompressedBytes": 508990
+ },
+ "medium.gsa-mas-it-labor-0014": {
+  "split": "medium",
+  "stem": "gsa_mas_it_labor_0014",
+  "pdfSha256": "f46d1046d04dd94ae84f21b06f89b58e7c31e702d3df9ccacb4e211cae1180b5",
+  "reference": "references/medium/gsa-mas-it-labor-0014.test.json.gz",
+  "referenceSha256": "5cf137d73ad89327c4cd3c5773ac303d2cc7fa254024dc744dc083af297cfa18",
+  "referenceUncompressedSha256": "e7cb566b7073261d7411e0403ee10e183a7c2c26604b249258a5c005ce47730d",
+  "referenceUncompressedBytes": 95761
+ },
+ "medium.gsa-mas-it-labor-0016": {
+  "split": "medium",
+  "stem": "gsa_mas_it_labor_0016",
+  "pdfSha256": "2fd00143fdf2eea21213ae8fd75af67b812137a2bc0d182420fb315b09297ae7",
+  "reference": "references/medium/gsa-mas-it-labor-0016.test.json.gz",
+  "referenceSha256": "6116d9a1bbd79d3c302a7c4c17dbe6a015b9cdbf31c947a95fe517f5ebae02a9",
+  "referenceUncompressedSha256": "da84275bf6c4ba4aeee74bcf7c585d1effb90d3915ecdf2a14d7924aa4415e2a",
+  "referenceUncompressedBytes": 191627
+ },
+ "medium.gsa-mas-it-labor-0018": {
+  "split": "medium",
+  "stem": "gsa_mas_it_labor_0018",
+  "pdfSha256": "fca78892b214f85f1efd378a1f2bb313b0c08109294e1e969a13feb67db502df",
+  "reference": "references/medium/gsa-mas-it-labor-0018.test.json.gz",
+  "referenceSha256": "7d1953643f745e6cc70db60f84d19a54ddd096238b3d90c3815b2814ccab1ce2",
+  "referenceUncompressedSha256": "7b7d426fa3526f636142e1be2e76a1a3308688f65bf48d1249dfa75ab1fb78ec",
+  "referenceUncompressedBytes": 342391
+ },
+ "medium.gsa-mas-it-labor-0019": {
+  "split": "medium",
+  "stem": "gsa_mas_it_labor_0019",
+  "pdfSha256": "42758886a5d1b12a16d5b4869b7e0091bba12e57a7c89ebe01e94eb7e79a7a08",
+  "reference": "references/medium/gsa-mas-it-labor-0019.test.json.gz",
+  "referenceSha256": "fccfef169525c5ad8cf6e30e2d977252533f795d4088a278386ddb4cce9f7e5c",
+  "referenceUncompressedSha256": "905624d0e118c63819336a63444a0185c9e78e2ae2dca64f511b78da396314b5",
+  "referenceUncompressedBytes": 471143
+ },
+ "medium.hpe-earnings-deck-q4fy25": {
+  "split": "medium",
+  "stem": "hpe_earnings_deck_q4fy25",
+  "pdfSha256": "1ba8fe2bfbb85b45968f5a286115758bb99f655ffd10b8916df6f5d48381117c",
+  "reference": "references/medium/hpe-earnings-deck-q4fy25.test.json.gz",
+  "referenceSha256": "b884fd477548b6c541e6780e71abb34b57655f34122a7e356da3108c13c4977b",
+  "referenceUncompressedSha256": "d0cdd57009591d1fb06486cc12dc82b03f07b981aeb49181c00c2f1d1bf7af23",
+  "referenceUncompressedBytes": 32594
+ },
+ "medium.jackson-college-2024-federal-awards-audit": {
+  "split": "medium",
+  "stem": "jackson_college_2024_federal_awards_audit",
+  "pdfSha256": "663dbcb067b8d54d0305352df3a8dabcecab40f1adae08e161e94688ed1758df",
+  "reference": "references/medium/jackson-college-2024-federal-awards-audit.test.json.gz",
+  "referenceSha256": "dbe6a60c0618b356abeaa34d3a8629687727efcadbee3e9a78cbd96cafe466ba",
+  "referenceUncompressedSha256": "bfc9dff6b4eb26c741980faa4f0b6d01467f18e60f05f9fb755b8825fb528662",
+  "referenceUncompressedBytes": 47022
+ },
+ "medium.nport-advisors-inner-circle-fund": {
+  "split": "medium",
+  "stem": "nport__advisors_inner_circle_fund",
+  "pdfSha256": "e45d67a8e8fb392d54b49d6f91bb339f552030bf58afc5d0c2b544b1a36d8027",
+  "reference": "references/medium/nport-advisors-inner-circle-fund.test.json.gz",
+  "referenceSha256": "287b485fb0ac14d3bffff5c9d93339ddbae108b4cbc3703dd047d7db9e513f60",
+  "referenceUncompressedSha256": "17b1056398e0d04ea26ef1750d7ac9bbb1b9384415e6ac587d879723c1858179",
+  "referenceUncompressedBytes": 1326304
+ },
+ "medium.nport-dunham-funds": {
+  "split": "medium",
+  "stem": "nport__dunham_funds",
+  "pdfSha256": "a4949f7eec7c3525e72fcb86e0dbdfff7e0e70e62927ca53832382ec7ee9e6ec",
+  "reference": "references/medium/nport-dunham-funds.test.json.gz",
+  "referenceSha256": "ef5a6ae2e9cc54fbde4dc0e42b31c74196bdc9b624d25e4c9e4f8a7ae834f2e8",
+  "referenceUncompressedSha256": "e7007308c5f2dcf90905e71bc4bc25e2bacfd7894bec8aa69688b28fb1d3008c",
+  "referenceUncompressedBytes": 3067847
+ },
+ "medium.nport-sei-etf-2025q4": {
+  "split": "medium",
+  "stem": "nport__sei_etf_2025q4",
+  "pdfSha256": "423907c9b1238cfdff5c3d241925a5970bb677984330c67a6f0307cfee4da448",
+  "reference": "references/medium/nport-sei-etf-2025q4.test.json.gz",
+  "referenceSha256": "2025000a845a51c293705fcefbc183045467aeffc26f98c681e0fcc519de1887",
+  "referenceUncompressedSha256": "bc8b6488c0fd649926198789b683c1e742c7670a3af68647565454c2fa4fc4ac",
+  "referenceUncompressedBytes": 1876841
+ },
+ "medium.q4-2025-earnings-press-release": {
+  "split": "medium",
+  "stem": "q4-2025-earnings-press-release",
+  "pdfSha256": "bfa2b12a9b3e0066a8f3caf24185fc485964ec53804963e0b3d8d87cff3f163d",
+  "reference": "references/medium/q4-2025-earnings-press-release.test.json.gz",
+  "referenceSha256": "e70ff28f588ae230d698e2871b655b1e081267147bc4021a5697239a20aea37b",
+  "referenceUncompressedSha256": "4ac404a3b74129f3529a9d4208e63c148f12bab7113c7a5569abf1637ae7572f",
+  "referenceUncompressedBytes": 21084
+ },
+ "medium.real-bbb-service-list": {
+  "split": "medium",
+  "stem": "real_bbb_service_list",
+  "pdfSha256": "15887c833b78b53f4279d544298bf88cd5799a82e8c2736c0a8ce71dba33cf44",
+  "reference": "references/medium/real-bbb-service-list.test.json.gz",
+  "referenceSha256": "10adba13af91b697c6cdeaebebeec3bc13141a621c2d1088b6e51b91df9e66c9",
+  "referenceUncompressedSha256": "ec351e42c5e1e750c638aaa511a22066a781af5d40b6e7999e700d30467fea5e",
+  "referenceUncompressedBytes": 796718
+ },
+ "medium.real-bbb-service-list-corrupted": {
+  "split": "medium",
+  "stem": "real_bbb_service_list_corrupted",
+  "pdfSha256": "c39a3abeaff126d4c81c94e1b6775616a853b7e730cf6be5010ce885c3e88936",
+  "reference": "references/medium/real-bbb-service-list-corrupted.test.json.gz",
+  "referenceSha256": "b97b0303c6390ce97f36c323376f6ba81dca178be4eb84ed9461a5d795b130b3",
+  "referenceUncompressedSha256": "f3b679a803739be4d0f236b2f3842261e881a7d29a8de77a6b59901a8b2e53cb",
+  "referenceUncompressedBytes": 805296
+ },
+ "medium.real-blackrock-muni-bmn": {
+  "split": "medium",
+  "stem": "real_blackrock_muni_bmn",
+  "pdfSha256": "babd4623b4af91091ed8ad8a2ac04fd88a721226838be4841500a21772a6b73b",
+  "reference": "references/medium/real-blackrock-muni-bmn.test.json.gz",
+  "referenceSha256": "e88c1deb03f01dabc4ffb30a41e4b23740450b3f792bd64f9242c361ac61aa84",
+  "referenceUncompressedSha256": "d6b9ec3592ccb218b8ce88a87d6999e18bf8ed1dcc4d9fedef0c33f67ff9892b",
+  "referenceUncompressedBytes": 520861
+ },
+ "medium.real-blackrock-schedule-full": {
+  "split": "medium",
+  "stem": "real_blackrock_schedule_full",
+  "pdfSha256": "b88d571de59cdeb522d0b73ba88d9906ac2167e1af5bcf08e8d37370db806ed3",
+  "reference": "references/medium/real-blackrock-schedule-full.test.json.gz",
+  "referenceSha256": "47fdb9cede673090b3a71a35ebd805f93d22d5210caf48f8bebb472b8eeaeca6",
+  "referenceUncompressedSha256": "d97b96c4de63e8fc53d8c60d94ce990b2452c9b3d7406b525d767cb3cc958b28",
+  "referenceUncompressedBytes": 846295
+ },
+ "medium.real-cooke-co-tx-2024": {
+  "split": "medium",
+  "stem": "real_cooke_co_tx_2024",
+  "pdfSha256": "f8ebffb929232a744a5e4e458d44a8c1d6ec293ae66b70efe6b2758858cb5525",
+  "reference": "references/medium/real-cooke-co-tx-2024.test.json.gz",
+  "referenceSha256": "c2dad6d70e60c4f1b5c18e54ffab22b414d8da6da0f10bb8c9692e5f58b8635f",
+  "referenceUncompressedSha256": "4c6c74149431997518d5f6846f09d283d6cc4b9b735b5cda9239e0e69ef1905b",
+  "referenceUncompressedBytes": 1115750
+ },
+ "medium.real-dcd-sumf-full": {
+  "split": "medium",
+  "stem": "real_dcd_sumf_full",
+  "pdfSha256": "7579253d09326763598ea3c2592f980f1119784d7bcd21979bbfe43b3bcbee39",
+  "reference": "references/medium/real-dcd-sumf-full.test.json.gz",
+  "referenceSha256": "bbd15b9b9b447644bd90b078ec6380799b3ec5b6d2861dbaff9af7b8baa7b9ae",
+  "referenceUncompressedSha256": "05cb0445cfc56b241a96043dbce8ffe1e0bdfe1af1d948eee11d0d795885c79c",
+  "referenceUncompressedBytes": 673090
+ },
+ "medium.real-enotes-deviations": {
+  "split": "medium",
+  "stem": "real_enotes_deviations",
+  "pdfSha256": "b4022dbb65ec75d10df5e7268b4128d74747a24c6681e2c05addad0b95bdc8cc",
+  "reference": "references/medium/real-enotes-deviations.test.json.gz",
+  "referenceSha256": "e80e0269d35ccf14cb9762b18908c5284bb3a1d9c7d06d9d175ff64600315a8f",
+  "referenceUncompressedSha256": "6df620e683f66f6381ee76c37cd8878d5ddd11c16230b3df3d6d51789a3541e5",
+  "referenceUncompressedBytes": 1003523
+ },
+ "medium.real-fidelity-northstar": {
+  "split": "medium",
+  "stem": "real_fidelity_northstar",
+  "pdfSha256": "ee0086c874948b2cfa5b9ab5db2b0fa8d4e4d6af8f81832b49be5fbec71dcdf6",
+  "reference": "references/medium/real-fidelity-northstar.test.json.gz",
+  "referenceSha256": "d76ce41e17cafc1212f08a8bcc7a7c9568e439f846e974a6c2e9e654370caac4",
+  "referenceUncompressedSha256": "c01fc4e3534d3a8fe8a1e10a4265171032c9ce7f4e8ac9397b3e4a0f90156004",
+  "referenceUncompressedBytes": 2597518
+ },
+ "medium.real-franklin-sep-2025": {
+  "split": "medium",
+  "stem": "real_franklin_sep_2025",
+  "pdfSha256": "5fba53c8dd825e284b0c4e3d0fd4cac5d8dc5bbf35ae4686e76f247d3c79efb3",
+  "reference": "references/medium/real-franklin-sep-2025.test.json.gz",
+  "referenceSha256": "b483df119ededc44e4c06a4e65cd094a7e27da31ccdf971ba3d34c13590e1239",
+  "referenceUncompressedSha256": "8e5743c16766e352c3c7a2cb4b55fbd05dad6eee8da72ee400596765fdc0ec88",
+  "referenceUncompressedBytes": 723399
+ },
+ "medium.real-penn-hills-pa-2023": {
+  "split": "medium",
+  "stem": "real_penn_hills_pa_2023",
+  "pdfSha256": "a64c7512684f3946c3cfb43b960544e6087e0f7c70f41a97ba93ea93f4ab8309",
+  "reference": "references/medium/real-penn-hills-pa-2023.test.json.gz",
+  "referenceSha256": "950c1d244e08af5ca4bb0297d4636ebce44cafe3243994d8c2c8fb3f5bfb96cc",
+  "referenceUncompressedSha256": "21cc5ea05fbd80d370554fe148bb8493af7fe3707c191141387b3648fb7cf6a7",
+  "referenceUncompressedBytes": 994300
+ },
+ "medium.real-pueblo-oct-2025": {
+  "split": "medium",
+  "stem": "real_pueblo_oct_2025",
+  "pdfSha256": "aa3548beb298d8de582016b1f4fd9e2b066c983fc7759462901506ef19bca3e8",
+  "reference": "references/medium/real-pueblo-oct-2025.test.json.gz",
+  "referenceSha256": "a02fae4c9b38773507c02caace50cc9e758c8a28e3e0b06e07d784d27825d6a8",
+  "referenceUncompressedSha256": "5dce798b30b8f7f1f5be95e6d5fe13c132edcce5cd461fe5d74de5ac65fddc4d",
+  "referenceUncompressedBytes": 948887
+ },
+ "medium.real-sm0801-dispositions-full": {
+  "split": "medium",
+  "stem": "real_sm0801_dispositions_full",
+  "pdfSha256": "79b75ea283392178507f8d747334ebb2bf75062b6fbccb05d00622f2a063d38a",
+  "reference": "references/medium/real-sm0801-dispositions-full.test.json.gz",
+  "referenceSha256": "72729e2e48d6c9e309226d0b4ec9bece4c1fe1eddff8c114865473d5a18891ce",
+  "referenceUncompressedSha256": "342f4ca51141dddacb5accd8bc79fa62739f570a617e3a70179366bcf7602519",
+  "referenceUncompressedBytes": 398888
+ },
+ "medium.real-sm0801-dispositions-full-corrupted": {
+  "split": "medium",
+  "stem": "real_sm0801_dispositions_full_corrupted",
+  "pdfSha256": "e8e5b1e5559481c373d1acc15d4d5d79eafd947a7675b968103f4b650abe7fba",
+  "reference": "references/medium/real-sm0801-dispositions-full-corrupted.test.json.gz",
+  "referenceSha256": "98d588ba1c9df4aec75d7ef6a51b05f594882f9f5f59efbc01b44f95358d7739",
+  "referenceUncompressedSha256": "5fe0b0c0be456727914880435af321dace8befba4c2fdd0926eb76182890e07a",
+  "referenceUncompressedBytes": 399850
+ },
+ "medium.real-vg-divappr-full": {
+  "split": "medium",
+  "stem": "real_vg_divappr_full",
+  "pdfSha256": "ec2e062ad7cd1b10c2d3869be8d7ad85048e3dd20cd2529b1e2865866e7c26ac",
+  "reference": "references/medium/real-vg-divappr-full.test.json.gz",
+  "referenceSha256": "2b249fa0ecf5f095a55ef96c2022663d97b7cdc0f973e730075ea111521010cd",
+  "referenceUncompressedSha256": "8a5e3dc9289250317ba3b3f55e203d107f78a97bf575b8c62a0547d4e82e976b",
+  "referenceUncompressedBytes": 813945
+ },
+ "medium.real-vg-divgrowth-full": {
+  "split": "medium",
+  "stem": "real_vg_divgrowth_full",
+  "pdfSha256": "1ef0218e38e7811e939868a666ce47a44fd82a253f424fa644f36479c37bdf26",
+  "reference": "references/medium/real-vg-divgrowth-full.test.json.gz",
+  "referenceSha256": "4c2d0d1135575120f559eb74ace93b32ba4ecaac433490122515c80e836dbcc6",
+  "referenceUncompressedSha256": "148b57350bd4c978b9658efa3991cd08255afa1dcabbc52aedbfbfc156210a02",
+  "referenceUncompressedBytes": 145530
+ },
+ "medium.real-vg-equity-income-full": {
+  "split": "medium",
+  "stem": "real_vg_equity_income_full",
+  "pdfSha256": "764ec9ea56e0ec62210dc1b1986f991ed567385d2d81f213ce90b77efd580e2f",
+  "reference": "references/medium/real-vg-equity-income-full.test.json.gz",
+  "referenceSha256": "69a2134422025a32294edcea1db9c489623437d8d5ec669b138868bc37282bd0",
+  "referenceUncompressedSha256": "acbade026ac860b16ebdd415651e3512632d806497ea49dc15382b92a7a02825",
+  "referenceUncompressedBytes": 514725
+ },
+ "medium.real-vg-esg-full": {
+  "split": "medium",
+  "stem": "real_vg_esg_full",
+  "pdfSha256": "d27136f7532559055fdb3625b2ab0dac1e98f2882c4b81c96386c3f8d9ac0b7a",
+  "reference": "references/medium/real-vg-esg-full.test.json.gz",
+  "referenceSha256": "1f89426941093fc355f36775312372c311f225cb4978b56b530edda2a31d5ef8",
+  "referenceUncompressedSha256": "fe28e27d843011c783ac8cdaff36821ea54d82a09a3c85ef8be28eb6cf591a98",
+  "referenceUncompressedBytes": 97180
+ },
+ "medium.real-vg-gcc-full": {
+  "split": "medium",
+  "stem": "real_vg_gcc_full",
+  "pdfSha256": "9b36aa2d35916895892c0d88f2d33b75605f2c886842ded608f0830015ba64db",
+  "reference": "references/medium/real-vg-gcc-full.test.json.gz",
+  "referenceSha256": "dc898145dc9b79434a653b6edc611ebc3105d4b392e53b46e63d5251dd00c90b",
+  "referenceUncompressedSha256": "a52f9e9cc884a17f892fdf0946d5279eeba47bf43b97083321c2e86e1083e76a",
+  "referenceUncompressedBytes": 207113
+ },
+ "medium.real-vg-healthcare-full": {
+  "split": "medium",
+  "stem": "real_vg_healthcare_full",
+  "pdfSha256": "790e014adabd036b0ec24e1f91e49ac3ee6598e2961a2f87ff60a0e1d3e4a76a",
+  "reference": "references/medium/real-vg-healthcare-full.test.json.gz",
+  "referenceSha256": "6d1acdc140fd07616f6a10ca2255c5aeac8a67e8b61eb4f915660ff2b5ef6d49",
+  "referenceUncompressedSha256": "b4e1df3d21fe08802601deeff76f62a205402f8a65b1032772b9ce94d7213995",
+  "referenceUncompressedBytes": 269109
+ },
+ "medium.real-vg-megacap-full": {
+  "split": "medium",
+  "stem": "real_vg_megacap_full",
+  "pdfSha256": "899bf1968422addd1770cb7ff5286ebe4e41f981f841d96b361454913817a263",
+  "reference": "references/medium/real-vg-megacap-full.test.json.gz",
+  "referenceSha256": "247ea1f9c273f3e1f3af6bd2000ca37b28d7f7a56dc4a7ed1fcfe4b4fa7aeff2",
+  "referenceUncompressedSha256": "87d0c5c12ce65a922c852cfc28858ed27795e849b54dab1a326d2b0ec558cb4e",
+  "referenceUncompressedBytes": 148513
+ },
+ "medium.real-vg-primecap-full": {
+  "split": "medium",
+  "stem": "real_vg_primecap_full",
+  "pdfSha256": "b6764c4202c2547cc3cb7e531e58ea4bcc4f571c43a95edff7e0b44cf02787d0",
+  "reference": "references/medium/real-vg-primecap-full.test.json.gz",
+  "referenceSha256": "276354520d4e7fd909577b89a09a25e4a9f993a4e5e69ff2d92e66b641b44bde",
+  "referenceUncompressedSha256": "ef6eaa6c61981a8f556f1437a208cee33c98abe232dab11112413dc1ac98c6ab",
+  "referenceUncompressedBytes": 438486
+ },
+ "medium.real-vg-reit-full": {
+  "split": "medium",
+  "stem": "real_vg_reit_full",
+  "pdfSha256": "71e9723806448f3e841e9cd97bbcfd345740201d801f12be1645b117c019af76",
+  "reference": "references/medium/real-vg-reit-full.test.json.gz",
+  "referenceSha256": "2ed94b910932a62b38e2d90e969c6f85859c56f56e205eb5075e9528e80329a0",
+  "referenceUncompressedSha256": "aa34886164ad596e784d7f6e3a63bb9fa6c9bc769db388725c30e2a8d12e1464",
+  "referenceUncompressedBytes": 381240
+ },
+ "medium.real-vg-reit2-full": {
+  "split": "medium",
+  "stem": "real_vg_reit2_full",
+  "pdfSha256": "5ae01339c578201ec136f3114899d72df8e92b72e66d50bab8e6ee10f14c6224",
+  "reference": "references/medium/real-vg-reit2-full.test.json.gz",
+  "referenceSha256": "51ec7a4da17700dbabfd52dace4bff47cec63c4e4430b9e86dd967594b3ee180",
+  "referenceUncompressedSha256": "53fb0f8173804f8e7d6d5e2fa9a3f39c2a94917f3c98a9d402b14fd3c9439f63",
+  "referenceUncompressedBytes": 374859
+ },
+ "medium.real-wright-co-mn": {
+  "split": "medium",
+  "stem": "real_wright_co_mn",
+  "pdfSha256": "6cf1aeb8d02f37cca71c4ce5fc3df53aee81f4a9b3c1ffb0ce93b0ce3602470f",
+  "reference": "references/medium/real-wright-co-mn.test.json.gz",
+  "referenceSha256": "1cc7e5a19838f97abfe6eaa032407ed54d517628f24fb428721d3a72ff3a664f",
+  "referenceUncompressedSha256": "1e5ef01a68e8a23b56a396ed358b3c18e0044f888b142d22359213e001378f30",
+  "referenceUncompressedBytes": 1453449
+ },
+ "medium.sched-i-akron-community-foundation-ty2024": {
+  "split": "medium",
+  "stem": "sched_i__akron_community_foundation_ty2024",
+  "pdfSha256": "899acb43a978ac39fe4bb5d0e8572dfaa4a7701137b86a5de5ee4bdfb41a22f5",
+  "reference": "references/medium/sched-i-akron-community-foundation-ty2024.test.json.gz",
+  "referenceSha256": "d8bbaf9d7bf20e4a121e478ebb3badc722bb1aaed9849713e2ed984935584adc",
+  "referenceUncompressedSha256": "2e9b7372065f54d4dc2ed877ffaa8e451e16f19c5c9070d4e4ec10011214c57c",
+  "referenceUncompressedBytes": 1632151
+ },
+ "medium.sched-i-united-way-worldwide-ty2024": {
+  "split": "medium",
+  "stem": "sched_i__united_way_worldwide_ty2024",
+  "pdfSha256": "3cca80e459e7e73a4b279035219b3d6657ef0c3f5f20ece828c7ecd3047e41e9",
+  "reference": "references/medium/sched-i-united-way-worldwide-ty2024.test.json.gz",
+  "referenceSha256": "d4959889a2d17f7e5db2d99411e2cb62b3c2a357d463e8d2939a213904335437",
+  "referenceUncompressedSha256": "2997ab2aedcb9092460ffce8b7600beffa822496e294062b5284991a9d443100",
+  "referenceUncompressedBytes": 1001267
+ },
+ "medium.schwab-dana-jones-2012": {
+  "split": "medium",
+  "stem": "schwab_dana_jones_2012",
+  "pdfSha256": "b5c1770bc842533dad0ac998ca18e1cec4a1ed41a1362b7d58e0585bd4a07598",
+  "reference": "references/medium/schwab-dana-jones-2012.test.json.gz",
+  "referenceSha256": "820f9f354f19ac6f9a38241b57a56427b2942a6bd04f8ab321a8b3cbed79661c",
+  "referenceUncompressedSha256": "04a6c9596906da969c4e7959121984ae6966853cbee086cc7de928648cf8e9e2",
+  "referenceUncompressedBytes": 168409
+ },
+ "medium.sec-13f-0031-loomis-sayles": {
+  "split": "medium",
+  "stem": "sec_13f_0031_loomis_sayles",
+  "pdfSha256": "c23b9f8cfec4f05d1a3ab98c92eb7207f104487fd5a84a36d10f7588454d415c",
+  "reference": "references/medium/sec-13f-0031-loomis-sayles.test.json.gz",
+  "referenceSha256": "16f49e7b8e3da970f64bee550722bbdc235058aae6947ab67c29999e1ad2f6e3",
+  "referenceUncompressedSha256": "302ad94c9dcafc454249379e640427317bbd3a2cf83049d4df93398bfe68a8fd",
+  "referenceUncompressedBytes": 4808945
+ },
+ "medium.sf1449-supplies-services-0003": {
+  "split": "medium",
+  "stem": "sf1449_supplies_services_0003",
+  "pdfSha256": "13e437eda68e6922625340505e91f7397bb797a726c1d2937bb1a2721cfcd368",
+  "reference": "references/medium/sf1449-supplies-services-0003.test.json.gz",
+  "referenceSha256": "d61240969b4e9ad6f14c8cb96306cd1afad69d81bfe628dd3e77852ab4b742f1",
+  "referenceUncompressedSha256": "abd39862d8872c7651db892ad781a87a89bf9b11e5e177622990d88b5d96ed37",
+  "referenceUncompressedBytes": 84377
+ },
+ "medium.sf1449-supplies-services-0046": {
+  "split": "medium",
+  "stem": "sf1449_supplies_services_0046",
+  "pdfSha256": "a7f371e60b6e37daa35886e8e892bc555735078b7e8b64bc65493ba17a26136b",
+  "reference": "references/medium/sf1449-supplies-services-0046.test.json.gz",
+  "referenceSha256": "77f5fa326b38e61cf4465935eb1c6f06ac2d24521d4b96f27e814fd3d4d4b2ef",
+  "referenceUncompressedSha256": "c0104a88e09fa6644149940e8969f07f5edd6fb6ee3c429f8749d51311de8eb8",
+  "referenceUncompressedBytes": 49131
+ },
+ "medium.sf1449-supplies-services-0047": {
+  "split": "medium",
+  "stem": "sf1449_supplies_services_0047",
+  "pdfSha256": "d31bafaaad5650ceea3737418da57180539d823feea8de38578306eced08e274",
+  "reference": "references/medium/sf1449-supplies-services-0047.test.json.gz",
+  "referenceSha256": "44cd73395b36eed21fd37965f5451b696dca7bd23e56660498a00f8ee6f6c88c",
+  "referenceUncompressedSha256": "241cf084d61f5c1543139c4c5c8681577ba82cfdcac5f5a029b9b5e534cf6564",
+  "referenceUncompressedBytes": 72033
+ },
+ "medium.smfg-kessan-tanshin-2024-ja": {
+  "split": "medium",
+  "stem": "smfg-kessan-tanshin-2024-ja",
+  "pdfSha256": "8cff8c5b3b51dc9148a4deb79c75e08b9fa91d082cbaaa77480dd83db6059d5f",
+  "reference": "references/medium/smfg-kessan-tanshin-2024-ja.test.json.gz",
+  "referenceSha256": "11cb8c07291f83e2c28ca41460c109d7de9c676a066ee8dadefbe88183110606",
+  "referenceUncompressedSha256": "3f4bdfbf75a4a174d2c998eeb7f1c60b3aba78617014a502159f81491227eeb8",
+  "referenceUncompressedBytes": 25846
+ },
+ "medium.sunoco-investor-deck-march-2026": {
+  "split": "medium",
+  "stem": "sunoco_investor_deck_march_2026",
+  "pdfSha256": "106047676f64e1774763ddf8cd3eeaa63c73c6b414ffbca6ae8109e99d155fa6",
+  "reference": "references/medium/sunoco-investor-deck-march-2026.test.json.gz",
+  "referenceSha256": "d10879cf33323285caddc2bb5678bf8097cbcaabee5ac3ee6bf72cc501d994e9",
+  "referenceUncompressedSha256": "efb8ad66e21df39178a41e2cc170b9ebf6a49fa9e7aed8dfe8dc8ab4fb3d19af",
+  "referenceUncompressedBytes": 16974
+ },
+ "medium.synchrony-investor-deck-q1-2026": {
+  "split": "medium",
+  "stem": "synchrony_investor_deck_q1_2026",
+  "pdfSha256": "8197903af9846cda568e599ae457d8c5dc61f88d88318022103d3e1d550c5123",
+  "reference": "references/medium/synchrony-investor-deck-q1-2026.test.json.gz",
+  "referenceSha256": "63e91d81ff6b87d629f17491d4c7f6ce1f6462680299b0470fdb28217ea42ec4",
+  "referenceUncompressedSha256": "61816e494f0d1f70a1d17d3f8b20f524f6c351f069cbe2b94c610ba9e3fb464f",
+  "referenceUncompressedBytes": 18174
+ },
+ "medium.sysco-earnings-deck-q2fy26": {
+  "split": "medium",
+  "stem": "sysco_earnings_deck_q2fy26",
+  "pdfSha256": "c3bc4a31210edf844a776a0864fdebeead0aa5e18ed223c1aa66702c298ec116",
+  "reference": "references/medium/sysco-earnings-deck-q2fy26.test.json.gz",
+  "referenceSha256": "402a7667a492ddbb2fb9f387089700673f542fc65257016cf522c1fb1fa95072",
+  "referenceUncompressedSha256": "22ac58c82f010dab3514c11ed793b5dedf57919a3c44eba96cc5597910846e4f",
+  "referenceUncompressedBytes": 23070
+ },
+ "medium.transunion-earnings-deck-q4fy25": {
+  "split": "medium",
+  "stem": "transunion_earnings_deck_q4fy25",
+  "pdfSha256": "4623bfa1f3bb2277268626f8ed0fa5df9ebfc048dfb089392e446b72f08ed93c",
+  "reference": "references/medium/transunion-earnings-deck-q4fy25.test.json.gz",
+  "referenceSha256": "b063af2776ebd07b6f453a82447dbad7cc9fc79e7d98fc12736c6ab90213cb24",
+  "referenceUncompressedSha256": "27721e72b97e8fa38b1a0b97ba3b94d2bcb410128a5c26ba765a7b94f4ee3c03",
+  "referenceUncompressedBytes": 24239
+ },
+ "medium.united-way-san-antonio-fy23-single-audit": {
+  "split": "medium",
+  "stem": "united_way_san_antonio_fy23_single_audit",
+  "pdfSha256": "820e6b98a7764ce0853137e2d5640e3a33968ad4a98f22b9ada2b4894e2b1219",
+  "reference": "references/medium/united-way-san-antonio-fy23-single-audit.test.json.gz",
+  "referenceSha256": "4e6e3867790f95333ec296b682d3d75b542289224381beb4f495611e251ea32b",
+  "referenceUncompressedSha256": "d364d15221bbc26d1fff2e6a3930d62e123e821e884ccb7bd28f7665f9de82ca",
+  "referenceUncompressedBytes": 98403
+ },
+ "medium.veralto-earnings-deck-q4fy25": {
+  "split": "medium",
+  "stem": "veralto_earnings_deck_q4fy25",
+  "pdfSha256": "0b434fe01dc376c8972ede272df0551c30965f58b880dcecdc37bb254de970ce",
+  "reference": "references/medium/veralto-earnings-deck-q4fy25.test.json.gz",
+  "referenceSha256": "9bae3254fe6f4b89605d3fd2581ac8ba3e981d3cd676a1785f86f17397c6fb9b",
+  "referenceUncompressedSha256": "73d6c29aeb1e37dc845d5f1a10db39bc913d2fc0dc9928556da41df7dc3e656b",
+  "referenceUncompressedBytes": 19346
+ },
+ "short.00581-2011-p0050": {
+  "split": "short",
+  "stem": "00581-2011-p0050",
+  "pdfSha256": "2f226254360f8f7c73185242a3c57e7b81f7df0d8cf4dae2e81d2f0db5d4d341",
+  "reference": "references/short/00581-2011-p0050.test.json.gz",
+  "referenceSha256": "7656efc059bfe30b0ced77d9b232a90a98bf3fdced10a348e3e5927238e28f57",
+  "referenceUncompressedSha256": "b59e5190590c96106596f6172f013407f98225d1df6c54ee5e4e49b7675db625",
+  "referenceUncompressedBytes": 38555
+ },
+ "short.00581-2011-p0052": {
+  "split": "short",
+  "stem": "00581-2011-p0052",
+  "pdfSha256": "a8505844ea3a28e4959381da4dcf6d795572fcdbcfa0f5599583972d20e4852e",
+  "reference": "references/short/00581-2011-p0052.test.json.gz",
+  "referenceSha256": "a9b23aea08aac6ef7ce01805e89245979cd241a323c344e16ca293bec42df0cc",
+  "referenceUncompressedSha256": "c361793aff051a2e6dcd18b19d5a71d3ba2904bdb0762d91ed0d8071cb96f648",
+  "referenceUncompressedBytes": 38285
+ },
+ "short.00581-2011-p0098": {
+  "split": "short",
+  "stem": "00581-2011-p0098",
+  "pdfSha256": "45d67fc0692146ca39e614efe42927df12741c89106e6883c82ade47e84100d3",
+  "reference": "references/short/00581-2011-p0098.test.json.gz",
+  "referenceSha256": "4eb3b92f566edbf5d78879b01e32130edc85d8e7947d3d89df325e2e5d3b323c",
+  "referenceUncompressedSha256": "57e07edcace36203832c7746603b2a9126c56f20803db0448ba7b003fe87ef5d",
+  "referenceUncompressedBytes": 39992
+ },
+ "short.00581-2011-p0102": {
+  "split": "short",
+  "stem": "00581-2011-p0102",
+  "pdfSha256": "47ae2f0e36c19f9e143206a936912e286847d5a9427a09a42f31439449ff86f5",
+  "reference": "references/short/00581-2011-p0102.test.json.gz",
+  "referenceSha256": "d0497cbab260c5f766a104bd8e5d766e5eb7bc23b42f4a73ba2519b7c45e4197",
+  "referenceUncompressedSha256": "f54f0cbd2fa90b06e8e5f858e4785a1778c439d784ddcc5326d3cbe4910caf43",
+  "referenceUncompressedBytes": 40264
+ },
+ "short.02-10121-h-12-7-2-2024-f-22628": {
+  "split": "short",
+  "stem": "02-10121 H-12 7-2-2024 F-22628",
+  "pdfSha256": "879a2d82b22864b8033f787d5288959c36c8180e8fa88f08ff07a724140f7d7c",
+  "reference": "references/short/02-10121-h-12-7-2-2024-f-22628.test.json.gz",
+  "referenceSha256": "a0cb2432b952ec256d296d06e03a13dd50f58c9cf739994cf494a5fb8be8e914",
+  "referenceUncompressedSha256": "99b129ad6b0e7a3a0791eed5bf8c36dd48c7ae537ba21e7b036391baa168a826",
+  "referenceUncompressedBytes": 67501
+ },
+ "short.07021-2016-p0014": {
+  "split": "short",
+  "stem": "07021-2016-p0014",
+  "pdfSha256": "451e7e94014e17bea24c8dbf98b93f3f6fc77aa80eeea4498c91a1d14ba6427a",
+  "reference": "references/short/07021-2016-p0014.test.json.gz",
+  "referenceSha256": "fcb25d59992a517044141aa3fc2470b2cbcb8fd2cad9e8a83c81b986a2ed0604",
+  "referenceUncompressedSha256": "87fb45c971cb15f05e2dc4923dd4f0ee6c36fa0adf556aa04286ea09d464d2e4",
+  "referenceUncompressedBytes": 38283
+ },
+ "short.07021-2016-p0016": {
+  "split": "short",
+  "stem": "07021-2016-p0016",
+  "pdfSha256": "be11dccda724dbe4c43fc67c1309a128abdf351d7ea91311d686006a3d098995",
+  "reference": "references/short/07021-2016-p0016.test.json.gz",
+  "referenceSha256": "0786ac9cf62e4c437b93d38955f36ee0c747275bc2dbf94522eb28a377bc3a87",
+  "referenceUncompressedSha256": "fbcc918675893b2e4324dc5d40e1ad77f8917079f85bc6e3a035fa6b507940c1",
+  "referenceUncompressedBytes": 38239
+ },
+ "short.07021-2016-p0018": {
+  "split": "short",
+  "stem": "07021-2016-p0018",
+  "pdfSha256": "e667acf072151b34ddaee54965db1c838855019efce443d610c826b21472cdb5",
+  "reference": "references/short/07021-2016-p0018.test.json.gz",
+  "referenceSha256": "67a974a89d1174f6dbb3e29714d0a364e0485073f0f4c0a846f5f4514f601e08",
+  "referenceUncompressedSha256": "1f320b2017e2ef7395fddd5d4ffc065d7541b100bcb81f294b35c997e73706af",
+  "referenceUncompressedBytes": 38092
+ },
+ "short.07021-2016-p0026": {
+  "split": "short",
+  "stem": "07021-2016-p0026",
+  "pdfSha256": "ff03b46f1104e1bf2daa410d905c3cd0cd007fc948d76f55c27c9550dcc2616b",
+  "reference": "references/short/07021-2016-p0026.test.json.gz",
+  "referenceSha256": "b09aabadd7798b21e66c858c5737864048bd70dac1e0bae38bc2d68b74e28bf0",
+  "referenceUncompressedSha256": "a37ffd65b4d2504b1570e60f48731125d50a5f9df62fe497cc2d9394e2b274a1",
+  "referenceUncompressedBytes": 37759
+ },
+ "short.07021-2016-p0029": {
+  "split": "short",
+  "stem": "07021-2016-p0029",
+  "pdfSha256": "c485552704ad1ffe0fc0f65bb593641313f1a094ddf94d073bc486fec1866f72",
+  "reference": "references/short/07021-2016-p0029.test.json.gz",
+  "referenceSha256": "958bf086f602b113d0f2b79b50ee08327c869e76419776eb2c271a4cc0c71063",
+  "referenceUncompressedSha256": "8c145570ced0fd2ad1f18adbf9786db9cd18c9d5c6ef3212cd432eb5189a209c",
+  "referenceUncompressedBytes": 37748
+ },
+ "short.07021-2016-p0032": {
+  "split": "short",
+  "stem": "07021-2016-p0032",
+  "pdfSha256": "500865852320964777300d94e324732bc6f4822bedd52ea926e0017347fd4168",
+  "reference": "references/short/07021-2016-p0032.test.json.gz",
+  "referenceSha256": "1f1a2e5cb2cd932b26ae41a745da4dd2e6f0eb71ca0e3b65555f48fa1806b63f",
+  "referenceUncompressedSha256": "ebf3a01a0a2e4ec76828dcb90337a298353772d680d5ea15172d2fa1759f4458",
+  "referenceUncompressedBytes": 38570
+ },
+ "short.07021-2016-p0038": {
+  "split": "short",
+  "stem": "07021-2016-p0038",
+  "pdfSha256": "ad6d9e5870e12e4b28836ca6efc77cdea539fbc0fb59dafebdbcda508c759156",
+  "reference": "references/short/07021-2016-p0038.test.json.gz",
+  "referenceSha256": "1be9d6375dcd345b0c643526c10261b1394bab40377b2457a5b7af99a2915bdb",
+  "referenceUncompressedSha256": "e6370d91c81fa8d15e965cf8145bc76659b55e0b88e75c17357523c8709b0f75",
+  "referenceUncompressedBytes": 22264
+ },
+ "short.07021-2016-p0039": {
+  "split": "short",
+  "stem": "07021-2016-p0039",
+  "pdfSha256": "4df1f5b8613c4b8ad12902a27aca838b24fcfc1aa1277266fdfe63caeae8ca2b",
+  "reference": "references/short/07021-2016-p0039.test.json.gz",
+  "referenceSha256": "b532ffa919d75eb5924ff3b867a443f78d7f5184c1302bc2fa69d2c8a3bea096",
+  "referenceUncompressedSha256": "19a2299b5996804a08c0d32be897c9317912bda64a0f3ea666b8f1881debabbf",
+  "referenceUncompressedBytes": 22074
+ },
+ "short.07021-2016-p0040": {
+  "split": "short",
+  "stem": "07021-2016-p0040",
+  "pdfSha256": "406d283581c82c4c9063bd530b06a4e2a3721d5615191c236ade6efb32e220b2",
+  "reference": "references/short/07021-2016-p0040.test.json.gz",
+  "referenceSha256": "c8586b7fd9b10c33a92ef4130e5b2e15012d70bda81c1d2ae5d9e3a36f85d5d2",
+  "referenceUncompressedSha256": "d5f28fb9a696599c2b1fcb050a59c26c847954ca05a44563d37e04e044a1c80f",
+  "referenceUncompressedBytes": 22136
+ },
+ "short.07021-2016-p0051": {
+  "split": "short",
+  "stem": "07021-2016-p0051",
+  "pdfSha256": "b9b8e2d4f4c8bd7b63a3493e182be82c2620b2724f6e5eb568e685789577460d",
+  "reference": "references/short/07021-2016-p0051.test.json.gz",
+  "referenceSha256": "c8f43220be0a8a693a12eed25c42e74c9f2ceb062a0a8940df644592adbbc795",
+  "referenceUncompressedSha256": "282e3ccdf1a486bd72906407a350d2976dce4b64ce479b19238e6df200e91440",
+  "referenceUncompressedBytes": 22823
+ },
+ "short.07021-2016-p0052": {
+  "split": "short",
+  "stem": "07021-2016-p0052",
+  "pdfSha256": "ba003a58c09db7ab2c4f08e99fc12ee46ab20253160a3750afdc6917bf3b3bb2",
+  "reference": "references/short/07021-2016-p0052.test.json.gz",
+  "referenceSha256": "b7b73e1bd9fdd95042d880ef5e9c8cbedbaa48d7079ff71d9d89dfc66406c305",
+  "referenceUncompressedSha256": "f1355b914756672df3b6d28ac41e2a57051e0de76fffab676b5dbaf7edc344a2",
+  "referenceUncompressedBytes": 22114
+ },
+ "short.07021-2016-p0053": {
+  "split": "short",
+  "stem": "07021-2016-p0053",
+  "pdfSha256": "883af88dda9084694bbcea38f33c6b8e9c9ff5fcc1aa973470ed164716992501",
+  "reference": "references/short/07021-2016-p0053.test.json.gz",
+  "referenceSha256": "30cb44fdc0158054f7f28bbae4e996af8359a16f3086628c4a59104eb08ba15c",
+  "referenceUncompressedSha256": "4197bf115b7f05a9f3e5bef6d06c63077b4b23df3087b0064c8f9b71ad766e8f",
+  "referenceUncompressedBytes": 22146
+ },
+ "short.07021-2016-p0074": {
+  "split": "short",
+  "stem": "07021-2016-p0074",
+  "pdfSha256": "0b280f5c605466472836c5790705260a4c6231c512c668270aa86eae66c27853",
+  "reference": "references/short/07021-2016-p0074.test.json.gz",
+  "referenceSha256": "ec156a5af90c3ffc4147e982d52c1596bea7f0a4fb5ea0a7f760cea9faa9cdf4",
+  "referenceUncompressedSha256": "b644acd32199d4949473cd7fbdc1291b82f01407eb4d5bf35363be6756610f48",
+  "referenceUncompressedBytes": 22569
+ },
+ "short.07021-2016-p0078": {
+  "split": "short",
+  "stem": "07021-2016-p0078",
+  "pdfSha256": "fd76a5753d93969a1a6343c32d0179b06d62acbd734fe96868df425b60ba0f27",
+  "reference": "references/short/07021-2016-p0078.test.json.gz",
+  "referenceSha256": "3bcf134d1f818535997448f97852584dc5949d604581c85f00b73faec795d9e7",
+  "referenceUncompressedSha256": "6b70d2cdc2c09fb4ac5b80bbc911c97202c685eedef65a2799d14de9acaeeba8",
+  "referenceUncompressedBytes": 21910
+ },
+ "short.07021-2016-p0082": {
+  "split": "short",
+  "stem": "07021-2016-p0082",
+  "pdfSha256": "84a290d5fd28524dc35cf074f957e078ffc377e16e37a0046f24beeab030fa1e",
+  "reference": "references/short/07021-2016-p0082.test.json.gz",
+  "referenceSha256": "c90d7964acda96bf55910b3fde2cb9b700237351ecebf1de4d68043c7791ce28",
+  "referenceUncompressedSha256": "0762de3fdf55f9e0dc5af610fd6abd399155819a95ae2a7a16802ad9752cba6b",
+  "referenceUncompressedBytes": 21990
+ },
+ "short.08-15427-h-12-1-21-2003-f-01341": {
+  "split": "short",
+  "stem": "08-15427 H-12 1-21-2003 F-01341",
+  "pdfSha256": "16af340b6eff8c6dad73a18a99053a459bb0bd5e22fe10fd80f16d7947ad7d7b",
+  "reference": "references/short/08-15427-h-12-1-21-2003-f-01341.test.json.gz",
+  "referenceSha256": "36d73d5a77a30a43808cf433cd1f7529f0a8af67cf0d7bc85bf6000141431228",
+  "referenceUncompressedSha256": "f781bc7e8b98cb4fb7da7b31051cfaaa3d651c746ddc8ae3458768e24c12299d",
+  "referenceUncompressedBytes": 69218
+ },
+ "short.08-20813-h-12-10-17-2008-f-01094a": {
+  "split": "short",
+  "stem": "08-20813 H-12 10-17-2008 F-01094A",
+  "pdfSha256": "be7344e838525d62fcd0ce1b4061a2f03b218acbcb4051875d65ff232e36db79",
+  "reference": "references/short/08-20813-h-12-10-17-2008-f-01094a.test.json.gz",
+  "referenceSha256": "428c4d657138a0b5511110e22be1cc43f114a1ca8306ccfc67f6cad7406e4cd0",
+  "referenceUncompressedSha256": "20129b92bfd31b7f4b90752712d2b056fa44a964e537c7e7c285e331b7ba4e6c",
+  "referenceUncompressedBytes": 68331
+ },
+ "short.08-37943-h-12-09-25-2014-f-01249": {
+  "split": "short",
+  "stem": "08-37943 H-12 09-25-2014 F-01249",
+  "pdfSha256": "a21839643f0b39b0c8c1328ee6ec14a17f0abdb67291db1c6c8c8f6e47b6dcb9",
+  "reference": "references/short/08-37943-h-12-09-25-2014-f-01249.test.json.gz",
+  "referenceSha256": "23389f411f8db2cf392ccacbfecb1a88148aa4fd52680e88e4d4a75d91f37f7e",
+  "referenceUncompressedSha256": "7bb47102935eb8df9fb83fb4fdde0da385177cc3cd6229d0dd2d0eaa6f867032",
+  "referenceUncompressedBytes": 69404
+ },
+ "short.08-43259-h-12-3-18-2024-f-22737": {
+  "split": "short",
+  "stem": "08-43259 H-12 3-18-2024 F-22737",
+  "pdfSha256": "0638ae0316daeded32ba6516904945588c5c450be138f73dffc68e59acd45cf9",
+  "reference": "references/short/08-43259-h-12-3-18-2024-f-22737.test.json.gz",
+  "referenceSha256": "bab78c69cf7c032fe176878318811b5bbbd6713033f71fce6a1f6237edc5338b",
+  "referenceUncompressedSha256": "0ca3fe237a422a7560167c49a632b52c895d062ec4b2e3cea7543f49b3852f36",
+  "referenceUncompressedBytes": 68238
+ },
+ "short.08-51344-h-12-10-2-2023-f-22666": {
+  "split": "short",
+  "stem": "08-51344 H-12 10-2-2023 F-22666",
+  "pdfSha256": "d69c8ed8cd0b27bb24cfc592fe04f374c2f67eed7a194716565fd1110642ee19",
+  "reference": "references/short/08-51344-h-12-10-2-2023-f-22666.test.json.gz",
+  "referenceSha256": "810c2a289882097b083ef43f9dcabecd8c4e2dd4906813b7d79c904b8459384c",
+  "referenceUncompressedSha256": "5e70ebb4faaaca03709122af7edd47602377cacfb38c4d6dd266d220f0b7aba6",
+  "referenceUncompressedBytes": 67624
+ },
+ "short.13f-audent-global-2025q4": {
+  "split": "short",
+  "stem": "13f__audent_global_2025q4",
+  "pdfSha256": "65735b5f9fb4e836a0a7a95103f54ccd38a92f54762113651170b5abffe55678",
+  "reference": "references/short/13f-audent-global-2025q4.test.json.gz",
+  "referenceSha256": "9ed1f226c326d412eb80c79317856821e5ca86139f2f28918a9e2fc621e2b501",
+  "referenceUncompressedSha256": "8fe7320e1d71da237489e57e53bf5d867f536ac8459ae98002b1b65fcc111196",
+  "referenceUncompressedBytes": 224254
+ },
+ "short.13f-dedeker-financial-llc": {
+  "split": "short",
+  "stem": "13f__dedeker_financial_llc",
+  "pdfSha256": "612289723da0dd9c69d540471803cd27c242e7dc773fa36a57ebfa4ac03eaffa",
+  "reference": "references/short/13f-dedeker-financial-llc.test.json.gz",
+  "referenceSha256": "218d4df05f1060d76e22b204a1ae315318ac7cf20a0bc4d062952acb8b8a3a0b",
+  "referenceUncompressedSha256": "95aa21e8f788f2aa3925ca6072ef7b421a04f070aec466cc499d556fbc12503d",
+  "referenceUncompressedBytes": 216557
+ },
+ "short.13f-radnor-capital-management-llc": {
+  "split": "short",
+  "stem": "13f__radnor_capital_management_llc",
+  "pdfSha256": "c1998e41740248c2bbf014482fd841a8564b122243c2e1c42c21388fd4a566c3",
+  "reference": "references/short/13f-radnor-capital-management-llc.test.json.gz",
+  "referenceSha256": "88e45ccb65d73efd671cffd7a128525b1b86f24285b667ef5b611680c5544bcf",
+  "referenceUncompressedSha256": "971e628269988576c6596b5822ff5b7e9547a6279895177b50e9b0379be197f3",
+  "referenceUncompressedBytes": 1284102
+ },
+ "short.13f-sl-advisors-llc": {
+  "split": "short",
+  "stem": "13f__sl_advisors_llc",
+  "pdfSha256": "80db34d7bbea9feec78853c636fe8998c428d41744e4c7077bf634cb412ec302",
+  "reference": "references/short/13f-sl-advisors-llc.test.json.gz",
+  "referenceSha256": "8eef66c2e056e79a36c3b1278170c348c2d27fa062e77164074ae002c66fc447",
+  "referenceUncompressedSha256": "e57d5f2496ee8338b33e091591c4421a78e2684efa50b00a95807162ef9f100e",
+  "referenceUncompressedBytes": 215913
+ },
+ "short.2a-27-103150-116454": {
+  "split": "short",
+  "stem": "2A-27-103150_116454",
+  "pdfSha256": "194175ea26333f81e3bdd1913a2373f77ae74ab9d46f7a430ccaa05bef4cbbfe",
+  "reference": "references/short/2a-27-103150-116454.test.json.gz",
+  "referenceSha256": "35d59f136468cebe7782e93bc2f62beaed7592767a07727dfe531851ce02afab",
+  "referenceUncompressedSha256": "69499040e23a3047620e5ebf921f83e1026e5f2667454ebce1ad325c548638a6",
+  "referenceUncompressedBytes": 75949
+ },
+ "short.2a-9-136008-97695": {
+  "split": "short",
+  "stem": "2A-9-136008_97695",
+  "pdfSha256": "e98937c710737bdf74b2b8e85f19c15bce520bfe4b4a62058e5938d0c2eba25a",
+  "reference": "references/short/2a-9-136008-97695.test.json.gz",
+  "referenceSha256": "19e20c675a4889fdc9b6a24e8efe0b12c9e0157b8fad2d6bd3deaaf7150cebde",
+  "referenceUncompressedSha256": "6490edac9893f2a568e3fe55c420664266c45f27cba351c3be897226edbfc602",
+  "referenceUncompressedBytes": 73222
+ },
+ "short.2a-9-156032-107792": {
+  "split": "short",
+  "stem": "2A-9-156032_107792",
+  "pdfSha256": "a7b87c60cbeb7808e88a902458745a0ff24da5c83a6701e8a789e3cba90c86a6",
+  "reference": "references/short/2a-9-156032-107792.test.json.gz",
+  "referenceSha256": "502ddffe7cb00809c344967ede0a5a68918cb575b678328ec6ca0da5088120e6",
+  "referenceUncompressedSha256": "37aadb6e9bac27fd8f56eb6bbe55eaf3f6396def32c2eda0dfa79021ab38b359",
+  "referenceUncompressedBytes": 74420
+ },
+ "short.2a-9-160248-109904": {
+  "split": "short",
+  "stem": "2A-9-160248_109904",
+  "pdfSha256": "82a5b87de6469aaa3541a945d7b7a31f2a74a5d106e9a2ecd02bbd7bb7b75cd1",
+  "reference": "references/short/2a-9-160248-109904.test.json.gz",
+  "referenceSha256": "d273666c3e134ec4737e433be3fd25e61278024f547216402bafe23f53ca73d5",
+  "referenceUncompressedSha256": "c40999513bdb1d68e414c790923bea3e5a4126e42dee47b850af4df9b5d6161c",
+  "referenceUncompressedBytes": 74929
+ },
+ "short.2a-9-160258-109909": {
+  "split": "short",
+  "stem": "2A-9-160258_109909",
+  "pdfSha256": "45894f55ba5b75dc9ef1b57f7c6b3f7fdc92a945b0429d7e5b74005e583a91b9",
+  "reference": "references/short/2a-9-160258-109909.test.json.gz",
+  "referenceSha256": "70cbea9ec8a1bd74a77249afa8d93c8777cbd9cd6057e66066c077251191b249",
+  "referenceUncompressedSha256": "65f38b1863ea155038a0e1a8ebc8d9fa2f64d35c1b17fa211b0e53f76948701b",
+  "referenceUncompressedBytes": 74243
+ },
+ "short.2a-9-160266-109913": {
+  "split": "short",
+  "stem": "2A-9-160266_109913",
+  "pdfSha256": "46cc21fd397adeb17ba28c9e6f6fadbf69715c8ae259b3fc67ab6cdaa4afd3b1",
+  "reference": "references/short/2a-9-160266-109913.test.json.gz",
+  "referenceSha256": "e3fbae5dbf0091b1880d8e9e1c0ea606739b1584091a44484bb32e7049abdd3d",
+  "referenceUncompressedSha256": "7a2ccb63ad75e22648cef6cb06d70c7d15d5a50addb0767f62b9d1f321402439",
+  "referenceUncompressedBytes": 73972
+ },
+ "short.2a-9-160268-109914": {
+  "split": "short",
+  "stem": "2A-9-160268_109914",
+  "pdfSha256": "79b8cf582f228affbe1375bd42e1443a839aae4225119047cfe23c53847175eb",
+  "reference": "references/short/2a-9-160268-109914.test.json.gz",
+  "referenceSha256": "d263c2eb86d414c7c453e94ae05341836417a305ad6dbd5c7e62ffaf323dff1b",
+  "referenceUncompressedSha256": "485358fac1eb707a700875f1887989875c318ad7cf8b56cdfb49ce518f067aa9",
+  "referenceUncompressedBytes": 74189
+ },
+ "short.2a-9-160282-109921": {
+  "split": "short",
+  "stem": "2A-9-160282_109921",
+  "pdfSha256": "47e43cc990a1e135c16fc4117c05f1e5d657ab5ded07dc2db2f8d180ec682bef",
+  "reference": "references/short/2a-9-160282-109921.test.json.gz",
+  "referenceSha256": "290c64fa51155358ba84fd5a1d3e4c9a668845c05941d993fbcfab1962946110",
+  "referenceUncompressedSha256": "a0b6bd2f7a60560a18c2acc46b83521737d7d8f5af968a40df6e8e12a6bc14c5",
+  "referenceUncompressedBytes": 74381
+ },
+ "short.2a-9-160294-109927": {
+  "split": "short",
+  "stem": "2A-9-160294_109927",
+  "pdfSha256": "a1a6b49f8e924dfe2bf44d073c1c40e936448b3842a64f99630de350703645de",
+  "reference": "references/short/2a-9-160294-109927.test.json.gz",
+  "referenceSha256": "ad1258d93dd12fefb2f7c388917f40aeafab649578ad048dce3c4cd37fba856c",
+  "referenceUncompressedSha256": "e41c731926122558e0871b1f17823648a030b569aee44a54dbab084414c907a1",
+  "referenceUncompressedBytes": 68350
+ },
+ "short.2a-9-160298-109929": {
+  "split": "short",
+  "stem": "2A-9-160298_109929",
+  "pdfSha256": "27e072e0639e41105da4e3626ff6fb90ccaf1791c80eb9ca776a88c5477f275f",
+  "reference": "references/short/2a-9-160298-109929.test.json.gz",
+  "referenceSha256": "6290142a8e375efcbfe8bdb93375a6013db7f969285f3869b155a56be0c90d3d",
+  "referenceUncompressedSha256": "bc40aa2dc219339e082d51804b942ff938671c6276474d1419e8281d902fe77c",
+  "referenceUncompressedBytes": 74455
+ },
+ "short.2a-9-160318-109939": {
+  "split": "short",
+  "stem": "2A-9-160318_109939",
+  "pdfSha256": "6eb89365449fd666ad5e85c02c08530d6e6bd2021569fa08cf84e787f2debf1e",
+  "reference": "references/short/2a-9-160318-109939.test.json.gz",
+  "referenceSha256": "9f033dcb1816b3078ad8aa92b3bf39547d72ecd7f54d59ba5429065b0f12411f",
+  "referenceUncompressedSha256": "8cb5135173f63d004ca597757700e385a1ef9f57d1cf90dfb6b89155f88085ac",
+  "referenceUncompressedBytes": 74395
+ },
+ "short.3n1ab7ap8fy283932-professional-valuation": {
+  "split": "short",
+  "stem": "3N1AB7AP8FY283932_professional_valuation",
+  "pdfSha256": "18479ab374f0d551fce40ef62c62bffe22f6e6253a0f1e3f7732370537785e20",
+  "reference": "references/short/3n1ab7ap8fy283932-professional-valuation.test.json.gz",
+  "referenceSha256": "56c5b960939fc0d7758c6394a713449eb816bd87acd5b51e6fdafac7a9c9dca7",
+  "referenceUncompressedSha256": "11449b0b1eac2e1fbbdb4ec888a6b6d6383f64f64dcb4bcb9bd236e8ca41da3c",
+  "referenceUncompressedBytes": 89533
+ },
+ "short.3n1ab7ap8fy283932-professional-valuation-corrupted": {
+  "split": "short",
+  "stem": "3N1AB7AP8FY283932_professional_valuation_corrupted",
+  "pdfSha256": "e90c4beca98df74689c8b32c96e832d5407bb6b95b9d531a6c98e145d162be1a",
+  "reference": "references/short/3n1ab7ap8fy283932-professional-valuation-corrupted.test.json.gz",
+  "referenceSha256": "94b313aea72b873835b4350ce1232b51c17d83d6a2ef54aad53f1f0bb44ef004",
+  "referenceUncompressedSha256": "54ce5f4cab3fe1229c29a37e772e1a564fa2ff3cb013101e9073da15e1abf75a",
+  "referenceUncompressedBytes": 83447
+ },
+ "short.593338187-200912-990pf-p0023": {
+  "split": "short",
+  "stem": "593338187_200912_990PF-p0023",
+  "pdfSha256": "5d70ec757c665ca2538117faf9716c926c5b949994a6df0822f8423f55ebadba",
+  "reference": "references/short/593338187-200912-990pf-p0023.test.json.gz",
+  "referenceSha256": "4a02df3c131dcafd3880987a9de55fd35c05d779d30f47053f095e43f40aa828",
+  "referenceUncompressedSha256": "ab909d54ca30c6eb7eb2f00b710cf7fb4e760afaa49bb818245a3833b6b5b206",
+  "referenceUncompressedBytes": 91421
+ },
+ "short.593338187-200912-990pf-p0024": {
+  "split": "short",
+  "stem": "593338187_200912_990PF-p0024",
+  "pdfSha256": "a5f6eadb94ecb254d27f60f0ca43bd7a438c1c7078962a296b4702ad01e3292d",
+  "reference": "references/short/593338187-200912-990pf-p0024.test.json.gz",
+  "referenceSha256": "a71c8697d33f1a346bbd4e98d587435f3be580a9ab8e766b7d0ccac69402c72f",
+  "referenceUncompressedSha256": "16c84f8bf9064d0ad4f363b0924396ae75e4bc9f17ec434270f883c259d50019",
+  "referenceUncompressedBytes": 101195
+ },
+ "short.593338187-200912-990pf-p0025": {
+  "split": "short",
+  "stem": "593338187_200912_990PF-p0025",
+  "pdfSha256": "e2d6a56db142fe85d4ce048fea7f525a9bfa6433e5654bfb5a4069a0f6ec3492",
+  "reference": "references/short/593338187-200912-990pf-p0025.test.json.gz",
+  "referenceSha256": "600791b03402920a8f1cda37eec8f2aedb9d33b49927cef78dae5641bf4b3de8",
+  "referenceUncompressedSha256": "51daf887253a795d65085dd67bdb17f6e4cdda9a074147d974496a03b3d5c400",
+  "referenceUncompressedBytes": 101221
+ },
+ "short.593338187-200912-990pf-p0026": {
+  "split": "short",
+  "stem": "593338187_200912_990PF-p0026",
+  "pdfSha256": "cba609ad1602769be08f49dc04444ee87a0494d4d28d252e4b8e4e418bbd6bc5",
+  "reference": "references/short/593338187-200912-990pf-p0026.test.json.gz",
+  "referenceSha256": "4d647545c7ea65ee4481585ef3fb3403ceda44fb5a0e8c5584ae2972bd7dcfb5",
+  "referenceUncompressedSha256": "9877bfa0dd752cf18d6bb50486987dbd41b39c9cc3a568dd8573dd5b3dbbb173",
+  "referenceUncompressedBytes": 91883
+ },
+ "short.593338187-200912-990pf-p0027": {
+  "split": "short",
+  "stem": "593338187_200912_990PF-p0027",
+  "pdfSha256": "6908617ae5617bf9e1eee314913203d8912d052e03bd3e76cc76e3b4b7df2607",
+  "reference": "references/short/593338187-200912-990pf-p0027.test.json.gz",
+  "referenceSha256": "87adb7c1ef1cab88e93535ba4953035be01460da1a4a33f8a31bd295bf2fbe0f",
+  "referenceUncompressedSha256": "c430649844603db804e20a6d5912c73c142136c3c22a0cfff95a789a4f45474b",
+  "referenceUncompressedBytes": 96626
+ },
+ "short.593338187-200912-990pf-p0030": {
+  "split": "short",
+  "stem": "593338187_200912_990PF-p0030",
+  "pdfSha256": "1e3a9d1abdd1123653312a88c4c63318d59225f616ab8c5fdf5b4ae6d3675782",
+  "reference": "references/short/593338187-200912-990pf-p0030.test.json.gz",
+  "referenceSha256": "11dd82be42d5c1b122ed5b5d6abcbdb28704c01b9cbaff875cde17d48aec341b",
+  "referenceUncompressedSha256": "205f6ec0207b16c40bd3bc56d043d593c26130d2454d697d6da634e479151306",
+  "referenceUncompressedBytes": 101372
+ },
+ "short.593338187-200912-990pf-p0031": {
+  "split": "short",
+  "stem": "593338187_200912_990PF-p0031",
+  "pdfSha256": "8786c0e901723ab90d95bd86547e5b74ed04f41d8719f5445506a33a62c75b9a",
+  "reference": "references/short/593338187-200912-990pf-p0031.test.json.gz",
+  "referenceSha256": "98ec14bd36ff876b65faeb8550c01ae7f18971507cc6693c5f8526971c1bafaa",
+  "referenceUncompressedSha256": "c70cf8b73354caa31e3b73c72cc4bfcaa7b43eed17b4cab72595adc8251eef73",
+  "referenceUncompressedBytes": 105929
+ },
+ "short.593338187-200912-990pf-p0032": {
+  "split": "short",
+  "stem": "593338187_200912_990PF-p0032",
+  "pdfSha256": "9949639ac32831cf8319a127cbd3e4fcdb96c124804bca352c75e67a3cb1cc88",
+  "reference": "references/short/593338187-200912-990pf-p0032.test.json.gz",
+  "referenceSha256": "f28a86cc1c8d41237270a24505ba9248145199eea32028d2566352c6833e2752",
+  "referenceUncompressedSha256": "ad2cbbfc9447837029996f448dafe0e22e3656f9cfb6095d667550569a8fd49c",
+  "referenceUncompressedBytes": 96603
+ },
+ "short.593338187-200912-990pf-p0033": {
+  "split": "short",
+  "stem": "593338187_200912_990PF-p0033",
+  "pdfSha256": "fc38c693fce73e9736ed37dd339686b1740e40e4725a5a27dcf9a9f7a50fc960",
+  "reference": "references/short/593338187-200912-990pf-p0033.test.json.gz",
+  "referenceSha256": "a8a3a3183d7de451f37b030a3ece8168be1402782ced6385a7fe81c507bfa435",
+  "referenceUncompressedSha256": "19a18c5a72a440f6cc77461c2b8db9c43d632683b09efc1c6008bd633daf8a01",
+  "referenceUncompressedBytes": 106752
+ },
+ "short.593338187-200912-990pf-p0034": {
+  "split": "short",
+  "stem": "593338187_200912_990PF-p0034",
+  "pdfSha256": "234e23685b437291e80a49797244958e0454f72c403735eecc94cc9c9980392c",
+  "reference": "references/short/593338187-200912-990pf-p0034.test.json.gz",
+  "referenceSha256": "290e07da6b8452e2063cb4199ec9496e019d0f028a4eef90fdbbc4eeff3aea42",
+  "referenceUncompressedSha256": "35963b7ce510d4ccabdb5a79316f150a6098ab24ff5dd8a95e3a541db8324ee3",
+  "referenceUncompressedBytes": 106191
+ },
+ "short.593338187-200912-990pf-p0035": {
+  "split": "short",
+  "stem": "593338187_200912_990PF-p0035",
+  "pdfSha256": "457569ef86f77865badbe5c8741cb7ff36f8f7fdb1e736fe27b07dd15052f503",
+  "reference": "references/short/593338187-200912-990pf-p0035.test.json.gz",
+  "referenceSha256": "252470734a73bc99b8b28395d8eac3e839dc3d7216f4a9367ce5748360b4da12",
+  "referenceUncompressedSha256": "d4cfda3b0567d11cb4d2d2ad6f118f1250426da64369e3db74e18d1f0724ee69",
+  "referenceUncompressedBytes": 105262
+ },
+ "short.593338187-200912-990pf-p0036": {
+  "split": "short",
+  "stem": "593338187_200912_990PF-p0036",
+  "pdfSha256": "1730c051085ca71ada2c1ee2ad718e1aec8e81ba09837d044878d6346ed6986c",
+  "reference": "references/short/593338187-200912-990pf-p0036.test.json.gz",
+  "referenceSha256": "e5f45108f34f7afdd201a5f2d6b1a400e203cca62dd39c784687c3ac038fb9dd",
+  "referenceUncompressedSha256": "a989a6841dead274c439f677dc4adad6770c37423dec072f54d1871c51d9e31a",
+  "referenceUncompressedBytes": 106916
+ },
+ "short.593338187-200912-990pf-p0037": {
+  "split": "short",
+  "stem": "593338187_200912_990PF-p0037",
+  "pdfSha256": "66012a0560e53420fd383ccdd0224fe8862e87edc2139c08b436544d7103f7e6",
+  "reference": "references/short/593338187-200912-990pf-p0037.test.json.gz",
+  "referenceSha256": "ef62df5c9a9d337c88ad7ce586ed202546bdb43c1c2c10f66bd5d291e09beb9b",
+  "referenceUncompressedSha256": "36ce9a61c81aa15e72bc93f234e283733fbad423f419ba17077cd0403068c39f",
+  "referenceUncompressedBytes": 102045
+ },
+ "short.593338187-200912-990pf-p0038": {
+  "split": "short",
+  "stem": "593338187_200912_990PF-p0038",
+  "pdfSha256": "ba3376f090a964b5a1a9953fe4b62c57203fbc938f54de45c53f24aaa49f7569",
+  "reference": "references/short/593338187-200912-990pf-p0038.test.json.gz",
+  "referenceSha256": "e59bf5ef68ae6d453aa9ca1d2d49337becefac919d072eefab1615beaf39e52d",
+  "referenceUncompressedSha256": "063dbefc202d037e87811bbd9c3506c61319993e1aef10e8cd15c5e6eaa2ea48",
+  "referenceUncompressedBytes": 106435
+ },
+ "short.7c-02014-h-12-5-20-2013-f-01083": {
+  "split": "short",
+  "stem": "7C-02014 H-12 5-20-2013 F-01083",
+  "pdfSha256": "601ccd331c6821f30113ca0b6869ad23a21561d36bace4cd3eac78f65767c8a7",
+  "reference": "references/short/7c-02014-h-12-5-20-2013-f-01083.test.json.gz",
+  "referenceSha256": "8823e5cfaa95d87d36a271364cfa7b94338baed3d3735164e6995d8d5dd33e66",
+  "referenceUncompressedSha256": "d3ef31f9270071ca358e2036f76057e83b9d6d61953619aa9648b67a44c12a7a",
+  "referenceUncompressedBytes": 68000
+ },
+ "short.7c-04947-h-12-12-7-2009-f-01079": {
+  "split": "short",
+  "stem": "7C-04947 H-12 12-7-2009 F-01079",
+  "pdfSha256": "0cf75a5a307d3446c48f5f5c5218bc796177c8ecbb539683d6da9cc2843b2e22",
+  "reference": "references/short/7c-04947-h-12-12-7-2009-f-01079.test.json.gz",
+  "referenceSha256": "fb745c90c7a2428270d1e58582c8bfba6504c11f4441eef228abdec1b99536f0",
+  "referenceUncompressedSha256": "8a564f6862e872d5f5f99e67bf4c1929e306f8944360d25d87de7bd23c070b8c",
+  "referenceUncompressedBytes": 67785
+ },
+ "short.aclu-cdwg-invoice": {
+  "split": "short",
+  "stem": "aclu_cdwg_invoice",
+  "pdfSha256": "8a87cfd1c8006b7f23c958de052b65316b2d39c32e1699f98861d938510f1c0b",
+  "reference": "references/short/aclu-cdwg-invoice.test.json.gz",
+  "referenceSha256": "f7a01bae6725b2786ad24aec8c455987f48989e3e8e5932af2bbb9856bbb463d",
+  "referenceUncompressedSha256": "0513def017fba9f0136ca4f485befb1be6c706dfd5ddd365a6b764817a483a26",
+  "referenceUncompressedBytes": 30940
+ },
+ "short.brand-price-list-lifescience-2024": {
+  "split": "short",
+  "stem": "brand_price_list_lifescience_2024",
+  "pdfSha256": "f25e9de511345bed35024a1c19ef76880a2427c676a2fe6cbdd82a2ca1ea86cc",
+  "reference": "references/short/brand-price-list-lifescience-2024.test.json.gz",
+  "referenceSha256": "c13ba76a4d3b0a04f57314943a1ef562802d39d75589619354713abd47eb8790",
+  "referenceUncompressedSha256": "5032d763c82fd2542a1687d607b0886cb5645bd13ad70a863ff28b8390ca00da",
+  "referenceUncompressedBytes": 289655
+ },
+ "short.brand-price-list-lifescience-2024-corrupted": {
+  "split": "short",
+  "stem": "brand_price_list_lifescience_2024_corrupted",
+  "pdfSha256": "7b2b45d19db204c2e1c7557d9b17a843737876faa5dfd82ba96da648df9b136b",
+  "reference": "references/short/brand-price-list-lifescience-2024-corrupted.test.json.gz",
+  "referenceSha256": "e9c4afa559c53cf6d86fac64330dad07ef7d43f89ca04430903b53bba14c6bb0",
+  "referenceUncompressedSha256": "2e17626738d7a4b3c0583eb0287631ce95c6ca48567a64cb47c07950c077685a",
+  "referenceUncompressedBytes": 234558
+ },
+ "short.budget-appendix-doe": {
+  "split": "short",
+  "stem": "budget_appendix_doe",
+  "pdfSha256": "7a2066a4e04327a913dad57a0644c6a3fa66aa4eb1dea6f042b25d533e45cbf2",
+  "reference": "references/short/budget-appendix-doe.test.json.gz",
+  "referenceSha256": "d01756345611fb75ee2171efac15ac433fa423c409a3b3ec3d967c618314a1c2",
+  "referenceUncompressedSha256": "63bb7e5630929267d66281a3f5f09aee78f93bbdb7eb14c2a4f18daea9868ecb",
+  "referenceUncompressedBytes": 173023
+ },
+ "short.budget-appendix-legis": {
+  "split": "short",
+  "stem": "budget_appendix_legis",
+  "pdfSha256": "436b2659c1002cb2e7aac4cc9cf3b421d251fedc99082eafd20072e38aba3afe",
+  "reference": "references/short/budget-appendix-legis.test.json.gz",
+  "referenceSha256": "c17204c1c3a8eda3962c2257410ee9738f935258ef856f159f95df29d5078588",
+  "referenceUncompressedSha256": "073260c611df9f3e8a082c1ec52c6703283af6d466430cc4c43e2b85b5682a6a",
+  "referenceUncompressedBytes": 129527
+ },
+ "short.ca-rad-crossover-inpatient-p5": {
+  "split": "short",
+  "stem": "ca_rad_crossover_inpatient_p5",
+  "pdfSha256": "a1b71ba11308fa832e235b62954bbb230fab77e921fc309805ebcec6c01c2bd2",
+  "reference": "references/short/ca-rad-crossover-inpatient-p5.test.json.gz",
+  "referenceSha256": "c13fc38afa464c8e5833cd8cfa9271f439e9274e620e1f0baccbe1cf4dacf719",
+  "referenceUncompressedSha256": "06951e7f730bc23d893685121d6a9d69924076acf0c27e32538a05d9e8fcf6cd",
+  "referenceUncompressedBytes": 40304
+ },
+ "short.ca-rad-crossover-inpatient-p5-corrupted": {
+  "split": "short",
+  "stem": "ca_rad_crossover_inpatient_p5_corrupted",
+  "pdfSha256": "a5b97b3ec0b114adba68d523bc9345e1d33134b098e189b8a5e08452043a60f8",
+  "reference": "references/short/ca-rad-crossover-inpatient-p5-corrupted.test.json.gz",
+  "referenceSha256": "52fd3821e931cb23f604d354dfc4f2bab9a31e627665ccb6ec7de604f5d97bfa",
+  "referenceUncompressedSha256": "030e0777d91771eef15d00968f827f30e121515eb57e7cfe76154192b4ab4e09",
+  "referenceUncompressedBytes": 37951
+ },
+ "short.ca-rad-crossover-outpatient-p5": {
+  "split": "short",
+  "stem": "ca_rad_crossover_outpatient_p5",
+  "pdfSha256": "f1391851e87db3dad74827f3a20eccb299861b87b34e0b0b71f0924e49fa3151",
+  "reference": "references/short/ca-rad-crossover-outpatient-p5.test.json.gz",
+  "referenceSha256": "f08d84ff44987a9d94212bf0e13461955b8fd52d471a19e55b297b37d143eec9",
+  "referenceUncompressedSha256": "2e9d68c009da342e9d9e0c1abeb4e15f69ab32fa942a3bcd943f67bf2c8b7eaf",
+  "referenceUncompressedBytes": 38158
+ },
+ "short.ca-rad-crossover-outpatient-p5-corrupted": {
+  "split": "short",
+  "stem": "ca_rad_crossover_outpatient_p5_corrupted",
+  "pdfSha256": "0045db2f577520af36c1bedda0886a413a4dc43f383901c4fc55608bc4549018",
+  "reference": "references/short/ca-rad-crossover-outpatient-p5-corrupted.test.json.gz",
+  "referenceSha256": "25bf5b8c958835cd8779202808a7fcc2dd2497233a9434015f961cec4f74daf6",
+  "referenceUncompressedSha256": "3798e6e2857a962284b260f56741cfa60c121046525ce3af35230485086f9659",
+  "referenceUncompressedBytes": 35893
+ },
+ "short.caterpillar-spec-sheet-312c-excavator": {
+  "split": "short",
+  "stem": "caterpillar_spec_sheet_312c_excavator",
+  "pdfSha256": "273da886c2e150c04d5577424a099a12369612317598aaca8f4900e5bb9a4fc7",
+  "reference": "references/short/caterpillar-spec-sheet-312c-excavator.test.json.gz",
+  "referenceSha256": "e24cd3164668c53e93997a6150939cb7286b0205bc0c8dbb1d05c00bc5f2a65d",
+  "referenceUncompressedSha256": "dd7e072c561425ba2557271047fb4135724bda052ca0f01dbf6aed4db3829449",
+  "referenceUncompressedBytes": 129777
+ },
+ "short.caterpillar-spec-sheet-312c-excavator-corrupted": {
+  "split": "short",
+  "stem": "caterpillar_spec_sheet_312c_excavator_corrupted",
+  "pdfSha256": "acae3c16a4e19dd75d4f1060e0d81a6dceda4c243f1de90ffe09bdae6b5bb414",
+  "reference": "references/short/caterpillar-spec-sheet-312c-excavator-corrupted.test.json.gz",
+  "referenceSha256": "85440453f29a4fabfa23b274ffaf2dba0d0c6812270424492c4af9024c094864",
+  "referenceUncompressedSha256": "59a7a70c116baedf60098181f78aaaac8b320b069d763bd10d5b49103fa54932",
+  "referenceUncompressedBytes": 119034
+ },
+ "short.caterpillar-spec-sheet-330-excavator": {
+  "split": "short",
+  "stem": "caterpillar_spec_sheet_330_excavator",
+  "pdfSha256": "521739ebf245900cac628bd7b424b7c67d9aac5101ccdf4e3ef7ce20cfdd6267",
+  "reference": "references/short/caterpillar-spec-sheet-330-excavator.test.json.gz",
+  "referenceSha256": "d34ed09e539427ade10d63dff924a1b5080af66e0693fa8914e4558ed3361632",
+  "referenceUncompressedSha256": "eeca6b488a7931784547ee52a8bb747c47d02e5994bda62114e0837eb93cd841",
+  "referenceUncompressedBytes": 126097
+ },
+ "short.caterpillar-spec-sheet-330-excavator-corrupted": {
+  "split": "short",
+  "stem": "caterpillar_spec_sheet_330_excavator_corrupted",
+  "pdfSha256": "1823bd680846485f668443b7d969b0d2f8f25e81401006fa768ca979e007b6ab",
+  "reference": "references/short/caterpillar-spec-sheet-330-excavator-corrupted.test.json.gz",
+  "referenceSha256": "7bb9c45bd6cc8f3b42b1323647d748af62be9c3a253795de0489e2aae5db7764",
+  "referenceUncompressedSha256": "2ac1b0444438ba3d1ee98b81dfdeddee1d6c8a28cfecb886a546a52782fc8a35",
+  "referenceUncompressedBytes": 116349
+ },
+ "short.cbp-7501-continuation-0001": {
+  "split": "short",
+  "stem": "cbp_7501_continuation_0001",
+  "pdfSha256": "eb4418971b4ccdbea1a78e456c304f91f65f5cc4d372ab215d7516f6f155a62a",
+  "reference": "references/short/cbp-7501-continuation-0001.test.json.gz",
+  "referenceSha256": "0a4a0c0f9afab262faada7636c562c1c4afdb09f5e9daea73d6fed4421c37f6e",
+  "referenceUncompressedSha256": "137b6fe6fe704766c1c3bbc68d879585932b22169e3c93a4a0e86c1f874b3e72",
+  "referenceUncompressedBytes": 109256
+ },
+ "short.cbp-7501-continuation-0002": {
+  "split": "short",
+  "stem": "cbp_7501_continuation_0002",
+  "pdfSha256": "dc6de6c12c8aa232225b4a4307c88e73e56060830457957f47fb8a58b8458858",
+  "reference": "references/short/cbp-7501-continuation-0002.test.json.gz",
+  "referenceSha256": "23505f257381a2a85e323a8cce4356c5b01977b7da03304734ed0f0652aaf3b5",
+  "referenceUncompressedSha256": "4119bbda092dc7166b121ed9b7cee67416eac72018a77cb7c79f685d4b68a356",
+  "referenceUncompressedBytes": 80951
+ },
+ "short.cbp-7501-continuation-0007": {
+  "split": "short",
+  "stem": "cbp_7501_continuation_0007",
+  "pdfSha256": "bad87db82d08420fa5e5c2bc1e0e24bb0b216434aa8095ef7c8d03f53298fdbf",
+  "reference": "references/short/cbp-7501-continuation-0007.test.json.gz",
+  "referenceSha256": "54e28de28237c38b8527b5be642cc757d58227cb53931185ea97a313280e1adc",
+  "referenceUncompressedSha256": "19959c44a2084b0c3257e9e1a4ea656e07630bba8ccfd4139af03e5f36f358a2",
+  "referenceUncompressedBytes": 70293
+ },
+ "short.cbp-7501-continuation-0016": {
+  "split": "short",
+  "stem": "cbp_7501_continuation_0016",
+  "pdfSha256": "bb9dd2dc1ff51415558f222793a9aad405530de7cbe4af43a0f76e83ec43d7e4",
+  "reference": "references/short/cbp-7501-continuation-0016.test.json.gz",
+  "referenceSha256": "d31b2f3f41d7f724ed1cd026dfdb23523d0bb024f099618a544293c26184c09c",
+  "referenceUncompressedSha256": "8884d609eba015c793734c57abf1d9742d54e792a3d057791eb4c5a8ce0a105f",
+  "referenceUncompressedBytes": 65140
+ },
+ "short.cbp-7501-continuation-0018": {
+  "split": "short",
+  "stem": "cbp_7501_continuation_0018",
+  "pdfSha256": "554b6a413f4b8187fdbb2444c145bed9b8a8981b80f3f3e4908d204ef9be6d3d",
+  "reference": "references/short/cbp-7501-continuation-0018.test.json.gz",
+  "referenceSha256": "c773b3397469ecc6caa6d99a5b366c2350766da6257b5281235c47f940daedef",
+  "referenceUncompressedSha256": "0526c53aa423f93a131dae5721feea88e359c33e69403defb59e99f0e14603d9",
+  "referenceUncompressedBytes": 400131
+ },
+ "short.ccc-online-0005-american-family-chevrolet-sonic": {
+  "split": "short",
+  "stem": "ccc_online_0005_american_family_chevrolet_sonic",
+  "pdfSha256": "01627e30b05293fed5e878faedeeb9e810a125181de7a6993caecaa949774986",
+  "reference": "references/short/ccc-online-0005-american-family-chevrolet-sonic.test.json.gz",
+  "referenceSha256": "1f9fea1a85ac51411c035b340fb5ebc27610c70d9e80835f1b4d3cf4104f5538",
+  "referenceUncompressedSha256": "4c63bd8105aede46f9311955b4c6195b800a4fee60e34c3c2a4e75314e45c062",
+  "referenceUncompressedBytes": 71538
+ },
+ "short.ccc-online-0005-american-family-chevrolet-sonic-corrupted": {
+  "split": "short",
+  "stem": "ccc_online_0005_american_family_chevrolet_sonic_corrupted",
+  "pdfSha256": "b8315dc32c2a9392a8df9676984d9d7185770103d073608fb335bf62dbcff6b7",
+  "reference": "references/short/ccc-online-0005-american-family-chevrolet-sonic-corrupted.test.json.gz",
+  "referenceSha256": "8866560f75ec3e3b226d9d4ff04f6c01261b2e246ad448e55999254d976f1493",
+  "referenceUncompressedSha256": "55891fe65269bc66c30ac3746d3cc60546530d5f4442969c4bca5129bf624db3",
+  "referenceUncompressedBytes": 62711
+ },
+ "short.ccc-online-0006-esurance-toyota-rav4": {
+  "split": "short",
+  "stem": "ccc_online_0006_esurance_toyota_rav4",
+  "pdfSha256": "2f7ce7cf8292565f19fd458759fa232fcce7c5019ddffe99a9809dbeebd20d30",
+  "reference": "references/short/ccc-online-0006-esurance-toyota-rav4.test.json.gz",
+  "referenceSha256": "31f8146b49f67536fa9280b0bbdabb0b487e78886703849b6241e55dd736957f",
+  "referenceUncompressedSha256": "7a687476598f0e814d154c6f0aac5c07e48a96a8ef0db9e6a7d1341e0ce5a11b",
+  "referenceUncompressedBytes": 84294
+ },
+ "short.ccc-online-0006-esurance-toyota-rav4-corrupted": {
+  "split": "short",
+  "stem": "ccc_online_0006_esurance_toyota_rav4_corrupted",
+  "pdfSha256": "a708438680dd52b4e3555f32e32370fff2e9e9d6de33ec8a03c58bff29763450",
+  "reference": "references/short/ccc-online-0006-esurance-toyota-rav4-corrupted.test.json.gz",
+  "referenceSha256": "d2400028a1e40e088fc8ea441b1f96f068ed845c70783ba1a88bcce8106c7fb4",
+  "referenceUncompressedSha256": "efa67cf5abdf3b5cc77c2e5e802bedb77c87650d43fe943168c6d74ab460f4e3",
+  "referenceUncompressedBytes": 70450
+ },
+ "short.census-statab": {
+  "split": "short",
+  "stem": "census_statab",
+  "pdfSha256": "f02c347dfe01e5720aff8d532933a8e478e6abf52a21a1af16a31fc86f6194d6",
+  "reference": "references/short/census-statab.test.json.gz",
+  "referenceSha256": "3de11d77d3df961617e931f645f7b3d55fff0abccde32ae020dfb450a83482b5",
+  "referenceUncompressedSha256": "48398df5364ad2ef712b4b817085f314f3358076f3cbcdea560d2fadd70d4d1b",
+  "referenceUncompressedBytes": 104848
+ },
+ "short.census-statab-12s0035": {
+  "split": "short",
+  "stem": "census_statab_12s0035",
+  "pdfSha256": "46525faea141ed004b57ec485f58eac0cef9a7360ab7671e9af47f8695de0bf5",
+  "reference": "references/short/census-statab-12s0035.test.json.gz",
+  "referenceSha256": "273cb2214f1d9d8271da5cd34d912445f50237bbb80fcf0bfa64035831ca2fc7",
+  "referenceUncompressedSha256": "3c76b0b44da6490b715f4822c7c3fea2ae575cfa0714aafed469e348116ad53f",
+  "referenceUncompressedBytes": 77447
+ },
+ "short.census-statab-12s0711": {
+  "split": "short",
+  "stem": "census_statab_12s0711",
+  "pdfSha256": "08bace05a48f2ec0f5a8cd07c8c2fe52ddb6240d597fb8e489acdf678e299a44",
+  "reference": "references/short/census-statab-12s0711.test.json.gz",
+  "referenceSha256": "542ed506e0c7f21c8eba2376b6d5d822e4e3a9a0b0891fc01b9c8cb8a89f2206",
+  "referenceUncompressedSha256": "f8310c8708ef0d19c93019a93d92ab593b539aed3908dbbfcf93cb48abc3027c",
+  "referenceUncompressedBytes": 116674
+ },
+ "short.census-statab-employment": {
+  "split": "short",
+  "stem": "census_statab_employment",
+  "pdfSha256": "2745b48bd1458ba2324b0009bcf8ca8784164e39babb75985d3257445cf71bf2",
+  "reference": "references/short/census-statab-employment.test.json.gz",
+  "referenceSha256": "380c12a7c609b478104eb96537703492928d890a14846f9403a22ab816a528db",
+  "referenceUncompressedSha256": "72f348eea1055f35dd9ca23704243db45c4f8bcc5852dc37023cbf89f01eaeb2",
+  "referenceUncompressedBytes": 134932
+ },
+ "short.census-statab-income-by-state": {
+  "split": "short",
+  "stem": "census_statab_income_by_state",
+  "pdfSha256": "7c61ade898ba39371b58387bcd8bd97913094fc06b23a03cb1e65323d032ff5d",
+  "reference": "references/short/census-statab-income-by-state.test.json.gz",
+  "referenceSha256": "1bcb33826e931a5465e1a9875b062c0adf41684f476ecbb14919e2f33d079b8f",
+  "referenceUncompressedSha256": "3ecf81675a686be478d7b51e6aaba1d0eba600c36e9df3862e4fbfcfbc5704cb",
+  "referenceUncompressedBytes": 105296
+ },
+ "short.cfpb-closing-disclosure-filled-sample": {
+  "split": "short",
+  "stem": "cfpb_closing-disclosure_filled-sample",
+  "pdfSha256": "9f5dc39bf904a75c6a43266fed3c0617e93cdaef4ed770861a33ce5cd1ac9c1b",
+  "reference": "references/short/cfpb-closing-disclosure-filled-sample.test.json.gz",
+  "referenceSha256": "66ececa2d7b6d57c3b9b2770d837a3211841e00cc642006a2107be44dbad4c2d",
+  "referenceUncompressedSha256": "78b0c2fd0f951b6d0821c1ec29884510bd0cbba7ca7801311f25cb375369da04",
+  "referenceUncompressedBytes": 147451
+ },
+ "short.cfpb-closing-disclosure-filled-sample-corrupted": {
+  "split": "short",
+  "stem": "cfpb_closing-disclosure_filled-sample_corrupted",
+  "pdfSha256": "257964ee735970ddf25d6dd56b3e34af80fcca8c473f9cc79eb8388ea253bc7b",
+  "reference": "references/short/cfpb-closing-disclosure-filled-sample-corrupted.test.json.gz",
+  "referenceSha256": "bac1ab414a5b0db9c55298bd0f73c0bb636f23a98a103a3fc2568fa319865e1a",
+  "referenceUncompressedSha256": "c93c05c271e975d4d451ff7359e6f2c935cd1e31d48dab85d096257f30755189",
+  "referenceUncompressedBytes": 127883
+ },
+ "short.cfpb-closing-disclosure-h25e": {
+  "split": "short",
+  "stem": "cfpb_closing-disclosure_H25E",
+  "pdfSha256": "75611b4dded3424d71aa46b4716324bd75d35e248e6d1cf1ecdb5b703b6e4fc6",
+  "reference": "references/short/cfpb-closing-disclosure-h25e.test.json.gz",
+  "referenceSha256": "b6dfe97e9bdea6699d7d76a5743fdafb8a5bb5ddf0861b4424d4db7cf05c11ba",
+  "referenceUncompressedSha256": "2797a68c88ae76447c37e6d9949f6d49327d0726e6425f08fc0dc52a50627fbd",
+  "referenceUncompressedBytes": 120285
+ },
+ "short.cfpb-closing-disclosure-h25e-corrupted": {
+  "split": "short",
+  "stem": "cfpb_closing-disclosure_H25E_corrupted",
+  "pdfSha256": "a889c5b7a0d82e15fd99a7c47dd49a1dd245f5175623ade64758d9c71d056d16",
+  "reference": "references/short/cfpb-closing-disclosure-h25e-corrupted.test.json.gz",
+  "referenceSha256": "4c890fd94f3f4b0dd09d12ab044897bb5a57122e796929858ad822966f81aa95",
+  "referenceUncompressedSha256": "453d9f8ee71d7e37da4bf815f2e6bff9cad81208e2e047b07227e9897b5ff863",
+  "referenceUncompressedBytes": 107137
+ },
+ "short.cfpb-closing-disclosure-h25f": {
+  "split": "short",
+  "stem": "cfpb_closing-disclosure_H25F",
+  "pdfSha256": "1a1de1fbddb2f6f26f3227195406f369e1c4aba0b15729bda35917d20a81bfa0",
+  "reference": "references/short/cfpb-closing-disclosure-h25f.test.json.gz",
+  "referenceSha256": "c8f74d6150a49b08316946673df2badcb89facde99a923f68890abdb531589fc",
+  "referenceUncompressedSha256": "3db5c3600cb50120dfd9cc1607586c20ab7441d50260c279530ab3504cf1347a",
+  "referenceUncompressedBytes": 48449
+ },
+ "short.cfpb-closing-disclosure-h25f-corrupted": {
+  "split": "short",
+  "stem": "cfpb_closing-disclosure_H25F_corrupted",
+  "pdfSha256": "32881402fe099d28dca393e60c9b94559161ac511c854f7cd1f7aec51b9fbaff",
+  "reference": "references/short/cfpb-closing-disclosure-h25f-corrupted.test.json.gz",
+  "referenceSha256": "37bc4e336cb720635213f7b2888d4a4998365dca1f37f55f3e2c008ec96df69f",
+  "referenceUncompressedSha256": "a17fd41b51bc905af9f06567bf2823222ee6d3f6a071f62a2ae02d8866ba334d",
+  "referenceUncompressedBytes": 46817
+ },
+ "short.dc-pepco-residential-bill": {
+  "split": "short",
+  "stem": "dc-pepco-residential-bill",
+  "pdfSha256": "8796ed60843ea1a0c779b95f1564ac8130bdab3b6effba09353cec217cbac119",
+  "reference": "references/short/dc-pepco-residential-bill.test.json.gz",
+  "referenceSha256": "52330c18dc92fa821cd0dbbe91eaf0dd7a794d4b40a9a7930ee7fcde0b538c52",
+  "referenceUncompressedSha256": "35a06a1cde8b3a12f4ae7fe6872eb0b27fa0208cb625935296e478acd787afff",
+  "referenceUncompressedBytes": 21138
+ },
+ "short.dd1155-schedule-continuation-0002": {
+  "split": "short",
+  "stem": "dd1155_schedule_continuation_0002",
+  "pdfSha256": "dca8584ecda4bbba8418a0bfcfa43f3a9f97318d4b7aa64f055c3d9c12c53d5e",
+  "reference": "references/short/dd1155-schedule-continuation-0002.test.json.gz",
+  "referenceSha256": "48376f13f37bf699ad3ce368bc6f0e90d653f2e027774fbd5f0fd21ca757a8a6",
+  "referenceUncompressedSha256": "8953cdf2223695c93fa1cad02f3a843ef81704b59e480bed70e51ce4ba961153",
+  "referenceUncompressedBytes": 19583
+ },
+ "short.dd1155-schedule-continuation-0008": {
+  "split": "short",
+  "stem": "dd1155_schedule_continuation_0008",
+  "pdfSha256": "d23348a012161e4fe9f438053f082f3fed9e48a2fae09ece92c5e4d296eb5914",
+  "reference": "references/short/dd1155-schedule-continuation-0008.test.json.gz",
+  "referenceSha256": "f25747132001dd9e1caa74324e2960f5db35247254bd6c85f45dfe64eed7bb12",
+  "referenceUncompressedSha256": "280b45947fd6eb9095cf272075a7a96d1651fd5d59df2940d18e12a0c6eff06a",
+  "referenceUncompressedBytes": 22029
+ },
+ "short.fidelity-0002-sample": {
+  "split": "short",
+  "stem": "fidelity_0002_sample",
+  "pdfSha256": "7ef11e73f6097c0473cbd6fda2dc04a58817582be1273bfc0703d9b50b58a50f",
+  "reference": "references/short/fidelity-0002-sample.test.json.gz",
+  "referenceSha256": "06cd5d2e64507c0534d061b2348c880329a85b0d48d12121700b2812a7c90487",
+  "referenceUncompressedSha256": "d113f70b018b2374170e168160420382540f7b67d0f90d140b5de821d33dea03",
+  "referenceUncompressedBytes": 73158
+ },
+ "short.fort-bend-operativeiq-invoice": {
+  "split": "short",
+  "stem": "fort_bend_operativeiq_invoice",
+  "pdfSha256": "b260a7591b54983e0e04f696a6a508f2fdfde1db2038ea3f77527c7ee79285b2",
+  "reference": "references/short/fort-bend-operativeiq-invoice.test.json.gz",
+  "referenceSha256": "914afd0a8536fe1f1d063bf71dfb921ee198d22ec79e24b32812959b50765e6e",
+  "referenceUncompressedSha256": "f8f2f69e366d5d93914f2f281111f9a71d33a8fcbb002b530a3ca726874c4473",
+  "referenceUncompressedBytes": 30942
+ },
+ "short.golden-corral-receipt-refugio-county-auditor": {
+  "split": "short",
+  "stem": "golden_corral_receipt_refugio_county_auditor",
+  "pdfSha256": "77109a6f067ff1f62dc8342dd47db3228cf7be53ab0f0b50b1ea8f6b442daf01",
+  "reference": "references/short/golden-corral-receipt-refugio-county-auditor.test.json.gz",
+  "referenceSha256": "d17dc1e9d1e67d4ddfc318f8fb0ba6bddcb9c8f2f3aa370bc475ca8cc5ecde79",
+  "referenceUncompressedSha256": "358710ba4232698250a0c68c60227ed7b1a7de8429dd66040f61a989f06d5cba",
+  "referenceUncompressedBytes": 21807
+ },
+ "short.grafton-isotrope-invoice-19503": {
+  "split": "short",
+  "stem": "grafton_isotrope_invoice_19503",
+  "pdfSha256": "7b6f8dba51da521091b8f14e46572fba0a50b4069bac899b51284e7970f1e519",
+  "reference": "references/short/grafton-isotrope-invoice-19503.test.json.gz",
+  "referenceSha256": "4cbb4a5db996646df4421cd51bbdb8bdc1dbceaaa15951b9995c249cb9acdc4c",
+  "referenceUncompressedSha256": "473a5f3f8dd6aa3e4cc4cd5c44d83309e3ec9ff60aa69a4dc24d9655889ed705",
+  "referenceUncompressedBytes": 30645
+ },
+ "short.gsa-mas-it-labor-0004": {
+  "split": "short",
+  "stem": "gsa_mas_it_labor_0004",
+  "pdfSha256": "26f6c7b1f91464b24b9b414ab96e130001e2eebbb8a0f2dd5018132dfe535c15",
+  "reference": "references/short/gsa-mas-it-labor-0004.test.json.gz",
+  "referenceSha256": "1bad6f5d016f092c0322cf41547e5d97e2f01ee4ddd2f0740cabc5b2d63a2909",
+  "referenceUncompressedSha256": "91d6ce223d1b2d98b780447df4927abd59db70e94740185940ed90592a9c5758",
+  "referenceUncompressedBytes": 55627
+ },
+ "short.gsa-mas-it-labor-0020": {
+  "split": "short",
+  "stem": "gsa_mas_it_labor_0020",
+  "pdfSha256": "d23c37fe2190868ade379087eeaa8f692d7f17becdf0a5c9fc35daa0b6888952",
+  "reference": "references/short/gsa-mas-it-labor-0020.test.json.gz",
+  "referenceSha256": "92552e9b0e6ce0e0335e0a547570802ca2475471f421a85698fdf85f8a1318e7",
+  "referenceUncompressedSha256": "eabda6efb4399eca7c49a079f4145d2ff88acbe92b5e8982b069474bf9b9f3e2",
+  "referenceUncompressedBytes": 56410
+ },
+ "short.h5filing-45659-1": {
+  "split": "short",
+  "stem": "h5Filing-45659-1",
+  "pdfSha256": "377c9c0028e5ff234b6b69e97841393ff51e24932000bafd10face8b51039ebd",
+  "reference": "references/short/h5filing-45659-1.test.json.gz",
+  "referenceSha256": "fb50bf717a61cefbf3f1e253dfb303ecd2ecb2aed3b82e8ccfe2e5c8e3b06385",
+  "referenceUncompressedSha256": "35cbd1899bdfdf1faf7791fbcec8b5b6c2c8504697de39487cac8b9b10435cd3",
+  "referenceUncompressedBytes": 60101
+ },
+ "short.h5filing-45884-1": {
+  "split": "short",
+  "stem": "h5Filing-45884-1",
+  "pdfSha256": "50f579794bbf055a921dbf240c56b953bcdd22b5639ea97fc981ab8cb8832155",
+  "reference": "references/short/h5filing-45884-1.test.json.gz",
+  "referenceSha256": "732fb3216be7189d38cf066d480e0b1e3d07fdd43f9751b34d307df39a8ccc67",
+  "referenceUncompressedSha256": "393234c9e8c8b6ff9e59b5abe32de54201cf0f915cdff68833b54948a288ce03",
+  "referenceUncompressedBytes": 61356
+ },
+ "short.h5filing-45887-1": {
+  "split": "short",
+  "stem": "h5Filing-45887-1",
+  "pdfSha256": "6bf704f88102a145e77602cdefe532ec0cc1edd5cdeffc1ca87599d80761e8db",
+  "reference": "references/short/h5filing-45887-1.test.json.gz",
+  "referenceSha256": "86d290caa86bc5653a254df484587201d468b31971b5988e27349225bec5dd42",
+  "referenceUncompressedSha256": "9907f68266648cd43defa106ad473f139c7f2701dd85f0bf1c97072177ce81fa",
+  "referenceUncompressedBytes": 61406
+ },
+ "short.h5filing-45919-1": {
+  "split": "short",
+  "stem": "h5Filing-45919-1",
+  "pdfSha256": "24b60d5581f9401bbfacd5a698f4f8f71e57f05afdf7b41d46c1e032e307a2a8",
+  "reference": "references/short/h5filing-45919-1.test.json.gz",
+  "referenceSha256": "23e78c9358f508eb1fc453539c04862b5c8b1324fd5df1b62d263c102dcde754",
+  "referenceUncompressedSha256": "0af809b4908679fee6a360be55a38364de7d1a1a2d88c934a66a68b84447b4c6",
+  "referenceUncompressedBytes": 64364
+ },
+ "short.h5filing-46302-1": {
+  "split": "short",
+  "stem": "h5Filing-46302-1",
+  "pdfSha256": "833f6818b88176b84e287ad3899a4f02c8cd5c150d73a05db45a507d9c2aad44",
+  "reference": "references/short/h5filing-46302-1.test.json.gz",
+  "referenceSha256": "d23a24389b346ca2eb3377e0af3b001053d0dc24f60fae1da8a0d6c10f0d664f",
+  "referenceUncompressedSha256": "4c5b507a321929f8f62ba8e1562bb9c0f0644ac1ca82dfed4bf8071c5c775fef",
+  "referenceUncompressedBytes": 67543
+ },
+ "short.h5filing-46383-1": {
+  "split": "short",
+  "stem": "h5Filing-46383-1",
+  "pdfSha256": "bfce0614803b3333a6778ee6b0e3f8b238d6095a82ee321624ad2e8cb1780018",
+  "reference": "references/short/h5filing-46383-1.test.json.gz",
+  "referenceSha256": "dfd924a004c8bfbf20e6a9aa73f18e454326439399ea7fd6c00e4cb692a79c16",
+  "referenceUncompressedSha256": "1f2b895162d7cad23aa0420e2432108e393159370d91cc0d68ad078837469a27",
+  "referenceUncompressedBytes": 59868
+ },
+ "short.h5filing-46384-1": {
+  "split": "short",
+  "stem": "h5Filing-46384-1",
+  "pdfSha256": "7ef1679349e04871c2799c991e4797a055ee0ed5dc64eead54dd4691ad936996",
+  "reference": "references/short/h5filing-46384-1.test.json.gz",
+  "referenceSha256": "c2262622abfa3703cc2d276631b9f3b817e51c2bc300cb52a65ca24eb4b71c53",
+  "referenceUncompressedSha256": "8a9aa33d8f04e486856d676391c61e9c29ec630743cef910fc8422a217cb0f8f",
+  "referenceUncompressedBytes": 59852
+ },
+ "short.h5filing-46780-1": {
+  "split": "short",
+  "stem": "h5Filing-46780-1",
+  "pdfSha256": "ff6508315b3284186e922fe6bfb831db9c93173e70519da3c19383c20c8bcb63",
+  "reference": "references/short/h5filing-46780-1.test.json.gz",
+  "referenceSha256": "60168c5ff7dc4cf1c6766982dc2e7ca58662f35022d365e15921390a1f14da6b",
+  "referenceUncompressedSha256": "29bc5256644e7ad175208dbd123b41c2f1f31979a26bc9387a258a2be9b2361c",
+  "referenceUncompressedBytes": 59694
+ },
+ "short.h5filing-47175-1": {
+  "split": "short",
+  "stem": "h5Filing-47175-1",
+  "pdfSha256": "316bb09a40e54407734ccdbdedb1b76409fac96ce32929f7729d08cf8af5f547",
+  "reference": "references/short/h5filing-47175-1.test.json.gz",
+  "referenceSha256": "9a42f969fc07ecd0605a673ef33cdc72c54adeaf5d60d07fa5d75a4fdc55ab08",
+  "referenceUncompressedSha256": "0a92c2d9584282893bcc9a19204da4ebb7c3d11cbb1d1bc1e5275f77f2c359cf",
+  "referenceUncompressedBytes": 61564
+ },
+ "short.h5filing-48982-1": {
+  "split": "short",
+  "stem": "h5Filing-48982-1",
+  "pdfSha256": "47c32419d0b4a13e888b4355043cc546c67e227865930346fc5001720db31d6e",
+  "reference": "references/short/h5filing-48982-1.test.json.gz",
+  "referenceSha256": "e3c0e6deabfd8eeb16d603abd67d9f812df35545c1f8a6b7ad64fb0b793f2cc0",
+  "referenceUncompressedSha256": "be32004973c55d58ce6b55b4cb6f5772239648e326acccf549c9cb3d818e14c2",
+  "referenceUncompressedBytes": 61452
+ },
+ "short.h5filing-49070-1": {
+  "split": "short",
+  "stem": "h5Filing-49070-1",
+  "pdfSha256": "d04a256609405828f96820307a5051023b549675d5d3e53996d36630cd9dd544",
+  "reference": "references/short/h5filing-49070-1.test.json.gz",
+  "referenceSha256": "271851fa945d406215abe51948198d95ed8835980005249387fa9395d7d7741d",
+  "referenceUncompressedSha256": "2c5e792c0b53ca9b31d1c48208fa1b0b51ca149939f635e4a1a65fb1799e56db",
+  "referenceUncompressedBytes": 61239
+ },
+ "short.h5filing-50745-2": {
+  "split": "short",
+  "stem": "h5Filing-50745-2",
+  "pdfSha256": "6202430be71d2c5ab414ab5882f8e7fdd5b4f1b09c204c7447e93dad6f51aa46",
+  "reference": "references/short/h5filing-50745-2.test.json.gz",
+  "referenceSha256": "7068a8e3029cc0abccf046d010ae30ffaf56d5df659917ce8470fc204fe3980d",
+  "referenceUncompressedSha256": "31c74b0da39a8a900cfe5faecec108799239ee3deb9a45a273ee36f144981c1e",
+  "referenceUncompressedBytes": 61525
+ },
+ "short.h5filing-66006-1": {
+  "split": "short",
+  "stem": "h5Filing-66006-1",
+  "pdfSha256": "d211bca5823c77ea72d892eceebcf0af7203d12483f1efdd19b88640690cd4a5",
+  "reference": "references/short/h5filing-66006-1.test.json.gz",
+  "referenceSha256": "fb8377cee8e3e2b01475164e8251ff6f0e8fbb48f34e43aa2017ca55f2ff40d3",
+  "referenceUncompressedSha256": "461e8e32e1a023a14aec64b4ee69ac763d1a397532bbce38a8706a1b486fda0e",
+  "referenceUncompressedBytes": 61389
+ },
+ "short.h9-53-1621-1656": {
+  "split": "short",
+  "stem": "H9-53-1621_1656",
+  "pdfSha256": "91043855cae1445c5ad336624cfead3cb8adfa9d6e1467f265ff5567cf6ddaf8",
+  "reference": "references/short/h9-53-1621-1656.test.json.gz",
+  "referenceSha256": "8dea17d5e07e842119e7c795e18613e73de12bf874786fc9c10e0b8cae0e965d",
+  "referenceUncompressedSha256": "ca55841227c5d7e75c72dbeb67c876be67d40859855f6393f379641c2a3f42b7",
+  "referenceUncompressedBytes": 50849
+ },
+ "short.h9-53-2119-2144": {
+  "split": "short",
+  "stem": "H9-53-2119_2144",
+  "pdfSha256": "5c50024d0b251a6457c906f191c444d8ab3b13b455126d8f703c42ba1ca0b422",
+  "reference": "references/short/h9-53-2119-2144.test.json.gz",
+  "referenceSha256": "7d282fe27b877ffdd1f18094f11185324f8297b1f69e900e25a8372a20a3d4ed",
+  "referenceUncompressedSha256": "604e630e7c67d40b594635577e139ce5762441d425c266544ae6beb1b6eca38d",
+  "referenceUncompressedBytes": 51121
+ },
+ "short.h9-53-23-23": {
+  "split": "short",
+  "stem": "H9-53-23_23",
+  "pdfSha256": "24edfbc5a9f677789b671a025035040f940236bc67eaa8456566d7ecc61ed7f0",
+  "reference": "references/short/h9-53-23-23.test.json.gz",
+  "referenceSha256": "a2355c884c15aa2518c8b2c0f065be90339cbaa7dc681b1550e6a27246b8746a",
+  "referenceUncompressedSha256": "9f0d2bd38cd1b9416c297e9986345c1902af29aff46c82ae456c2a9231487278",
+  "referenceUncompressedBytes": 50345
+ },
+ "short.h9-53-24-24": {
+  "split": "short",
+  "stem": "H9-53-24_24",
+  "pdfSha256": "b1442c68ee2835c7d4322c8118442280cfb8198ec4cb4872f17e92ee92654a69",
+  "reference": "references/short/h9-53-24-24.test.json.gz",
+  "referenceSha256": "268d6226cb223c4aa437977f50e383d64a681c24286e22e0fbea4af603288a61",
+  "referenceUncompressedSha256": "1d146021e1451a6def1c2fe96d609e325e279422d6df13278ecc847728b85e1e",
+  "referenceUncompressedBytes": 50765
+ },
+ "short.h9-53-30-30": {
+  "split": "short",
+  "stem": "H9-53-30_30",
+  "pdfSha256": "7903f5c7ed4f9cd5f0a4dea400f509c616738be7a8ffe327635d15101611d3b1",
+  "reference": "references/short/h9-53-30-30.test.json.gz",
+  "referenceSha256": "900e4ce9b68e02856dd2e4d97cf0798b2f2f5439cc9e51b5798b033b171121d1",
+  "referenceUncompressedSha256": "54099af9fe593b63050c27f18c6decbc8af2bba7a39ccfc88883b9372a1499ac",
+  "referenceUncompressedBytes": 50951
+ },
+ "short.h9-53-31-31": {
+  "split": "short",
+  "stem": "H9-53-31_31",
+  "pdfSha256": "bb59dc4e7e4d4906d52ce3763901ffd41624449318af43307ba59531466257d5",
+  "reference": "references/short/h9-53-31-31.test.json.gz",
+  "referenceSha256": "eaa5b0db52e7b54fbdfbd7e8acc1fd53cd92905ddcf5037aaf182400153cdb5a",
+  "referenceUncompressedSha256": "26b52618f9b0e83566fe370f43708af7c595c1795e4f7de5a8edd989f2c3d33d",
+  "referenceUncompressedBytes": 51050
+ },
+ "short.h9-53-319-311": {
+  "split": "short",
+  "stem": "H9-53-319_311",
+  "pdfSha256": "28ad6ff2e0a4e430ed73e2ebdbab9be7180e0c30e40344da64d28468f9cf5efe",
+  "reference": "references/short/h9-53-319-311.test.json.gz",
+  "referenceSha256": "929c3f70248029f5a7f4a9060b3939dd88a34c4dd27d0dcd3ad89bd5bf5380bc",
+  "referenceUncompressedSha256": "758443db0e5bd283e43e9c1e5c5e321120f372fe26afeef186f7a472e38d7be5",
+  "referenceUncompressedBytes": 50354
+ },
+ "short.h9-53-32-32": {
+  "split": "short",
+  "stem": "H9-53-32_32",
+  "pdfSha256": "99d197d64fa621b8fc5caafaa1f893981ebb69f4b431c56477e2e4e35df459fa",
+  "reference": "references/short/h9-53-32-32.test.json.gz",
+  "referenceSha256": "e082ca2acbdca99a5e6fc1d8614bcdb39cfb87f446f4b262a7144431d9f6d5c7",
+  "referenceUncompressedSha256": "91b4d55141dfd3687704560b00c9c6cb79b1122d0af36cfc3488283193c433ff",
+  "referenceUncompressedBytes": 50618
+ },
+ "short.h9-53-514-1043": {
+  "split": "short",
+  "stem": "H9-53-514_1043",
+  "pdfSha256": "c754d48c9d5985ef14d5fb73261af439ecb507775e865b7515368b868da119ad",
+  "reference": "references/short/h9-53-514-1043.test.json.gz",
+  "referenceSha256": "8ed593c97a96d0f5e4926bb723c76a275170c4bc7e2b1c460f4dbc848eb1616d",
+  "referenceUncompressedSha256": "304912d32afbe24e2c8a7d4acce6f8575a8c59aea3b9851dd482a549c2a9aa5f",
+  "referenceUncompressedBytes": 54287
+ },
+ "short.h9-53-59-60": {
+  "split": "short",
+  "stem": "H9-53-59_60",
+  "pdfSha256": "3138b0b9eb5558bd7a4926da7fd6fcbe9dc6416d598bf3b8a45721151bfb28b4",
+  "reference": "references/short/h9-53-59-60.test.json.gz",
+  "referenceSha256": "100be2ccf3107b9edbe08890909aec234f58e146e6c06c500dbbe7925aacb382",
+  "referenceUncompressedSha256": "4c4de25ed4886bfb7fa0f93b1711ae590523fd3853de7fdf7a1d38f4334c9e6e",
+  "referenceUncompressedBytes": 50902
+ },
+ "short.h9-53-7226-7240": {
+  "split": "short",
+  "stem": "H9-53-7226_7240",
+  "pdfSha256": "0f7729ec4db3c679c0bc2c5d53b68c72799bb988a388d6d48caa214ef429b07c",
+  "reference": "references/short/h9-53-7226-7240.test.json.gz",
+  "referenceSha256": "c2c9e8577dc91b921c5fbb1eb7b5854793ba2fc4c4c41949a25bcb84841e3e43",
+  "referenceUncompressedSha256": "689ef0ce21119f18153c8c104d961d5d0e60227065ca038343a7e0725ddd6d15",
+  "referenceUncompressedBytes": 50876
+ },
+ "short.h9-53-7234-7248": {
+  "split": "short",
+  "stem": "H9-53-7234_7248",
+  "pdfSha256": "a231d4cca9d00885eec4d48b3658eaa4395fd21460dea411e1323dd968c16d4d",
+  "reference": "references/short/h9-53-7234-7248.test.json.gz",
+  "referenceSha256": "14151e295e26157cbf551ac498cd5cb60bad5ed7a0d8d3ad52a8451d7d60ec4b",
+  "referenceUncompressedSha256": "60874ce11a39eaf6826ade7a9138c4592fc9f88aee2015f953a4f011f6295192",
+  "referenceUncompressedBytes": 51168
+ },
+ "short.h9-53-7239-7253": {
+  "split": "short",
+  "stem": "H9-53-7239_7253",
+  "pdfSha256": "2af1284c9a65af93d12f3b0d723d6f4e4ad70b981c5778047e09e74d647067e2",
+  "reference": "references/short/h9-53-7239-7253.test.json.gz",
+  "referenceSha256": "91a1680be7e41d989cdb0a9d2891c6136cfcf9866544cd2e2d7b73aa5866c875",
+  "referenceUncompressedSha256": "966e5c32e78e3155b75fb8243c4a030b7279efa63bb6cc09e41babf53d3acee6",
+  "referenceUncompressedBytes": 50989
+ },
+ "short.h9-53-9349-9509": {
+  "split": "short",
+  "stem": "H9-53-9349_9509",
+  "pdfSha256": "b1c2ff4ee60678ce5a816e1a3d7615f4b9115d50bd516131fa2d207f1e455383",
+  "reference": "references/short/h9-53-9349-9509.test.json.gz",
+  "referenceSha256": "a16cf398dbc78192a340af99440ded4a87765dbbc2b156d2e7150764c9754ad3",
+  "referenceUncompressedSha256": "6b1342d65c4e4384748de7cdfdfe51d1fbbc5edd111bcf3ffe74d3101a5563bb",
+  "referenceUncompressedBytes": 50605
+ },
+ "short.h9-53-9386-9545": {
+  "split": "short",
+  "stem": "H9-53-9386_9545",
+  "pdfSha256": "083d79321c0a160e2ad2cc4a3cf31274016f6b9a4d041c766e4131224c474b96",
+  "reference": "references/short/h9-53-9386-9545.test.json.gz",
+  "referenceSha256": "13203d81d0f945fa5f2e485a1d618b26b70ca4ae68280aae70d9e78fb4658c73",
+  "referenceUncompressedSha256": "f244a1f97501eb72445cb8bc17fdb9aecc818a38c764e9e496af022326906fba",
+  "referenceUncompressedBytes": 50877
+ },
+ "short.hingham-grainger-invoice": {
+  "split": "short",
+  "stem": "hingham-grainger-invoice",
+  "pdfSha256": "41cb782032cca14b7625e7eb6ef41091b04f9ab62748b577c5011e8b66e401ab",
+  "reference": "references/short/hingham-grainger-invoice.test.json.gz",
+  "referenceSha256": "c7743131ae10d790d9c7921d1189eec369fbdf00afb12232340018a6d90798de",
+  "referenceUncompressedSha256": "242dc73b6832012a3f6b77f5fde5166ae35963b4c545fdf103b9c3dd8237b98a",
+  "referenceUncompressedBytes": 28565
+ },
+ "short.hingham-lowes-receipt": {
+  "split": "short",
+  "stem": "hingham_lowes_receipt",
+  "pdfSha256": "2a636b87a3a73becf52de2ecf9467be6144bf921fb4a93bb87870afe91cf485f",
+  "reference": "references/short/hingham-lowes-receipt.test.json.gz",
+  "referenceSha256": "828fb2d39109a54acdbd450faa47a6a9b4e6455586871be39b4f85a9e171b8fb",
+  "referenceUncompressedSha256": "23d5e99767b279fe1561ce5b650e889411936d5c72e2428116732dbedd4c367e",
+  "referenceUncompressedBytes": 23839
+ },
+ "short.hingham-wbmason-invoice": {
+  "split": "short",
+  "stem": "hingham-wbmason-invoice",
+  "pdfSha256": "ae91473d351decd2cd36ad4b8486d62f16dadd2393b3e42c3684e3c23090d701",
+  "reference": "references/short/hingham-wbmason-invoice.test.json.gz",
+  "referenceSha256": "d02e22d56cc9d7759391f335231c0ebbb8fecb9daca3664064c52a3c021f8cd7",
+  "referenceUncompressedSha256": "b43e60c8455389bfb01750887c1b29fbd92dcf9d4bb79809439400b5121c8dbd",
+  "referenceUncompressedBytes": 29234
+ },
+ "short.lancaster-county-ne-requisition-po-husker-steel": {
+  "split": "short",
+  "stem": "lancaster_county_ne_requisition_po_husker_steel",
+  "pdfSha256": "f1cda8d78cc6ff55d35fed5d4277f4b6ef2421690fb61b5cb71ea772bdb51dbd",
+  "reference": "references/short/lancaster-county-ne-requisition-po-husker-steel.test.json.gz",
+  "referenceSha256": "208999206f9a855b72b68948adbd740df42700b9eb4e78ac1cf0f8b00155e7e7",
+  "referenceUncompressedSha256": "5e723a581ac23e08f7f70a4aebbd5b1313c45ffb88cf9081d9f467cb40f78123",
+  "referenceUncompressedBytes": 30620
+ },
+ "short.lancaster-county-ne-requisition-po-husker-steel-corrupted": {
+  "split": "short",
+  "stem": "lancaster_county_ne_requisition_po_husker_steel_corrupted",
+  "pdfSha256": "47ec12bf52083e85e5bfa7197b22734195a0871e414a0e7b4db588df2b89f41c",
+  "reference": "references/short/lancaster-county-ne-requisition-po-husker-steel-corrupted.test.json.gz",
+  "referenceSha256": "772ee65f1184ff82bdcdaaf3eaad8de347ad2921dded2c48d492dd18b878f2e1",
+  "referenceUncompressedSha256": "4c7727cb331a197ba47189a8e22ed63d94219651c62e3a4b422fb04349a55c82",
+  "referenceUncompressedBytes": 25926
+ },
+ "short.mcdonalds-receipt-chicago-documentcloud": {
+  "split": "short",
+  "stem": "mcdonalds_receipt_chicago_documentcloud",
+  "pdfSha256": "7733dfb56fe7f3b58d5f9070463d1f9341a44794f871c5aaacccb6278ac5ddd6",
+  "reference": "references/short/mcdonalds-receipt-chicago-documentcloud.test.json.gz",
+  "referenceSha256": "a97912fbb77eef02a16cb98bd764c47a41dc66f23a5213907b7a50b6348a4b05",
+  "referenceUncompressedSha256": "dcc2a8423d6a60f563a99e61bfec512b28e0893294277428c176f83898e19d09",
+  "referenceUncompressedBytes": 26821
+ },
+ "short.mission-tx-tyler-invoice": {
+  "split": "short",
+  "stem": "mission-tx-tyler-invoice",
+  "pdfSha256": "e9f18a603c0f9ce128463d30e964b04058c22aaeda7098ca0703fdabe874694a",
+  "reference": "references/short/mission-tx-tyler-invoice.test.json.gz",
+  "referenceSha256": "2e357f2eea490e7e8f169f7a3ffdd66a5ceef8747cc5de06a9d98eb479ada5ad",
+  "referenceUncompressedSha256": "565619c31f791eaec49ff3448a6207cdbd2bd4b20170cbdded625184a28444fd",
+  "referenceUncompressedBytes": 45851
+ },
+ "short.ms-medicaid-ra-adjustments": {
+  "split": "short",
+  "stem": "ms_medicaid_ra_adjustments",
+  "pdfSha256": "7b9cc56d8d1cb0f1ee76789b390a4fa959dc8adb58c9b8707385ebd03924b592",
+  "reference": "references/short/ms-medicaid-ra-adjustments.test.json.gz",
+  "referenceSha256": "9a3642f06fa7287016610e8916cc591509eb5da0d815cae46e5112cd168605f5",
+  "referenceUncompressedSha256": "90912ea694b8a35e8571383f54a18b3098be091ee70b590f6d2c85ef6baa413b",
+  "referenceUncompressedBytes": 31395
+ },
+ "short.ms-medicaid-ra-adjustments-corrupted": {
+  "split": "short",
+  "stem": "ms_medicaid_ra_adjustments_corrupted",
+  "pdfSha256": "9b17b95061663faaa627a2fb38558cc2a4e030a7e9669755b1e0e2792a83bf4e",
+  "reference": "references/short/ms-medicaid-ra-adjustments-corrupted.test.json.gz",
+  "referenceSha256": "9709a8d3bb7394f2bfbd6bef14da4072d97933d3d708575ea3c1b62cf475d586",
+  "referenceUncompressedSha256": "f032be2d0889a223c1718279db4efbf88e90070e84b5ef546f2eb93a25b5c6ff",
+  "referenceUncompressedBytes": 28864
+ },
+ "short.ms-medicaid-ra-paid-denied-claims": {
+  "split": "short",
+  "stem": "ms_medicaid_ra_paid_denied_claims",
+  "pdfSha256": "75d97f5c16b858946167a98d2ceea215647971d2f2436283876c69e22a9bbc61",
+  "reference": "references/short/ms-medicaid-ra-paid-denied-claims.test.json.gz",
+  "referenceSha256": "8a1e3dfc5c33d8e0179fbcf5e763f06699af0141a752acb6dee840dd3ad8e5e3",
+  "referenceUncompressedSha256": "6d19c2d3e3b395e15e9dc1f0911a8a4ecbfe3e4285dcd58bfcd61d9bb8b038e5",
+  "referenceUncompressedBytes": 59131
+ },
+ "short.ms-medicaid-ra-paid-denied-claims-corrupted": {
+  "split": "short",
+  "stem": "ms_medicaid_ra_paid_denied_claims_corrupted",
+  "pdfSha256": "2d246cc02c1cfe0734485c0506b522c955d4873f6e07b7e93d0c479bd92f335f",
+  "reference": "references/short/ms-medicaid-ra-paid-denied-claims-corrupted.test.json.gz",
+  "referenceSha256": "65a6ba2e0e0cfba7f1c7746c547f3de020d0d733c9777bbc04eafcdbae5f6587",
+  "referenceUncompressedSha256": "b698ae2df2f7ccb4c6f2354414c24e2fef8e72f6dcdcdeae8fb0007af34c71ba",
+  "referenceUncompressedBytes": 53829
+ },
+ "short.nport-bullfinch-fund-inc": {
+  "split": "short",
+  "stem": "nport__bullfinch_fund_inc",
+  "pdfSha256": "4004554c5e453e3f87dda906117d5e8de35d38b011ef7f9ac81105c2b0807625",
+  "reference": "references/short/nport-bullfinch-fund-inc.test.json.gz",
+  "referenceSha256": "162e0670a010df0ab13a25a99df7bec500ae216c5a7fcd7fc43ad91b8933a17f",
+  "referenceUncompressedSha256": "43647762e40cc17ef5ffa977f970d4bdbe0f56eab9144653da9a0a5e0f57586f",
+  "referenceUncompressedBytes": 194303
+ },
+ "short.nport-gabelli-growth-fund-2025q4": {
+  "split": "short",
+  "stem": "nport__gabelli_growth_fund_2025q4",
+  "pdfSha256": "6b1890cc78823387e82f41c03913e8c5a3730414c54b685d6ea3ea9809e0e023",
+  "reference": "references/short/nport-gabelli-growth-fund-2025q4.test.json.gz",
+  "referenceSha256": "fdb1725f9468e80bdc8e23879b7057eb5f026cbbdf7d8ed2c7d80c5016167df6",
+  "referenceUncompressedSha256": "88e8f09646968efe091e5fb5155ed2521744312acfa6f7e18a8d05b17f6a73f3",
+  "referenceUncompressedBytes": 194300
+ },
+ "short.nport-oak-associates-funds": {
+  "split": "short",
+  "stem": "nport__oak_associates_funds",
+  "pdfSha256": "89f096790d5395eb0385fea5a387b1790069d4d94490ac5d38fcf910cd7bc0af",
+  "reference": "references/short/nport-oak-associates-funds.test.json.gz",
+  "referenceSha256": "26105752450f42f25b8c6ae897171fc7716851b38a9fe1704a25467769522d79",
+  "referenceUncompressedSha256": "18a3c3fc8bf9adea4398d0a987ec630d3abe26383e51c8f78be8970b4da1c26e",
+  "referenceUncompressedBytes": 179817
+ },
+ "short.oklahoma-county-purchase-order-avl-systems": {
+  "split": "short",
+  "stem": "oklahoma_county_purchase_order_avl_systems",
+  "pdfSha256": "da2b6b3d032eb37e19e37102892d414f92b229102ee090911b663d2db19d72fb",
+  "reference": "references/short/oklahoma-county-purchase-order-avl-systems.test.json.gz",
+  "referenceSha256": "2224dfdde60838bdf6c9fdc5f350b7ef092bc988c9b9517d7ef8f8f01b691f0d",
+  "referenceUncompressedSha256": "459c667160b918fab80e44f9118847ec951e64f0688c5808f671426e07fd75fb",
+  "referenceUncompressedBytes": 23623
+ },
+ "short.oklahoma-county-purchase-order-avl-systems-corrupted": {
+  "split": "short",
+  "stem": "oklahoma_county_purchase_order_avl_systems_corrupted",
+  "pdfSha256": "b170b8a09284b569e6ed8a0f99ae268d8cc70650266a8b0b2f9ab0eb01cfcbd3",
+  "reference": "references/short/oklahoma-county-purchase-order-avl-systems-corrupted.test.json.gz",
+  "referenceSha256": "9fcab101aaf10e42be3fef172e47b8011ae99599d682deba1e04369ed882028b",
+  "referenceUncompressedSha256": "2118ef8a69edc60f461d128d3f2563d4e08a7b6c7d9de8c1374a470fd9157591",
+  "referenceUncompressedBytes": 21930
+ },
+ "short.p18-28-1547": {
+  "split": "short",
+  "stem": "P18-28-1547",
+  "pdfSha256": "a5e745098890dda9548454a5569eea2ff88713994e6927863d448cd6dee0ee7d",
+  "reference": "references/short/p18-28-1547.test.json.gz",
+  "referenceSha256": "ee5b1b89faeb9dd82a4f7b5f6864e3eb44bd73330c86bf0fa9bf4728314a74fe",
+  "referenceUncompressedSha256": "c6a994df5887e83f2191104fb8510bfd406307e1fa31d3ac94bacb0e899d71a2",
+  "referenceUncompressedBytes": 60371
+ },
+ "short.p18-28-21-77": {
+  "split": "short",
+  "stem": "P18-28-21_77",
+  "pdfSha256": "f517d816d69d1d48c079ec6c23427301fd08a86efe0a2806beb97b205a2ac395",
+  "reference": "references/short/p18-28-21-77.test.json.gz",
+  "referenceSha256": "c8ff374f7c13d95cee2bbf14bace5c90f08ce6aa63891fe687f185b2fe0136c0",
+  "referenceUncompressedSha256": "ccb0ccb26e7f92dfe430abef6ed3b192c14244e0193f606ed7315a1b9e1665fb",
+  "referenceUncompressedBytes": 60581
+ },
+ "short.p18-28-35-39": {
+  "split": "short",
+  "stem": "P18-28-35_39",
+  "pdfSha256": "9c2eb3ad26045ddcf2ec50d751bcce3d15c5e3f581aabe4c594f270fbd2f0aff",
+  "reference": "references/short/p18-28-35-39.test.json.gz",
+  "referenceSha256": "16f1fccf11c395e0a790a4be894b172d863f3cc87a248ecfebe318a24543ec64",
+  "referenceUncompressedSha256": "8868484264144e881e14ee13ed7aa475cfb0ff16b28ec13e52878260ef209cbc",
+  "referenceUncompressedBytes": 61250
+ },
+ "short.p18-28-43-44": {
+  "split": "short",
+  "stem": "P18-28-43_44",
+  "pdfSha256": "bac565814afe042172f8d4a167477796595deddc745ba4a27a9ad5a56d98d68b",
+  "reference": "references/short/p18-28-43-44.test.json.gz",
+  "referenceSha256": "bc936685ebaf105169c4981754afddf604d1e8f2d1877a05b1a725df0c06363f",
+  "referenceUncompressedSha256": "69fda461ce667fc63e284d7fee4f63bc330d089c8d98ce0e27d07eab805fcc7a",
+  "referenceUncompressedBytes": 59747
+ },
+ "short.p18-28-44-45": {
+  "split": "short",
+  "stem": "P18-28-44_45",
+  "pdfSha256": "49c8e65028901fa89df55d9d00cd6f304976303b97454e7dba2ed6771b11b1f9",
+  "reference": "references/short/p18-28-44-45.test.json.gz",
+  "referenceSha256": "e3cc07af4ac8018e468eaa10a27ec6686bec94ca28ad7f0396ce11f97d46b3a7",
+  "referenceUncompressedSha256": "ae34b90c0284a27b3934ef1a3c9ed0d132903349b98fa4a127da89f3ddec6c38",
+  "referenceUncompressedBytes": 59658
+ },
+ "short.p18-28-50-51": {
+  "split": "short",
+  "stem": "P18-28-50_51",
+  "pdfSha256": "455fb956dcc87354dcd99cc0f428c0a3410da632aafd94e4f0887cacede4ac72",
+  "reference": "references/short/p18-28-50-51.test.json.gz",
+  "referenceSha256": "4dae320dce950ed14e3bf0873d3d18415d497e94b9125a6253ad59e9f8dcda32",
+  "referenceUncompressedSha256": "6a829b5c479ba1d913924dc8825f6aaec7bc188efeadfb5caffb8c7c195b62ec",
+  "referenceUncompressedBytes": 61562
+ },
+ "short.p18-28-52-53": {
+  "split": "short",
+  "stem": "P18-28-52_53",
+  "pdfSha256": "de9898abdfc5403b95252e91691a2d80c916a9dad7372eaddf527ccc7f848816",
+  "reference": "references/short/p18-28-52-53.test.json.gz",
+  "referenceSha256": "26800303e3afa288f13f012b4b9864e7fd72574450fc5f6c98cfd2e0be58e0f4",
+  "referenceUncompressedSha256": "2ff69995792d4ceea222b2bfd73381fd7180d9fd0a4a40dd1150b9d979c3f69a",
+  "referenceUncompressedBytes": 59831
+ },
+ "short.p18-28-54-55": {
+  "split": "short",
+  "stem": "P18-28-54_55",
+  "pdfSha256": "7e3d2e25639fa9f0cd661a00b3d168f6d2e6679b18a5e6a5380f852dfcee6ae3",
+  "reference": "references/short/p18-28-54-55.test.json.gz",
+  "referenceSha256": "bb46065ab0fc2cdb05f00578c19aa67bd8cc97bc4f7bba08be1ead231e0bcc26",
+  "referenceUncompressedSha256": "5bf4891f3b3b32d0bdab05a3a39779d5e05a1ace25b152c3667e4cdd462927b8",
+  "referenceUncompressedBytes": 59303
+ },
+ "short.p18-28-55-56": {
+  "split": "short",
+  "stem": "P18-28-55_56",
+  "pdfSha256": "51a3aa089ac724f4486eddb93a869de9e955990a5f38f74fdc55f0ab75d6e3ba",
+  "reference": "references/short/p18-28-55-56.test.json.gz",
+  "referenceSha256": "99fe5f4b0da25324298705714bc061d49c6071a1042d7e756dffa0f04e48757d",
+  "referenceUncompressedSha256": "7b7af5c150c61f59c6b9ab1e185c50baffab4558c8c5778066afab2c01464332",
+  "referenceUncompressedBytes": 59768
+ },
+ "short.p18-28-56-57": {
+  "split": "short",
+  "stem": "P18-28-56_57",
+  "pdfSha256": "e190b1c4db48adde563781634cf5485f8f4d5c94d39b134992eddd1056c22276",
+  "reference": "references/short/p18-28-56-57.test.json.gz",
+  "referenceSha256": "d397eb431472606231a343004ba2d7bd62846ffe20d0bcf0d6c1e687490c46ce",
+  "referenceUncompressedSha256": "7cedad48435163a7bf453660cf5b96c2335a1033d4fd81e62e517c19ae085711",
+  "referenceUncompressedBytes": 59766
+ },
+ "short.p18-28-62-62": {
+  "split": "short",
+  "stem": "P18-28-62_62",
+  "pdfSha256": "a8495e5d339302326f1f5a6e2fcf9183974678eb1afb0bae9909709b6eed148a",
+  "reference": "references/short/p18-28-62-62.test.json.gz",
+  "referenceSha256": "2f708fad476f5a96f31d7b973f119db236cf268943f5187d3b68523c6f3a1467",
+  "referenceUncompressedSha256": "7e4d7a6b99466d9de07046b79d82c6ad18347a448b99bf79fa5e7a75c660502e",
+  "referenceUncompressedBytes": 59876
+ },
+ "short.p4-27-51022-74198": {
+  "split": "short",
+  "stem": "P4-27-51022_74198",
+  "pdfSha256": "337d6c013bd204f174e76d34fbec8868abbf106da330084b055dc5a4beaff34e",
+  "reference": "references/short/p4-27-51022-74198.test.json.gz",
+  "referenceSha256": "97167491bdda2c777c4d7304b7dc8d2ac3b36afb7a3383539ef2088b037a00b7",
+  "referenceUncompressedSha256": "883ffbba50c411aa67292522bcbdf18ea2a020e8ab6fa6490afa86b8842c0742",
+  "referenceUncompressedBytes": 52210
+ },
+ "short.p4-27-51094-74234": {
+  "split": "short",
+  "stem": "P4-27-51094_74234",
+  "pdfSha256": "e06b664cd5a3b7c805fc7d6524d1e3b3e0f3a7f8fd4daffe0c71d713c631a24c",
+  "reference": "references/short/p4-27-51094-74234.test.json.gz",
+  "referenceSha256": "e635382e1e308e6871c0183f1303cf62fedd60c2ada4795d414bd5b7b6bee63d",
+  "referenceUncompressedSha256": "d3b29defc36436a95850e9ff5bfd0bfc58144fed55c781eccdf3705a9efcd6f5",
+  "referenceUncompressedBytes": 52531
+ },
+ "short.p4-27-51220-74625": {
+  "split": "short",
+  "stem": "P4-27-51220_74625",
+  "pdfSha256": "015bba21b22a78a0b3ce6bc478fe45da1b3d6f9800bc4454e61bddd201af72e4",
+  "reference": "references/short/p4-27-51220-74625.test.json.gz",
+  "referenceSha256": "3f5180787c25558867bc2974c8970a4cd8e570095c8cb60f9276c576c4e313cd",
+  "referenceUncompressedSha256": "45b66adc2a638a29e42e3cf08e2b2da909c486deaddea22991b4ff28d1c50227",
+  "referenceUncompressedBytes": 52163
+ },
+ "short.p4-27-51300-74665": {
+  "split": "short",
+  "stem": "P4-27-51300_74665",
+  "pdfSha256": "55d90b9423e9be459bdc14fcd8df2bd89479a225d311d3e3228e875a86e06946",
+  "reference": "references/short/p4-27-51300-74665.test.json.gz",
+  "referenceSha256": "af957a814ec918c46d353b2997bff7202a14870f82a489fdedfd524222e53fc2",
+  "referenceUncompressedSha256": "4ca2f0ea0fa9bfb6bd632d2c7ec98e40f64adf9cae5830bc974ef1dd8bc00320",
+  "referenceUncompressedBytes": 49073
+ },
+ "short.p4-27-51318-74674": {
+  "split": "short",
+  "stem": "P4-27-51318_74674",
+  "pdfSha256": "e10472ec8d5ef66d6e6600d92f7fd188ed1d647f02b37560b3443a82127e0be9",
+  "reference": "references/short/p4-27-51318-74674.test.json.gz",
+  "referenceSha256": "866ed1ba08e699c408c1155d699fa4c6fbf66a74845b4183b58ff3ba57f9ebc3",
+  "referenceUncompressedSha256": "109fc3ab60c6696fbd743ccc69beab020f6caeefdfe557ec2122dfb427262e50",
+  "referenceUncompressedBytes": 49710
+ },
+ "short.p4-83-199-29": {
+  "split": "short",
+  "stem": "P4-83-199_29",
+  "pdfSha256": "6b8d1a9aaeb2002f980d3f52b451190d270fbb13270f576e09fb8d76307827d2",
+  "reference": "references/short/p4-83-199-29.test.json.gz",
+  "referenceSha256": "beb13c09d60afd68af62137fccad38d138386a11b70785beb70171781f868a38",
+  "referenceUncompressedSha256": "44a79e6c947577daa50ca94cacb36c79bc5fc15542b614b262c5f44952e1b7eb",
+  "referenceUncompressedBytes": 50075
+ },
+ "short.p4-83-201-30": {
+  "split": "short",
+  "stem": "P4-83-201_30",
+  "pdfSha256": "3df5bb893d805bc09aed6dd3f102a549e0d8fb372d7c75797defb0735310b0d8",
+  "reference": "references/short/p4-83-201-30.test.json.gz",
+  "referenceSha256": "327a9535bbc403f9e6c62e10153ffc9f550d8221a91fe909f7582c392b97a5c7",
+  "referenceUncompressedSha256": "bd0a4f6016ee1070f36d716d6d28937202248341b279e1a3c6fcd4272fc2e905",
+  "referenceUncompressedBytes": 52403
+ },
+ "short.p4-83-211-35": {
+  "split": "short",
+  "stem": "P4-83-211_35",
+  "pdfSha256": "01e2ef3d2229479f413d5240a20ba4bcc278baeb600199384039ee1fe5c70da1",
+  "reference": "references/short/p4-83-211-35.test.json.gz",
+  "referenceSha256": "ae61b842f3d56df2f14353a55e5531360ebbe84075f66178f108e78c7f6bfc28",
+  "referenceUncompressedSha256": "1c7d25c2e87250f3aae3287875d59d351c8c7afcab3fce27ee63634733bab68e",
+  "referenceUncompressedBytes": 51686
+ },
+ "short.p4-83-433-147": {
+  "split": "short",
+  "stem": "P4-83-433_147",
+  "pdfSha256": "398f686ceb31fb016dba0cf0cf59477e0ff3a597ec946ea4de3e8c1515950c02",
+  "reference": "references/short/p4-83-433-147.test.json.gz",
+  "referenceSha256": "3b2fb7a5336b99ff93dc229bc41806ca1ca58df96ab594ba8b5b39dc2063c250",
+  "referenceUncompressedSha256": "5d9617e45d256e8410cf6ae1e81bfc704fe6b862446d90dc52dea6de18dce53b",
+  "referenceUncompressedBytes": 48922
+ },
+ "short.p4-83-443-152": {
+  "split": "short",
+  "stem": "P4-83-443_152",
+  "pdfSha256": "2a1d7207a15763faa4419696092240a37d0c181b55e9d3025f3c4dd29f7a9d21",
+  "reference": "references/short/p4-83-443-152.test.json.gz",
+  "referenceSha256": "016181d92f2090948cfe92de15018c6553a10a609263a157dd90efb6ce187a65",
+  "referenceUncompressedSha256": "3b6280297c4dfc05e6051fe933defeab374040e6f3db430fb6562902657948ad",
+  "referenceUncompressedBytes": 49242
+ },
+ "short.p4-83-449-155": {
+  "split": "short",
+  "stem": "P4-83-449_155",
+  "pdfSha256": "27c6fb613a665e76669f2d6b55b46f22304b46ee8074fb352a2366004408a646",
+  "reference": "references/short/p4-83-449-155.test.json.gz",
+  "referenceSha256": "1fd798c2e158a032fb30ab311e034e8a8db9ea00c2dec8e0a8c0160db2db82e1",
+  "referenceUncompressedSha256": "d5fb6354bb461fa1e3fbd6fe43fc6a66c8a1efa535587c87bf78eb181712d9d7",
+  "referenceUncompressedBytes": 50342
+ },
+ "short.p4-83-457-159": {
+  "split": "short",
+  "stem": "P4-83-457_159",
+  "pdfSha256": "87e1ab1e4767c144a5494b52ac90a8bc6f9d87ff10a395ee5750121bb8c27df6",
+  "reference": "references/short/p4-83-457-159.test.json.gz",
+  "referenceSha256": "eb6f959b4ae8ca83588ac65f52384999a4d64701dccc072d734d4206b0428e08",
+  "referenceUncompressedSha256": "16e516111ffdb96caf26fd4b878081f7b9e53a2a2a97b4a55ee15c3316580277",
+  "referenceUncompressedBytes": 51165
+ },
+ "short.p4-83-631-246": {
+  "split": "short",
+  "stem": "P4-83-631_246",
+  "pdfSha256": "dab2c9cc04b065775684b4c8fe1eab6ff28b65825bb270ea641023f256dda4d1",
+  "reference": "references/short/p4-83-631-246.test.json.gz",
+  "referenceSha256": "bcc741254f749cc7fdba581eddf59a56ecae48f152a582d1c88bbff532fd495b",
+  "referenceUncompressedSha256": "362c6c869760661ae26da64362884c576c6ebe0c2c17e9679c8d45ae31d74d1d",
+  "referenceUncompressedBytes": 49180
+ },
+ "short.p4-83-693-277": {
+  "split": "short",
+  "stem": "P4-83-693_277",
+  "pdfSha256": "672ccee145726116ad6846e15a02955148ff41f894f5a580f68dc3a391e2ab84",
+  "reference": "references/short/p4-83-693-277.test.json.gz",
+  "referenceSha256": "35bba70ff921b258d148e378c6cc3c40b89e5f57aa6628f0ac32201d00710090",
+  "referenceUncompressedSha256": "68cb0c678d2003333df40395db046252466fad0ce0d42c1d5b703309de6d01a5",
+  "referenceUncompressedBytes": 49315
+ },
+ "short.p4-historical-single-signature83-10963-5480": {
+  "split": "short",
+  "stem": "P4-Historical Single Signature83-10963_5480",
+  "pdfSha256": "91e6c084622131653977e8e0f244fe4f13dbae34c8509172948939bdc94d1076",
+  "reference": "references/short/p4-historical-single-signature83-10963-5480.test.json.gz",
+  "referenceSha256": "c429b4b619fa05ba3914e6addc59405679278850f532879c0e8ed7e90cd80017",
+  "referenceUncompressedSha256": "fbb8e21f1a7ad123e05a765de6b7b852ecc84feecac79863eb1ca4325dc7f2de",
+  "referenceUncompressedBytes": 48301
+ },
+ "short.p4-historical-single-signature83-223-41": {
+  "split": "short",
+  "stem": "P4-Historical Single Signature83-223_41",
+  "pdfSha256": "adf4d00fdb7b318aa50028f86f40d3a41ef37fdceb7f7ad0c47363798e9cf552",
+  "reference": "references/short/p4-historical-single-signature83-223-41.test.json.gz",
+  "referenceSha256": "dad5f605265d6cc889032e9f95b36a4fef4651bcded62a623b359900b8603d51",
+  "referenceUncompressedSha256": "c517a6216bfb9d19d1498f2f21312463c9bb69e5fb279661c306f61e9da8c84e",
+  "referenceUncompressedBytes": 49357
+ },
+ "short.p4-historical-single-signature83-257-58": {
+  "split": "short",
+  "stem": "P4-Historical Single Signature83-257_58",
+  "pdfSha256": "af03226f99a51c7bc51ca330f3f8dcc4fe6b442303e8794eee51e6528bf45369",
+  "reference": "references/short/p4-historical-single-signature83-257-58.test.json.gz",
+  "referenceSha256": "743a31d218c0eae21a25eb27b82179533bbf9fee60e4a82d3615a7dd3fa2d3ef",
+  "referenceUncompressedSha256": "7d2f26a51fec7e33b6f1e2b106d1b7b7bb5016c8fca483bf7aa621aa8c07fb83",
+  "referenceUncompressedBytes": 49714
+ },
+ "short.passcoag-2020-w2-p0002-r1": {
+  "split": "short",
+  "stem": "passcoag-2020-w2-p0002-r1",
+  "pdfSha256": "14147d0a5f089fb79e820f5e495a926da2b2a4d76b016568a6d7351e8efc1e64",
+  "reference": "references/short/passcoag-2020-w2-p0002-r1.test.json.gz",
+  "referenceSha256": "c7c257ac1c3bc5638efd5ddfb65c0289826c48b241291ead3c54da3871b090f9",
+  "referenceUncompressedSha256": "f1995da9348a1263bc632775db5ad547b2926c00ad877a78ba910c64adf893f5",
+  "referenceUncompressedBytes": 35164
+ },
+ "short.passcoag-2020-w2-p0002-r2": {
+  "split": "short",
+  "stem": "passcoag-2020-w2-p0002-r2",
+  "pdfSha256": "9770bbc1a9e1ed3f0abb00e4b1f1e5bb3ededffecfd7256ba06c3f8d0fd8dde9",
+  "reference": "references/short/passcoag-2020-w2-p0002-r2.test.json.gz",
+  "referenceSha256": "487c0e31e6c0d49ded1e0e5ed362700b75e8927c7f94f222df2b7b1fe01e81e3",
+  "referenceUncompressedSha256": "91bc9d0baeb01d14a9516a4e182c5f97cb4a5c3f27f7a53684f1474c2086db87",
+  "referenceUncompressedBytes": 29399
+ },
+ "short.passcoag-2020-w2-p0002-r3": {
+  "split": "short",
+  "stem": "passcoag-2020-w2-p0002-r3",
+  "pdfSha256": "3d5e0c966143e7710e8f8ab87301cf18cfc1bfbd28433dd73a482f7e98481d74",
+  "reference": "references/short/passcoag-2020-w2-p0002-r3.test.json.gz",
+  "referenceSha256": "65d7b8563d5ef723535f715ee807c3022757eabec86b9061add3c0cfdd676ba7",
+  "referenceUncompressedSha256": "13606902803ebd04861330119025576d0d1421c1faa86ba616205b5bc4954c32",
+  "referenceUncompressedBytes": 30964
+ },
+ "short.passcoag-2020-w2-p0002-r4": {
+  "split": "short",
+  "stem": "passcoag-2020-w2-p0002-r4",
+  "pdfSha256": "a990d259e7f474253620f9c3ed2f24d2fd09cb998b5f12b473dc799fe7e8a820",
+  "reference": "references/short/passcoag-2020-w2-p0002-r4.test.json.gz",
+  "referenceSha256": "1c27a0a8a1ccbff93e8823b335ebd067f37cb9028a2d3f086fbaf694239eb224",
+  "referenceUncompressedSha256": "a0706fd9a724fd2dbd05f81f3fdaea38bace13d899e395677d67fa847a2f7a9d",
+  "referenceUncompressedBytes": 32437
+ },
+ "short.passcoag-2020-w2-p0003-r1": {
+  "split": "short",
+  "stem": "passcoag-2020-w2-p0003-r1",
+  "pdfSha256": "591026c6762f831f10b19321fed611b58e23719600111ca1ca4992f1998d0322",
+  "reference": "references/short/passcoag-2020-w2-p0003-r1.test.json.gz",
+  "referenceSha256": "8eba1549108043bfce18b6ed052faddda39925faa478377291005a92327202ca",
+  "referenceUncompressedSha256": "292047dc3f00205f077dc8f7ab27ab28abfff240659ba12044236ae147b5c432",
+  "referenceUncompressedBytes": 31219
+ },
+ "short.passcoag-2020-w2-p0003-r2": {
+  "split": "short",
+  "stem": "passcoag-2020-w2-p0003-r2",
+  "pdfSha256": "02cc63cef7908aad42996809ef02fec416ec6128c101c54b3d9d840d8b8fbc1c",
+  "reference": "references/short/passcoag-2020-w2-p0003-r2.test.json.gz",
+  "referenceSha256": "afe8723d7b4f90c7b529178c04f89237a23c88f6a65ce71c9391d73369de8063",
+  "referenceUncompressedSha256": "fed2dbfc961cec21d4dac8a34d23d844e5cc7aeb25194e7b1b6f5fc5488e66b1",
+  "referenceUncompressedBytes": 30232
+ },
+ "short.passcoag-2020-w2-p0003-r3": {
+  "split": "short",
+  "stem": "passcoag-2020-w2-p0003-r3",
+  "pdfSha256": "ecb75a6a8deaf1d61e044a92d4c5fc06fb9ddefbb120f0b1d953ea200879aa6b",
+  "reference": "references/short/passcoag-2020-w2-p0003-r3.test.json.gz",
+  "referenceSha256": "a96638475a34c10880b74302b335e12c16f07a00b563879384325b2f4be74d5a",
+  "referenceUncompressedSha256": "b15388ec29eebd6941b9dc6615c38a6e7e77f97de34798d2a67461a9b3c5f071",
+  "referenceUncompressedBytes": 30171
+ },
+ "short.passcoag-2020-w2-p0003-r4": {
+  "split": "short",
+  "stem": "passcoag-2020-w2-p0003-r4",
+  "pdfSha256": "97837090044250faf3530036408df95272aaa6f6a7c37e69a39fd2c2b21af9c2",
+  "reference": "references/short/passcoag-2020-w2-p0003-r4.test.json.gz",
+  "referenceSha256": "24c6949ae7f211093cabbb243d124b3fb3efa9ca3664be2ce127c08c60a1b155",
+  "referenceUncompressedSha256": "90bf689f8ad74f2ee7989288a32e0b786ac17abaf85973e909958be5d7a5c1d1",
+  "referenceUncompressedBytes": 30911
+ },
+ "short.passcoag-2020-w2-p0004-r1": {
+  "split": "short",
+  "stem": "passcoag-2020-w2-p0004-r1",
+  "pdfSha256": "e668faab418d8f010c29928f82ce8ef76319f284fa7464add84d5044418eeac3",
+  "reference": "references/short/passcoag-2020-w2-p0004-r1.test.json.gz",
+  "referenceSha256": "0027fcd96b04c680b53aced215a86b25d4b3c66d816fedec4bfe9eac8d5f9b17",
+  "referenceUncompressedSha256": "6b650a8b6bb00d933684c5baf42695cd2448bf92057ed644449bfedad49a62dc",
+  "referenceUncompressedBytes": 33738
+ },
+ "short.passcoag-2020-w2-p0004-r2": {
+  "split": "short",
+  "stem": "passcoag-2020-w2-p0004-r2",
+  "pdfSha256": "c374decfb2048c65c46faea2383395e56a0ecd9ee8221fd3eda32ec930aba3bf",
+  "reference": "references/short/passcoag-2020-w2-p0004-r2.test.json.gz",
+  "referenceSha256": "acd07ef27435b5071d93c8bcd8af6654c168991112d99d724af72d7e5bca635e",
+  "referenceUncompressedSha256": "657cfa077add4a1646b52a837ba6681aa3ecebe84bbfa702283faff13da0ab76",
+  "referenceUncompressedBytes": 30966
+ },
+ "short.passcoag-2020-w2-p0004-r3": {
+  "split": "short",
+  "stem": "passcoag-2020-w2-p0004-r3",
+  "pdfSha256": "187d1f2dbdadb6937bf69d77535ceef066962dc006e4284c37a11f2cc02daff2",
+  "reference": "references/short/passcoag-2020-w2-p0004-r3.test.json.gz",
+  "referenceSha256": "24c02dafb60bfd60bb811199374468fcd6afd00ad32d087358ad31b1690e50c0",
+  "referenceUncompressedSha256": "45eae9d3ea0f8da5fde911b0bd69eb8d4bd7c721ce192a3670130de1fe70db97",
+  "referenceUncompressedBytes": 31003
+ },
+ "short.passcoag-2020-w2-p0004-r4": {
+  "split": "short",
+  "stem": "passcoag-2020-w2-p0004-r4",
+  "pdfSha256": "0e1ea352514aa3c71ba020b80ddaa112cfea8ddf2aef699279acf803d06e72cc",
+  "reference": "references/short/passcoag-2020-w2-p0004-r4.test.json.gz",
+  "referenceSha256": "d8adfde5465cf9abb1153d94fa6dbb3ee3cf3ffa4e035ffbb051a56e72fd5b0b",
+  "referenceUncompressedSha256": "ef7d517f3f95e17a8058cc3040dd95ba613d8cab67d950accbaa5c21616902e7",
+  "referenceUncompressedBytes": 30946
+ },
+ "short.passcoag-2020-w2-p0005-r1": {
+  "split": "short",
+  "stem": "passcoag-2020-w2-p0005-r1",
+  "pdfSha256": "ef4bad5e304a163abc0b0d1dfbd09e3b0bd0ef5e79d16bd75bf59c38797974cb",
+  "reference": "references/short/passcoag-2020-w2-p0005-r1.test.json.gz",
+  "referenceSha256": "02843e408a957cd7b26c3317786cdad573bfea811ca98bfdce1f01b590950576",
+  "referenceUncompressedSha256": "cde2461beac410be9bb1f2205ccdec7ee98fd3f8d394107f2e44d5c6508c5753",
+  "referenceUncompressedBytes": 30972
+ },
+ "short.passcoag-2020-w2-p0005-r2": {
+  "split": "short",
+  "stem": "passcoag-2020-w2-p0005-r2",
+  "pdfSha256": "21e3019919f9537a14f08f17773390b3aaa29b65eb0c6e84c5c2eda544a2eda6",
+  "reference": "references/short/passcoag-2020-w2-p0005-r2.test.json.gz",
+  "referenceSha256": "0c36ec21407a26d343941546c5e9dca79367a982399e1ee929c0f4908a0579e4",
+  "referenceUncompressedSha256": "35e722000d16bd3a5b2d4604777cdcc3b1dd138718a46aa63f5dd377461281cf",
+  "referenceUncompressedBytes": 30878
+ },
+ "short.passcoag-2020-w2-p0005-r3": {
+  "split": "short",
+  "stem": "passcoag-2020-w2-p0005-r3",
+  "pdfSha256": "40f872b701f69b7612fee7efbb0639fb1c940ddff7397415914660a543b05bf0",
+  "reference": "references/short/passcoag-2020-w2-p0005-r3.test.json.gz",
+  "referenceSha256": "2989fa91e4ca57ee4951cc794b003f55a9193f828d36a96afeef258a99ad5ba4",
+  "referenceUncompressedSha256": "5dc4d89194dcd765799a5a7cb1a804ab06907d005543747a1553eed4907a0e75",
+  "referenceUncompressedBytes": 30941
+ },
+ "short.passcoag-2020-w2-p0005-r4": {
+  "split": "short",
+  "stem": "passcoag-2020-w2-p0005-r4",
+  "pdfSha256": "98b94e69a177778465497be7ee7ce3079c40bde5ad1746c4068eeb0f8ff18390",
+  "reference": "references/short/passcoag-2020-w2-p0005-r4.test.json.gz",
+  "referenceSha256": "7da983f7b03396b3e1b6d8c506badada85836d192bba09fc2da5c750af742cac",
+  "referenceUncompressedSha256": "11c9dbb71623b6b539ec9378cb016e3de2f990fe26fd1e42c0c2de948476166d",
+  "referenceUncompressedBytes": 31002
+ },
+ "short.passcoag-2020-w2-p0006-r1": {
+  "split": "short",
+  "stem": "passcoag-2020-w2-p0006-r1",
+  "pdfSha256": "64465710c4737b5067cc08bfaebbb03655259aeae2d6dcf92d5e1d333f03c845",
+  "reference": "references/short/passcoag-2020-w2-p0006-r1.test.json.gz",
+  "referenceSha256": "8048064f41a9f4f0567b2b57c908b6d968b3ad93b97664932ead790c1d059dbd",
+  "referenceUncompressedSha256": "130975d7b5f25b7a464d8cb4c4db89316ad68f5bb3ecfe24dfddeeb53575c1d2",
+  "referenceUncompressedBytes": 30947
+ },
+ "short.passcoag-2020-w2-p0006-r2": {
+  "split": "short",
+  "stem": "passcoag-2020-w2-p0006-r2",
+  "pdfSha256": "b969a5962a0863131c755861086b0da4411f017c2ce98a32a32af76a473c0082",
+  "reference": "references/short/passcoag-2020-w2-p0006-r2.test.json.gz",
+  "referenceSha256": "e1ceb5d460a5f9d8e47dc4631b87a9893935c718667ac424dd43f8cb490f2c27",
+  "referenceUncompressedSha256": "10321c501a36e35df9508400404d9771212a384d1c8662be55d05b20987cec8d",
+  "referenceUncompressedBytes": 33605
+ },
+ "short.passcoag-2020-w2-p0006-r3": {
+  "split": "short",
+  "stem": "passcoag-2020-w2-p0006-r3",
+  "pdfSha256": "2363e07f7f702bdf40d4d5a5da29cfbb12db082d13b2d27b9a410bc858396216",
+  "reference": "references/short/passcoag-2020-w2-p0006-r3.test.json.gz",
+  "referenceSha256": "03f0dcdb71a13c5ef619a8e1a26c9d21dadc5765ae0cd89c2bdd12c72462befe",
+  "referenceUncompressedSha256": "62a0154cf6b4172ec9cd3e9b50a413068ec94e7e12f95aa97212ba19cf682120",
+  "referenceUncompressedBytes": 31266
+ },
+ "short.passcoag-2020-w2-p0006-r4": {
+  "split": "short",
+  "stem": "passcoag-2020-w2-p0006-r4",
+  "pdfSha256": "a1788c8a63f679e040e3c333c40912da812c55b943cb2315f8b309269e2512d7",
+  "reference": "references/short/passcoag-2020-w2-p0006-r4.test.json.gz",
+  "referenceSha256": "82dd6cf80bfca48e805f5d2f318a0f4a3ef34320ddeca271b4cb840ae25ece40",
+  "referenceUncompressedSha256": "7887873f8d929f01de7402beb54ac0cc957fa2bdc7e887f9456a14047e3adac8",
+  "referenceUncompressedBytes": 30962
+ },
+ "short.pershing-0001": {
+  "split": "short",
+  "stem": "pershing_0001",
+  "pdfSha256": "cd5e78d0712d920e321c28a6a4d2c8897157f24ae3b8f2a7ddb243dcbcd94d81",
+  "reference": "references/short/pershing-0001.test.json.gz",
+  "referenceSha256": "efdef32d2789b090f881252d7a51eccc48bdd0117dee794779e255ec91741af9",
+  "referenceUncompressedSha256": "5651e5e838a5e45c1f8822fe659947567848ce498b932b50ba59c97391dcc974",
+  "referenceUncompressedBytes": 237899
+ },
+ "short.ppl-two-bill-example": {
+  "split": "short",
+  "stem": "ppl-two-bill-example",
+  "pdfSha256": "9c27a6132d1e39d9cb257e6b605ecac12a0d715139b263c0df63fc0bcb7be025",
+  "reference": "references/short/ppl-two-bill-example.test.json.gz",
+  "referenceSha256": "0c358a04383b97aa86980c21eef42b2527358619b83cda761c6447c506d7d4d2",
+  "referenceUncompressedSha256": "8c07a9dac37ad65015b9eb7c3b8b9faccd85904b8fba38e0c245b58a599bb1f8",
+  "referenceUncompressedBytes": 21414
+ },
+ "short.real-clinton-property-25-11073": {
+  "split": "short",
+  "stem": "real_clinton_property_25_11073",
+  "pdfSha256": "05828044c0b81a100aa7baff0a092ae7f732fe20dc7fd9731224d961d9d243b0",
+  "reference": "references/short/real-clinton-property-25-11073.test.json.gz",
+  "referenceSha256": "f8ffba1821c12927d26d0b7be0cfdecf16d4e46a5a54d9b02d3a3ac6f56ebc16",
+  "referenceUncompressedSha256": "e6e54decb781de2bc37adab90a89463eed43516e2726ce9843e2bc3c51d73e3f",
+  "referenceUncompressedBytes": 74156
+ },
+ "short.real-clinton-property-25-11073-corrupted": {
+  "split": "short",
+  "stem": "real_clinton_property_25_11073_corrupted",
+  "pdfSha256": "e5764c68739c187c67af868200a39b3a06efab3da8a929284f1415aeab46fea5",
+  "reference": "references/short/real-clinton-property-25-11073-corrupted.test.json.gz",
+  "referenceSha256": "317d1af87081c2923322d3fc4d39a341d283a1f2e7fa7b14f5dd4c70e43898ec",
+  "referenceUncompressedSha256": "c14beec1d139f42b581e0ce1b44dbde3a087bfc81f3cb113837d36d4dd284d35",
+  "referenceUncompressedBytes": 75108
+ },
+ "short.real-franklin-aug-2025": {
+  "split": "short",
+  "stem": "real_franklin_aug_2025",
+  "pdfSha256": "416e65f870e4dbaa09ceea3b47be198016af6f45b88d09d893fd2d69bbefec9a",
+  "reference": "references/short/real-franklin-aug-2025.test.json.gz",
+  "referenceSha256": "03b000c8196b247d75b0d4afb6328bffee64f209367fb0e931a61ac27f624603",
+  "referenceUncompressedSha256": "cf816aa5274eb32adee07de15b8ae41293b73d5d9403f46da9ba63e72c464569",
+  "referenceUncompressedBytes": 358702
+ },
+ "short.real-franklin-nov-2025": {
+  "split": "short",
+  "stem": "real_franklin_nov_2025",
+  "pdfSha256": "358d58775ba52d60afcf7f81b962989134b556440e095a153707890bdaafb423",
+  "reference": "references/short/real-franklin-nov-2025.test.json.gz",
+  "referenceSha256": "b78c3b6fd912e2a3ee9eb86b8a0f4b557015d801a78d7f5117f7a6aeadcadff8",
+  "referenceUncompressedSha256": "ae85217466d2faa9354e333d17d854080f51b56227151069b13baf9758bdacfa",
+  "referenceUncompressedBytes": 301405
+ },
+ "short.real-wyo-goshen-2024": {
+  "split": "short",
+  "stem": "real_wyo_Goshen_2024",
+  "pdfSha256": "391d65fe5cda94842ac341cf515f947f7a1f554a00f0cc473d14fde6523282a7",
+  "reference": "references/short/real-wyo-goshen-2024.test.json.gz",
+  "referenceSha256": "0d164aafd17ee924b1178bf5ff9e49b74b14697c677ebdc3ec58a881c36bf9f6",
+  "referenceUncompressedSha256": "5afba9d0de50582daf24d24d12ed9dba9a231621d6efcc1c9b368f7313f07cd0",
+  "referenceUncompressedBytes": 254625
+ },
+ "short.real-wyo-niobrara-2024": {
+  "split": "short",
+  "stem": "real_wyo_Niobrara_2024",
+  "pdfSha256": "1b61963a177cba54b2bbf1480ea03e9394aa5550c0ed4854a5bbc96f5eb60870",
+  "reference": "references/short/real-wyo-niobrara-2024.test.json.gz",
+  "referenceSha256": "928a7169fd7e0e8225a34d2fbc0f8fe135ecc84d1fda602fd00454dd8839862b",
+  "referenceUncompressedSha256": "4196c37ad8b750d5a46c4e0e067bea19ceb1307c31133dfaba839cdb6b03f9d5",
+  "referenceUncompressedBytes": 85732
+ },
+ "short.real-wyo-weston-2024": {
+  "split": "short",
+  "stem": "real_wyo_Weston_2024",
+  "pdfSha256": "14b0a91c253096d7dd6ee678eb8f9bac48a01d929fff0a62f167f88f7241df47",
+  "reference": "references/short/real-wyo-weston-2024.test.json.gz",
+  "referenceSha256": "3a0952c7ec527cb06a5326717e12dfdcddc0d8aa1f178adc38cfe3eb2f45c85a",
+  "referenceUncompressedSha256": "31db3836c7fbc807a8d1512c6b41b70ef40d3cb96ba3811b3c2f2ad84482c2ef",
+  "referenceUncompressedBytes": 136382
+ },
+ "short.redacted-2007-nissan-murano-professional-valuation": {
+  "split": "short",
+  "stem": "REDACTED_2007_NISSAN_MURANO_professional_valuation",
+  "pdfSha256": "e3d5e2405c119a214f1d5fae8fdcc48ff60a32c1c58bd0952db37a4fecc87762",
+  "reference": "references/short/redacted-2007-nissan-murano-professional-valuation.test.json.gz",
+  "referenceSha256": "8f08955afaabafe4d63710769563de579ba6cc601382f462cbd30e8d2da535f2",
+  "referenceUncompressedSha256": "138b10f0f546e590c7015600fa9f6f5e5d6a39474f95ea0045591961a75a2b5f",
+  "referenceUncompressedBytes": 111981
+ },
+ "short.roger-winfield-scott-foundation-inc-2009-580655183-p0023": {
+  "split": "short",
+  "stem": "ROGER-WINFIELD-SCOTT-FOUNDATION-INC-2009-580655183-p0023",
+  "pdfSha256": "903124a599db469d91ac37b53bddfffc9c8d5fd257de37e44638b1f001b6802c",
+  "reference": "references/short/roger-winfield-scott-foundation-inc-2009-580655183-p0023.test.json.gz",
+  "referenceSha256": "6bdd52744c121d742d75b64c0060f9f34d66a89c9b68af17f96ee28635e396aa",
+  "referenceUncompressedSha256": "3ccfdb0c013fb3bc0fb3dc8ee5d569d643bbfda497dcef8d5665910d4e8a1c9b",
+  "referenceUncompressedBytes": 102734
+ },
+ "short.roger-winfield-scott-foundation-inc-2009-580655183-p0024": {
+  "split": "short",
+  "stem": "ROGER-WINFIELD-SCOTT-FOUNDATION-INC-2009-580655183-p0024",
+  "pdfSha256": "683a95d43d0abbe8d100c03403309adc3fb4566f2a41d982cfb07106d13567d8",
+  "reference": "references/short/roger-winfield-scott-foundation-inc-2009-580655183-p0024.test.json.gz",
+  "referenceSha256": "52560db82d47b4636cf1e7b566597118381f44af8eccd1b6964d38ba343a379b",
+  "referenceUncompressedSha256": "5478a28ec37c87b211c468421703ac74eb25d0a90bdb98b2b6b39711c2a9f5dd",
+  "referenceUncompressedBytes": 108757
+ },
+ "short.roger-winfield-scott-foundation-inc-2009-580655183-p0025": {
+  "split": "short",
+  "stem": "ROGER-WINFIELD-SCOTT-FOUNDATION-INC-2009-580655183-p0025",
+  "pdfSha256": "87d7ed4ebdbe33b173bff7ec6b1fbdf87d48838a6793f022055b67bb6ded9d37",
+  "reference": "references/short/roger-winfield-scott-foundation-inc-2009-580655183-p0025.test.json.gz",
+  "referenceSha256": "80d66f3043b4050b28a6542cd27344663d7903d76c82877a2e05fa5f4a71e321",
+  "referenceUncompressedSha256": "92fff68eca491bf8580830ada4278f027e3b84c3dc2f8bd5148cc317cc896c15",
+  "referenceUncompressedBytes": 76104
+ },
+ "short.sched-i-after-violence-project-ty2024": {
+  "split": "short",
+  "stem": "sched_i__after_violence_project_ty2024",
+  "pdfSha256": "502d1bb898d363590f535039feaafec052f16d75b3c580ce5eb5fbb2290616fe",
+  "reference": "references/short/sched-i-after-violence-project-ty2024.test.json.gz",
+  "referenceSha256": "1fb0032264905aad4daf5f56244159029f2a2fa46da276eefea8b5cde393faf0",
+  "referenceUncompressedSha256": "fe1b80a6565c0182852262e199433f6e5fa69b2eb1938760398b8d81c4d73092",
+  "referenceUncompressedBytes": 20502
+ },
+ "short.sched-i-idaho-humanities-council-inc-ty2023": {
+  "split": "short",
+  "stem": "sched_i__idaho_humanities_council_inc_ty2023",
+  "pdfSha256": "049364899312a50c798051ebc68ee4f0c9ea4c3b9eb1d4afc3b658c9bb665dca",
+  "reference": "references/short/sched-i-idaho-humanities-council-inc-ty2023.test.json.gz",
+  "referenceSha256": "cb7125ee489e7f8d05370ed04df9708cfe44933086bc1492d9fa170130b065f2",
+  "referenceUncompressedSha256": "79b3e4c4327c801b319d384687b27981883a7ac3679d8b4c95ae0677f9bd4dc9",
+  "referenceUncompressedBytes": 22352
+ },
+ "short.sched-i-rotary-club-ty2024": {
+  "split": "short",
+  "stem": "sched_i__rotary_club_ty2024",
+  "pdfSha256": "edc3247f8b7f15d9e4fdfac0bde6ea8ba3e8bfb171d03997cd78b0f7221d37db",
+  "reference": "references/short/sched-i-rotary-club-ty2024.test.json.gz",
+  "referenceSha256": "92f1695712a1ea7b1ab2822ed302d460492a9e8d8d102b855f6ef9c6ca8e98f8",
+  "referenceUncompressedSha256": "62ab216816f9cd5d5735190b16637cb0fa63f463b723463199e63414fa3814dd",
+  "referenceUncompressedBytes": 20857
+ },
+ "short.sched-i-the-women-s-foundation-of-colorado-inc-ty2024": {
+  "split": "short",
+  "stem": "sched_i__the_women_s_foundation_of_colorado_inc_ty2024",
+  "pdfSha256": "d85a99dd62f6398057e1baceb2597f76e65da432f7620308eb89cad5c66eda30",
+  "reference": "references/short/sched-i-the-women-s-foundation-of-colorado-inc-ty2024.test.json.gz",
+  "referenceSha256": "6257491537c5cb8652ecad39aea06f6491c5f437489cd1b64706b87765210d16",
+  "referenceUncompressedSha256": "52054b88139de6d2066310a44fe497e737cad5e9e50059d40a889ed773100a83",
+  "referenceUncompressedBytes": 442066
+ },
+ "short.sec-13f-0009-coatue-management": {
+  "split": "short",
+  "stem": "sec_13f_0009_coatue_management",
+  "pdfSha256": "d5d2dc20bf2b28cc9103fecab77e528264a36e32c307257fa0f76a9f58aae3dd",
+  "reference": "references/short/sec-13f-0009-coatue-management.test.json.gz",
+  "referenceSha256": "9862f90358fc2c90fb14bd3af6b0b54b36b85aa95729ce1a24fa14de94ef5824",
+  "referenceUncompressedSha256": "5e429a6318f9219f18644e3eeb0bca6bf272a2e957bc3f5e7b4922fda2be4422",
+  "referenceUncompressedBytes": 818805
+ },
+ "short.sec-13f-0019-soros-fund-management": {
+  "split": "short",
+  "stem": "sec_13f_0019_soros_fund_management",
+  "pdfSha256": "38deff0d26b09f344944bcaa447fc9d2dd11049b7a65fbc9a40cb8980683f628",
+  "reference": "references/short/sec-13f-0019-soros-fund-management.test.json.gz",
+  "referenceSha256": "f012d4094ee2cb011e3556438d804f3185f6e3ca494883c9b6b43a6726d37e33",
+  "referenceUncompressedSha256": "1ef3478a6ea706c383d82dc33abe226a23cc30bfbab48d021a5eeb98e0e1b449",
+  "referenceUncompressedBytes": 1089946
+ },
+ "short.southampton-ny-york-env-invoice": {
+  "split": "short",
+  "stem": "southampton-ny-york-env-invoice",
+  "pdfSha256": "c484f0f748a7a0ce705841824832b7fa7cbf4d1014df18d8e291820b7665f069",
+  "reference": "references/short/southampton-ny-york-env-invoice.test.json.gz",
+  "referenceSha256": "a821a213086d62286a1274667056144901cfafbd2275174e56f7ce6ee17186d5",
+  "referenceUncompressedSha256": "6f874bcdce616d59bee1a8b500e6c911cbe63a6dbc1dbd9322c1f220f8b485e6",
+  "referenceUncompressedBytes": 35349
+ },
+ "short.stephenville-axon-invoice": {
+  "split": "short",
+  "stem": "stephenville-axon-invoice",
+  "pdfSha256": "f2244076de12708e1ed9713ec8d8383a3833edc703671b5851e72d19501ba4af",
+  "reference": "references/short/stephenville-axon-invoice.test.json.gz",
+  "referenceSha256": "8e9ca5884cbac8c0cb4760b4f0bb88cdcd820e8926402a833ee10d4c1f9528a5",
+  "referenceUncompressedSha256": "a5e69761c5a050e4a05a85d7815c586538f8552d6d020cafec3d28fed60e1b09",
+  "referenceUncompressedBytes": 122984
+ },
+ "short.texas-facilities-commission-purchase-order-shelton-keller": {
+  "split": "short",
+  "stem": "texas_facilities_commission_purchase_order_shelton-keller",
+  "pdfSha256": "cfdb1daba82b972d19162e4293adcd6fadc2b39e558540cdbc3b968b221f3f64",
+  "reference": "references/short/texas-facilities-commission-purchase-order-shelton-keller.test.json.gz",
+  "referenceSha256": "8d72971a23f91364f9a6ebabd97f88e128c4cd8876bff2085d95f670823ebcbb",
+  "referenceUncompressedSha256": "9dec56be3621a3179030f40847ee24143444793214e6e87d43555ebbd04e28e2",
+  "referenceUncompressedBytes": 33808
+ },
+ "short.texas-facilities-commission-purchase-order-shelton-keller-corrupted": {
+  "split": "short",
+  "stem": "texas_facilities_commission_purchase_order_shelton-keller_corrupted",
+  "pdfSha256": "4840fd5b81fea6a589743c2f84249629efe8c7286dd7a2b2e255ada0aa2082bf",
+  "reference": "references/short/texas-facilities-commission-purchase-order-shelton-keller-corrupted.test.json.gz",
+  "referenceSha256": "a423eba0952896bf8995673aead5ab261e75605c0020ada67efc1f1e2e11da1b",
+  "referenceUncompressedSha256": "ef58677f049c95bc88dd1f54ef555b02353a6959a5595da6bdb49c4a5173d8fb",
+  "referenceUncompressedBytes": 31563
+ },
+ "short.ti-spec-sheet-ne555-timer": {
+  "split": "short",
+  "stem": "ti_spec_sheet_ne555_timer",
+  "pdfSha256": "e184d1254982325132df51600e380ebbae371f88301800dafba3d116eb926336",
+  "reference": "references/short/ti-spec-sheet-ne555-timer.test.json.gz",
+  "referenceSha256": "0d4560efea19b08e9ebedff26e28dd9d8f111bff675432f77bcf963d68e5c385",
+  "referenceUncompressedSha256": "0a7baa041a1b3699a57efce6ed3f6b878b5dd38b7dca3cdb4460a3aaf5832959",
+  "referenceUncompressedBytes": 73288
+ },
+ "short.ti-spec-sheet-ne555-timer-corrupted": {
+  "split": "short",
+  "stem": "ti_spec_sheet_ne555_timer_corrupted",
+  "pdfSha256": "41c924a50878889d86c4df20b857df7aeda7d6dc55a673f2bc96d3a7a683f72d",
+  "reference": "references/short/ti-spec-sheet-ne555-timer-corrupted.test.json.gz",
+  "referenceSha256": "26994fa842487356b73edccac4406db76b382546a40f3ec43fa457f6ced808cb",
+  "referenceUncompressedSha256": "0c94cb0b7cb3623bf14b86ecb9c4930ce4cdff5ed962f0b94bb8e1e160b15fec",
+  "referenceUncompressedBytes": 62123
+ },
+ "short.uillinois-rate-card-carpool-2024": {
+  "split": "short",
+  "stem": "uillinois_rate_card_carpool_2024",
+  "pdfSha256": "5ecb62098487c91d4f534b7a47dd1b70b08e0556d113ae62a59cf03b815a111e",
+  "reference": "references/short/uillinois-rate-card-carpool-2024.test.json.gz",
+  "referenceSha256": "1f71317d73802edae3d6ae2f3efadf5dda5f7971ba91cac562bbc930ac72c8dc",
+  "referenceUncompressedSha256": "114a0aa4f28a57e92da2d35d2ac46f335ef029940bf96c14f0d0905745f92101",
+  "referenceUncompressedBytes": 49843
+ },
+ "short.uillinois-rate-card-carpool-2024-corrupted": {
+  "split": "short",
+  "stem": "uillinois_rate_card_carpool_2024_corrupted",
+  "pdfSha256": "2a43245fd46cc7c82643ddbcf3240df184e248ecd4dc0a9c55f401b905bc681c",
+  "reference": "references/short/uillinois-rate-card-carpool-2024-corrupted.test.json.gz",
+  "referenceSha256": "ce530e90e537b082c12d569873bb9c8a35cfd44b7150bc7d778177d69fcab531",
+  "referenceUncompressedSha256": "b8fb6fe60ea1ca3c2159a4f8ae4a68def33c6b0ae2b954755d81b1cb6bdda45a",
+  "referenceUncompressedBytes": 44827
+ },
+ "short.utah-fleet-rate-schedule-fy2024": {
+  "split": "short",
+  "stem": "utah_fleet_rate_schedule_fy2024",
+  "pdfSha256": "0b3841123954a66b6eec5cc0cd75c42c58910e6ac0558a65bdb21591af6bcc30",
+  "reference": "references/short/utah-fleet-rate-schedule-fy2024.test.json.gz",
+  "referenceSha256": "ba3cdcb6613fde32504160edbd1e13b13d4dd1d4e5f1e433323b9a725c2838b6",
+  "referenceUncompressedSha256": "9ce83b94017a4d47a8e27ff2ab64825cccf0a0f0c2c21bac15992a3507d39c07",
+  "referenceUncompressedBytes": 77318
+ },
+ "short.utah-fleet-rate-schedule-fy2024-corrupted": {
+  "split": "short",
+  "stem": "utah_fleet_rate_schedule_fy2024_corrupted",
+  "pdfSha256": "ba73baf995feffdcbca642b94031f83ad986e15e729515a4045467d98420faa6",
+  "reference": "references/short/utah-fleet-rate-schedule-fy2024-corrupted.test.json.gz",
+  "referenceSha256": "7a0e8f572d4da7a0098458fbead4b2a247af03e5024fdfb1a504eb47f1c935fc",
+  "referenceUncompressedSha256": "0fa294b3dcb4e7dc981c607d8f8c7047a3b7551bd856220b8761dc44ca291dc4",
+  "referenceUncompressedBytes": 66301
+ },
+ "short.viega-price-list-propress-2026-corrupted": {
+  "split": "short",
+  "stem": "viega_price_list_propress_2026_corrupted",
+  "pdfSha256": "79d03eef0d990e0f4dab1c515b0c8aec42d9d1ef7b8021fcf14f920150d76947",
+  "reference": "references/short/viega-price-list-propress-2026-corrupted.test.json.gz",
+  "referenceSha256": "b6c37c9e07d38ba9fab31c9bafb3afa81b212c8da56c94a021088aa1ceaa777b",
+  "referenceUncompressedSha256": "2ae30251e05c96a1e24c2d95c21aeaaf20cae25b9aff514d809dd0e3523f5831",
+  "referenceUncompressedBytes": 434434
+ },
+ "short.w-1-9-258-260": {
+  "split": "short",
+  "stem": "W-1-9-258_260",
+  "pdfSha256": "e274aae61550ad5c93e23d95dcd0a9b8f0c043372136dee6b5a20ef732183fe5",
+  "reference": "references/short/w-1-9-258-260.test.json.gz",
+  "referenceSha256": "3ad92b79d62fa849d54d7e8e9612a29290f7a718cb915aa7dd9379d92e305612",
+  "referenceUncompressedSha256": "b211bb27ef7b5d13db14fae225f4b38cc01ee4fc83a70be1481338f0cd8b4103",
+  "referenceUncompressedBytes": 60794
+ },
+ "short.w-1-9-260-262": {
+  "split": "short",
+  "stem": "W-1-9-260_262",
+  "pdfSha256": "b8d17febb6989713b459d788c470f4915501cdadf52ebd182b6b05aad5d81bf9",
+  "reference": "references/short/w-1-9-260-262.test.json.gz",
+  "referenceSha256": "7bbd16a8ad70998714d8fd8c95c3506657529a2daaaaff97c154401328c944cc",
+  "referenceUncompressedSha256": "43e6b6e789540d606bb1cd904c755f3d91edb907ecfe39516c2e7c865719a19f",
+  "referenceUncompressedBytes": 61164
+ },
+ "short.w-1-9-261-263": {
+  "split": "short",
+  "stem": "W-1-9-261_263",
+  "pdfSha256": "26cfe733bd7ae8ea435ce8638f7e8e7ff69e005676b9ac817dbd63c38ad0d392",
+  "reference": "references/short/w-1-9-261-263.test.json.gz",
+  "referenceSha256": "1631bc5a2e4bca1214bb1757490200160be169b2c5d2cff207633467b68a962b",
+  "referenceUncompressedSha256": "b736e9560d2365dcddc36f24aacff5392b72bc6f4248d72d0cdd24dcf0217be3",
+  "referenceUncompressedBytes": 60962
+ },
+ "short.we-energies-sample-bill": {
+  "split": "short",
+  "stem": "we-energies-sample-bill",
+  "pdfSha256": "a76fec7cb1eb15749093aa35e1f507fe51c9c859586a5b0719cba55271e6751a",
+  "reference": "references/short/we-energies-sample-bill.test.json.gz",
+  "referenceSha256": "45c10935f10ac7fadaf6ea1f479ce7606c596061d22c547506dc2ab964286b9a",
+  "referenceUncompressedSha256": "201ec99f761b2a7ace672b254966b4ba7ce3895364f15e54a9c74dff76b0fc0d",
+  "referenceUncompressedBytes": 23072
+ },
+ "short.wvwjk73c19p047779-professional-valuation": {
+  "split": "short",
+  "stem": "WVWJK73C19P047779_professional_valuation",
+  "pdfSha256": "004176e394dd5e7f708729afc38c17ff59a9ea88337971e8e69c2818775305db",
+  "reference": "references/short/wvwjk73c19p047779-professional-valuation.test.json.gz",
+  "referenceSha256": "35ac8d211c1e41b1319b6b76af4b8c76bb4ae7ddea74631658591387a53b4f73",
+  "referenceUncompressedSha256": "089e4ddf5349d178c6c063852cce23e7b962be7ab444061981eb42e7cb0c00a0",
+  "referenceUncompressedBytes": 88907
+ },
+ "short.wvwjk73c19p047779-professional-valuation-corrupted": {
+  "split": "short",
+  "stem": "WVWJK73C19P047779_professional_valuation_corrupted",
+  "pdfSha256": "adcbd1f42d4890824641785d82c185e0f4b39205dc0f3140adc6287f5e89dcd4",
+  "reference": "references/short/wvwjk73c19p047779-professional-valuation-corrupted.test.json.gz",
+  "referenceSha256": "be6a1b5b374b974185578ee18764fb60f2578ab5e6d04675b6ad2b9c3b08e9c7",
+  "referenceUncompressedSha256": "7a86d80e749a38f8801de1dce3958797941573fe5c58bc510e89bc7a847fa730",
+  "referenceUncompressedBytes": 82560
+ },
+ "short.yv4952bl2c1140915-professional-valuation": {
+  "split": "short",
+  "stem": "YV4952BL2C1140915_professional_valuation",
+  "pdfSha256": "b1c78255a3a63d08853ebbb3b183d2535f269e69317b5756600a9cb10592b167",
+  "reference": "references/short/yv4952bl2c1140915-professional-valuation.test.json.gz",
+  "referenceSha256": "e69bf3cbc868fff3258066a5566f356c9c676a988459c070f716b8b39a55acb0",
+  "referenceUncompressedSha256": "fa4d3b5d746ff93ae12a3309abdc92f9ce8e66dff6536aab34ee467d9995ca20",
+  "referenceUncompressedBytes": 73226
+ },
+ "short.yv4952bl2c1140915-professional-valuation-corrupted": {
+  "split": "short",
+  "stem": "YV4952BL2C1140915_professional_valuation_corrupted",
+  "pdfSha256": "f35e446b5b23c9c94da5086b7a6f4f485ecfe2b21fc7f2e22448edff84864162",
+  "reference": "references/short/yv4952bl2c1140915-professional-valuation-corrupted.test.json.gz",
+  "referenceSha256": "721e728cc525c1c4a370989d917927a0da629753713bb0a2c64a37746f0f662c",
+  "referenceUncompressedSha256": "e4b851f452f1efc60c2f526d6e934fd43d19ca9cf07d8412dca5eee4708e9f83",
+  "referenceUncompressedBytes": 68552
+ }
+}

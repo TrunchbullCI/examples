@@ -1,0 +1,4 @@
+.cache/
+documents/
+grader/references/
+__pycache__/

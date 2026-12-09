@@ -1,0 +1,316 @@
+{
+  "result": "identical",
+  "upstreamCommit": "db98148b2ce14a719dc36d932116e3e6b5cf9ff6",
+  "datasetRevision": "cf8568882e56774bc550a58e054d88620176eb27",
+  "method": "Six deterministic synthetic predictions per case (parity/variants.py) scored by upstream's EvaluationRunner with the extract-bench evaluate defaults (parity/upstream_scores.py, outside Docker, references rebuilt from the Hugging Face rows) and by the grader container over HTTP (parity/grader_scores.py). Equality is exact.",
+  "environment": "Pablo's Mac mini (Darwin arm64, 10 cores, Docker Desktop 28.1.1, 7.7 GiB VM). Grader: the built image as a linux/amd64 container (emulated) with --memory=6g and --cpus=1 (the standard-2 shape) unless a timing label says otherwise; the all-requests pass ran alone, before upstream's scoring. Upstream: native arm64, vendored source installed with its own uv.lock (Python 3.12). The 0.5-CPU and arm64 timings were taken with the same server before a formatting-only change to server.py.",
+  "skippedOutputs": [],
+  "variants": {
+    "perfect": {
+      "documents": 325,
+      "identical": 325,
+      "graderMeanValueF1": 1.0,
+      "upstreamAggregateValueF1": 1.0,
+      "graderPerfectShare": 1.0,
+      "upstreamPerfectShare": 1.0,
+      "upstreamFailedDocuments": 0
+    },
+    "empty": {
+      "documents": 325,
+      "identical": 325,
+      "graderMeanValueF1": 0.15187322788988997,
+      "upstreamAggregateValueF1": 0.15187322788988997,
+      "graderPerfectShare": 0.0,
+      "upstreamPerfectShare": 0.0,
+      "upstreamFailedDocuments": 0
+    },
+    "drop": {
+      "documents": 325,
+      "identical": 325,
+      "graderMeanValueF1": 0.8650644895739331,
+      "upstreamAggregateValueF1": 0.8650644895739331,
+      "graderPerfectShare": 0.03076923076923077,
+      "upstreamPerfectShare": 0.03076923076923077,
+      "upstreamFailedDocuments": 0
+    },
+    "mutate": {
+      "documents": 325,
+      "identical": 325,
+      "graderMeanValueF1": 0.8539644490229429,
+      "upstreamAggregateValueF1": 0.8539644490229429,
+      "graderPerfectShare": 0.015384615384615385,
+      "upstreamPerfectShare": 0.015384615384615385,
+      "upstreamFailedDocuments": 0
+    },
+    "evidence": {
+      "documents": 325,
+      "identical": 325,
+      "graderMeanValueF1": 1.0,
+      "upstreamAggregateValueF1": 1.0,
+      "graderPerfectShare": 1.0,
+      "upstreamPerfectShare": 1.0,
+      "upstreamFailedDocuments": 0,
+      "word_grounding_f1": {
+        "documentsEmitting": 294,
+        "upstreamMean": 0.6861712382164787,
+        "graderMean": 0.6861712382164787,
+        "upstreamAggregate": 0.6861712382164787
+      },
+      "page_grounding_f1": {
+        "documentsEmitting": 310,
+        "upstreamMean": 0.7621422323244911,
+        "graderMean": 0.7621422323244911,
+        "upstreamAggregate": 0.7621422323244911
+      }
+    },
+    "fenced": {
+      "documents": 325,
+      "identical": 325,
+      "graderMeanValueF1": 1.0,
+      "upstreamAggregateValueF1": 1.0,
+      "graderPerfectShare": 1.0,
+      "upstreamPerfectShare": 1.0,
+      "upstreamFailedDocuments": 0
+    }
+  },
+  "mismatches": [],
+  "mismatchCount": 0,
+  "timing": {
+    "all-requests-amd64-1cpu": {
+      "requests": 1950,
+      "maxSeconds": 27.526,
+      "p95Seconds": 0.28369999999999995,
+      "medianSeconds": 0.008,
+      "over60Seconds": 0,
+      "slowest": [
+        {
+          "case": "long.real-ofac-ssi-full",
+          "variant": "mutate",
+          "seconds": 27.526
+        },
+        {
+          "case": "long.real-ofac-ssi-full",
+          "variant": "drop",
+          "seconds": 20.861
+        },
+        {
+          "case": "long.real-ofac-ssi-full",
+          "variant": "evidence",
+          "seconds": 19.406
+        },
+        {
+          "case": "long.real-ofac-ssi-full",
+          "variant": "perfect",
+          "seconds": 16.841
+        },
+        {
+          "case": "long.real-ofac-ssi-full",
+          "variant": "fenced",
+          "seconds": 15.971
+        },
+        {
+          "case": "long.real-ftx-full",
+          "variant": "evidence",
+          "seconds": 5.625
+        },
+        {
+          "case": "long.real-ishares-iboxx-bond-etfs",
+          "variant": "evidence",
+          "seconds": 5.233
+        },
+        {
+          "case": "long.real-ishares-iboxx-bond-etfs",
+          "variant": "mutate",
+          "seconds": 4.734
+        },
+        {
+          "case": "long.real-ishares-iboxx-bond-etfs",
+          "variant": "perfect",
+          "seconds": 4.442
+        },
+        {
+          "case": "long.real-ishares-iboxx-bond-etfs",
+          "variant": "fenced",
+          "seconds": 4.1
+        }
+      ]
+    },
+    "largest-amd64-1cpu": {
+      "requests": 45,
+      "maxSeconds": 26.47,
+      "p95Seconds": 26.399,
+      "medianSeconds": 3.91,
+      "over60Seconds": 0,
+      "slowest": [
+        {
+          "case": "long.real-ofac-ssi-full",
+          "variant": "mutate",
+          "seconds": 26.47
+        },
+        {
+          "case": "long.real-ofac-ssi-full",
+          "variant": "mutate",
+          "seconds": 26.42
+        },
+        {
+          "case": "long.real-ofac-ssi-full",
+          "variant": "mutate",
+          "seconds": 26.35
+        },
+        {
+          "case": "long.real-ofac-ssi-full",
+          "variant": "drop",
+          "seconds": 22.19
+        },
+        {
+          "case": "long.real-ofac-ssi-full",
+          "variant": "shuffled",
+          "seconds": 22.11
+        },
+        {
+          "case": "long.real-ofac-ssi-full",
+          "variant": "shuffled",
+          "seconds": 22.05
+        },
+        {
+          "case": "long.real-ofac-ssi-full",
+          "variant": "shuffled",
+          "seconds": 22.04
+        },
+        {
+          "case": "long.real-ofac-ssi-full",
+          "variant": "drop",
+          "seconds": 20.61
+        },
+        {
+          "case": "long.real-ofac-ssi-full",
+          "variant": "drop",
+          "seconds": 19.79
+        },
+        {
+          "case": "long.real-ofac-ssi-full",
+          "variant": "evidence",
+          "seconds": 16.73
+        }
+      ]
+    },
+    "largest-amd64-0.5cpu": {
+      "requests": 45,
+      "maxSeconds": 63.79,
+      "p95Seconds": 59.977,
+      "medianSeconds": 9.49,
+      "over60Seconds": 2,
+      "slowest": [
+        {
+          "case": "long.real-ofac-ssi-full",
+          "variant": "drop",
+          "seconds": 63.79
+        },
+        {
+          "case": "long.real-ofac-ssi-full",
+          "variant": "mutate",
+          "seconds": 61.0
+        },
+        {
+          "case": "long.real-ofac-ssi-full",
+          "variant": "mutate",
+          "seconds": 57.59
+        },
+        {
+          "case": "long.real-ofac-ssi-full",
+          "variant": "mutate",
+          "seconds": 56.88
+        },
+        {
+          "case": "long.real-ofac-ssi-full",
+          "variant": "perfect",
+          "seconds": 53.54
+        },
+        {
+          "case": "long.real-ofac-ssi-full",
+          "variant": "shuffled",
+          "seconds": 51.5
+        },
+        {
+          "case": "long.real-ofac-ssi-full",
+          "variant": "shuffled",
+          "seconds": 51.09
+        },
+        {
+          "case": "long.real-ofac-ssi-full",
+          "variant": "shuffled",
+          "seconds": 49.78
+        },
+        {
+          "case": "long.real-ofac-ssi-full",
+          "variant": "drop",
+          "seconds": 43.8
+        },
+        {
+          "case": "long.real-ofac-ssi-full",
+          "variant": "drop",
+          "seconds": 41.69
+        }
+      ]
+    },
+    "largest-arm64-1cpu": {
+      "requests": 45,
+      "maxSeconds": 16.82,
+      "p95Seconds": 15.129,
+      "medianSeconds": 3.33,
+      "over60Seconds": 0,
+      "slowest": [
+        {
+          "case": "long.real-ofac-ssi-full",
+          "variant": "shuffled",
+          "seconds": 16.82
+        },
+        {
+          "case": "long.real-ofac-ssi-full",
+          "variant": "mutate",
+          "seconds": 15.21
+        },
+        {
+          "case": "long.real-ofac-ssi-full",
+          "variant": "mutate",
+          "seconds": 14.94
+        },
+        {
+          "case": "long.real-ofac-ssi-full",
+          "variant": "shuffled",
+          "seconds": 14.92
+        },
+        {
+          "case": "long.real-ofac-ssi-full",
+          "variant": "mutate",
+          "seconds": 14.65
+        },
+        {
+          "case": "long.real-ofac-ssi-full",
+          "variant": "shuffled",
+          "seconds": 11.86
+        },
+        {
+          "case": "long.real-ofac-ssi-full",
+          "variant": "evidence",
+          "seconds": 11.55
+        },
+        {
+          "case": "long.real-ofac-ssi-full",
+          "variant": "drop",
+          "seconds": 11.5
+        },
+        {
+          "case": "long.real-ofac-ssi-full",
+          "variant": "drop",
+          "seconds": 11.31
+        },
+        {
+          "case": "long.real-ofac-ssi-full",
+          "variant": "drop",
+          "seconds": 11.24
+        }
+      ]
+    }
+  }
+}
