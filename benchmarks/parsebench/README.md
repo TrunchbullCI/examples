@@ -384,7 +384,8 @@ close to the platform's 60 s grader request timeout.
   grader records the single response as page 0, which affects only the
   multi-page documents listed in `provenance.json`.
 - **Model settings.** The `default` profile runs each model on its provider's
-  defaults with Trunchbull's 16,384-token output cap. The `published`
+  defaults. Trunchbull sets no output cap, so the provider's own output limit
+  for the model applies. The `published`
   profile ("ParseBench published settings") reproduces how upstream called
   each Anthropic, OpenAI and Google model on its leaderboard: reasoning effort
   or thinking budget, temperature, and output cap (32,768 or 65,536 tokens,
