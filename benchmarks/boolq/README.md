@@ -13,7 +13,9 @@ This port vendors the equivalent validation split from the pinned
 normalizes it to canonical JSONL, and records both upstream revisions and the
 vendored source hash in `provenance.json`.
 
-Generate the immutable JSONL export and hash receipt with:
+This directory is the root of its Trunchbull Repository. In a Trunchbull
+checkout it sits at `examples/benchmarks/boolq`; from that checkout's root,
+generate the immutable JSONL export and hash receipt with:
 
 ```sh
 pnpm benchmarks:transform -- \

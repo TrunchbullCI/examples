@@ -9,7 +9,9 @@ The transformer namespaces every case ID by split and converts the upstream
 multiple-choice rows into Trunchbull `answer_bank` evaluators. Models must end
 with `FINAL ANSWER: <choice label>`.
 
-Generate the immutable JSONL export and hash receipt with:
+This directory is the root of its Trunchbull Repository. In a Trunchbull
+checkout it sits at `examples/benchmarks/arc-challenge`; from that checkout's
+root, generate the immutable JSONL export and hash receipt with:
 
 ```sh
 pnpm benchmarks:transform -- \
