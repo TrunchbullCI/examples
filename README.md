@@ -22,6 +22,9 @@ benchmark example changes from this repository, not from the parent repository.
 ## Included benchmarks
 
 - [`arc-challenge`](./benchmarks/arc-challenge)
+- [`extractbench`](./benchmarks/extractbench) (LlamaIndex ExtractBench: one PDF and
+  JSON Schema per case, scored by upstream's evaluator in a grader container;
+  documents are not redistributed and are fetched with `tools/prepare.sh`)
 - [`gsm8k`](./benchmarks/gsm8k)
 - [`hand-rolled`](./benchmarks/hand-rolled) (original: reproduce convenience
   libraries from a description; graded by their own upstream tests and

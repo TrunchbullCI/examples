@@ -1,0 +1,3261 @@
+{
+ "schemaVersion": 1,
+ "generator": "tools/prepare.sh",
+ "source": {
+  "kind": "huggingface-dataset",
+  "url": "https://huggingface.co/datasets/llamaindex/ExtractBench",
+  "revision": "cf8568882e56774bc550a58e054d88620176eb27"
+ },
+ "files": [
+  {
+   "path": "documents/long/dd1155-schedule-continuation-0011.pdf",
+   "sha256": "92bf85531f4d525a50421f81a009b63d80987a36e7cd3481d5778f79a5d78ab5",
+   "sizeBytes": 392408
+  },
+  {
+   "path": "documents/long/gov-clin-schedule-0005.pdf",
+   "sha256": "e0d7577e5d87907c281c0388ac96cdb00e7e794bb344af0693f358bbd1a77943",
+   "sizeBytes": 6473305
+  },
+  {
+   "path": "documents/long/gov-clin-schedule-0031.pdf",
+   "sha256": "80c12ae1c911f821c90ce459081fd3d51305e89c77bc124e45e701869eab81f3",
+   "sizeBytes": 3165253
+  },
+  {
+   "path": "documents/long/real-credit-strategies-full.pdf",
+   "sha256": "c5cd96b35269c4d95cf5acbd56de1adebe22f2549b76188cab2fbdc3a156d853",
+   "sizeBytes": 773678
+  },
+  {
+   "path": "documents/long/real-freer-register-full.pdf",
+   "sha256": "4fc4c47e19fcaa9820f655294b824a29e51ebd66888afc9f3f04b4d4961d96ff",
+   "sizeBytes": 6555073
+  },
+  {
+   "path": "documents/long/real-ftx-full.pdf",
+   "sha256": "2c64aea406e2f7117036e7db73201299bd6317f58627fbc120333afa5984cb34",
+   "sizeBytes": 8442230
+  },
+  {
+   "path": "documents/long/real-ishares-iboxx-bond-etfs.pdf",
+   "sha256": "2a27528bdaab0fc6df7b4491bc10fd251ceead769a6fefa70384662d90b29320",
+   "sizeBytes": 964988
+  },
+  {
+   "path": "documents/long/real-ofac-ssi-full.pdf",
+   "sha256": "6fca7572691d172cb907f081c5bb3bb32bc99b64d20b8c9902af50ab1958e734",
+   "sizeBytes": 8603580
+  },
+  {
+   "path": "documents/long/real-sm0801-ae-full.pdf",
+   "sha256": "f311999a7b1c9f36ecf80a1328fbc5dbd81a22f93b42983807899635b453a5c4",
+   "sizeBytes": 664413
+  },
+  {
+   "path": "documents/long/real-sm0801-eco-full.pdf",
+   "sha256": "e21e6eeb75d5aa1ce519c636de319e20445980e7a1ef28b7aa897d004af89030",
+   "sizeBytes": 215847
+  },
+  {
+   "path": "documents/long/sec-13f-0026-brown-brothers-harriman.pdf",
+   "sha256": "4787d70ca373866d0e595f923c9305d0759e63f7dd7128e070b78efbf3632283",
+   "sizeBytes": 7756383
+  },
+  {
+   "path": "documents/long/sf1449-supplies-services-0042.pdf",
+   "sha256": "5b08e5f3b7feae39f547e5afad3b4d4b9f77e9a20f432f24e37338d2777ff55a",
+   "sizeBytes": 867964
+  },
+  {
+   "path": "documents/long/sf1449-supplies-services-0059.pdf",
+   "sha256": "8b4089e97851f6eb117c8c139229981a9a0f4c49c331ad61a3419f2e4ad47077",
+   "sizeBytes": 714785
+  },
+  {
+   "path": "documents/medium/13f-leonteq-securities-2025q4.pdf",
+   "sha256": "b487caf81b720fe913d37e3d83032af6b29d48495fea55826e6289916db77bc7",
+   "sizeBytes": 445406
+  },
+  {
+   "path": "documents/medium/13f-nalls-sherbakoff-2025q4.pdf",
+   "sha256": "7fa98ffef906379db4b11fce751b053f830d8f1348641a40eb84ca00a14b0ac2",
+   "sizeBytes": 192212
+  },
+  {
+   "path": "documents/medium/1g1pc5sb6e7111015-professional-valuation-corrupted.pdf",
+   "sha256": "4416e5d78772421e8042b6a2af9d0a9b0bc13dc6e8d738522b51ace4573efff8",
+   "sizeBytes": 4328525
+  },
+  {
+   "path": "documents/medium/1g1pc5sb6e7111015-professional-valuation.pdf",
+   "sha256": "305094d37586c8151d0531d1a2e5633ccdb88a8e7a6296fb7a999974fa26d313",
+   "sizeBytes": 5746675
+  },
+  {
+   "path": "documents/medium/baker-hughes-earnings-deck-q4fy25.pdf",
+   "sha256": "0aacb98fdb9ee986940f4b1c348f403acfaa42d32621a22909c6f3abb0f75f8f",
+   "sizeBytes": 1771715
+  },
+  {
+   "path": "documents/medium/byline-bancorp-investor-deck-q2-2023.pdf",
+   "sha256": "7394b1341151868ef58567bef073f2892bd4ee23b81a17e47c883039e90174a7",
+   "sizeBytes": 2527101
+  },
+  {
+   "path": "documents/medium/ccc-online-0003-geico-ford-crown-victoria-corrupted.pdf",
+   "sha256": "b28a47cf6428c746fd585cb13c9b6efd29c9ac23c29d356412e13751634c6f6a",
+   "sizeBytes": 5373158
+  },
+  {
+   "path": "documents/medium/ccc-online-0003-geico-ford-crown-victoria.pdf",
+   "sha256": "faab69cdc88b7e6a29bf1187e9acdcf5cd9fe92e5ec9c32cad42964e28f89f76",
+   "sizeBytes": 346208
+  },
+  {
+   "path": "documents/medium/ccc-online-0004-liberty-dodge-journey-corrupted.pdf",
+   "sha256": "4a5801ed3bc9662d5d191eb2f9f5b45aa8cadb1be66b7feafcbdbf2d02696dc3",
+   "sizeBytes": 7713453
+  },
+  {
+   "path": "documents/medium/ccc-online-0004-liberty-dodge-journey.pdf",
+   "sha256": "faf1f8ab9ca0f80d6244c2ed780027963f65e7fa6b26091e8fda3637677e1f85",
+   "sizeBytes": 341554
+  },
+  {
+   "path": "documents/medium/ccc-online-0008-state-farm-genesis-gv80-corrupted.pdf",
+   "sha256": "54d7841cf1ea9d8b9623e13e944b5bf96e673f186340f7076ba10b237ec6cbe7",
+   "sizeBytes": 5771191
+  },
+  {
+   "path": "documents/medium/ccc-online-0008-state-farm-genesis-gv80.pdf",
+   "sha256": "6c68ae0a2445cb05ad0635c5790f405335685e49f66d118845b79e30f26a11cc",
+   "sizeBytes": 3950440
+  },
+  {
+   "path": "documents/medium/ccc-online-0009-travelers-ford-f150-corrupted.pdf",
+   "sha256": "175ab8d4a9db2d9692ad64e705cbad3fdbdf54520754114c06d6dad381bac190",
+   "sizeBytes": 6014305
+  },
+  {
+   "path": "documents/medium/ccc-online-0009-travelers-ford-f150.pdf",
+   "sha256": "dc06b6f9c119d17866a9b1dbe076129c67189fe6e379ef699f693c84ee6a62fa",
+   "sizeBytes": 512860
+  },
+  {
+   "path": "documents/medium/ccc-online-0010-travelers-ford-explorer-corrupted.pdf",
+   "sha256": "e3d2b6bdc676a93e595efc0574fabcf0369ceb99df3b505150f7b31de5b04aed",
+   "sizeBytes": 7702922
+  },
+  {
+   "path": "documents/medium/ccc-online-0010-travelers-ford-explorer.pdf",
+   "sha256": "74cb8231323c04a3c201790106fd5103816e51772614f6c05b7bb62faaee78c6",
+   "sizeBytes": 341656
+  },
+  {
+   "path": "documents/medium/ccc-online-0011-infinity-toyota-tacoma-corrupted.pdf",
+   "sha256": "c08c2db6e7b02d783466db7d641044304eb52b5b9b9612a689862911b80a0c54",
+   "sizeBytes": 6955939
+  },
+  {
+   "path": "documents/medium/ccc-online-0011-infinity-toyota-tacoma.pdf",
+   "sha256": "2b463d63b44afc3ab3ec5ff88d3b5d281bfe16a7c0c3308d3f2f13c60bbd2553",
+   "sizeBytes": 362985
+  },
+  {
+   "path": "documents/medium/ccc-online-0012-chubb-dodge-durango-corrupted.pdf",
+   "sha256": "3b36e3cc0c65b1bfa82bc668ac92ea4c7b0bd40fb42640cd155af4877157cba1",
+   "sizeBytes": 6368855
+  },
+  {
+   "path": "documents/medium/ccc-online-0012-chubb-dodge-durango.pdf",
+   "sha256": "5259794a6182766ccd17ea16a34c25681b7e33154397b6b6fb8c120de10ca2e6",
+   "sizeBytes": 327476
+  },
+  {
+   "path": "documents/medium/coreweave-earnings-deck-q4fy25.pdf",
+   "sha256": "58e636235b7cbcb6c55974c50db4a9160da73b553f0bcd185b7de36af02374bb",
+   "sizeBytes": 3963455
+  },
+  {
+   "path": "documents/medium/crh-results-deck-q4fy25.pdf",
+   "sha256": "c3157ce7a25922cdace180cba6a5facb34b195f1f5d727978412b6e30e8bdb46",
+   "sizeBytes": 6628732
+  },
+  {
+   "path": "documents/medium/dd1155-schedule-continuation-0007.pdf",
+   "sha256": "f43cfcada8e437a17e56524a1a2b6a762a57b6eb94f9cd4a2d8bcd130aaa42ef",
+   "sizeBytes": 81251
+  },
+  {
+   "path": "documents/medium/erie-county-2017-single-audit.pdf",
+   "sha256": "e05d3adcc305a8a1431ba0576c347dd4a5aa4903ac93588e8b158c2d0168a89f",
+   "sizeBytes": 1374927
+  },
+  {
+   "path": "documents/medium/gov-clin-schedule-0033.pdf",
+   "sha256": "86e1bfea8464ba4585bd213b8b93c5b3732b46fa2645d1bca79eb52ee37df8f8",
+   "sizeBytes": 2402802
+  },
+  {
+   "path": "documents/medium/gov-clin-schedule-0035.pdf",
+   "sha256": "2db73543b475a7d29be7953be981950ee50773ba33950e502cbe34e4c6e4bdba",
+   "sizeBytes": 311712
+  },
+  {
+   "path": "documents/medium/gov-clin-schedule-0038.pdf",
+   "sha256": "3a4d5806820aec63d5eec946b50dff6a1e8cf30546089d413042233047f0ae6f",
+   "sizeBytes": 381754
+  },
+  {
+   "path": "documents/medium/gsa-mas-it-labor-0003.pdf",
+   "sha256": "a18b601004bbddfda34d1064fc43d91b1273f5f3e590e20738cd113e5d068f3e",
+   "sizeBytes": 4021867
+  },
+  {
+   "path": "documents/medium/gsa-mas-it-labor-0005.pdf",
+   "sha256": "6fc4e04e54c79e2d03ad8f846a5b5510d942836ba9a5b47b0b55b1c7b9640a0e",
+   "sizeBytes": 555282
+  },
+  {
+   "path": "documents/medium/gsa-mas-it-labor-0006.pdf",
+   "sha256": "91328a91d0a34984bd29823ed313277f27ff952e25ebbe9cfd28ba9cc1542afa",
+   "sizeBytes": 644835
+  },
+  {
+   "path": "documents/medium/gsa-mas-it-labor-0007.pdf",
+   "sha256": "9ae2a372115a9503d0b6bb29cf45826727753eaae1ad1fd7e9bd62546f6e0e76",
+   "sizeBytes": 716867
+  },
+  {
+   "path": "documents/medium/gsa-mas-it-labor-0008.pdf",
+   "sha256": "dca0441afd20b266e3e01d585cae1cded752c29eb7cfc6804ae62b70f379b806",
+   "sizeBytes": 876534
+  },
+  {
+   "path": "documents/medium/gsa-mas-it-labor-0010.pdf",
+   "sha256": "f635fa705077b35a36859509c0094cf6a17f1bd6d29c830bced79183ddc3be58",
+   "sizeBytes": 734959
+  },
+  {
+   "path": "documents/medium/gsa-mas-it-labor-0011.pdf",
+   "sha256": "41d9185aa99a80e984ba399e73ebd32189de8c7f44e150e21ca929ebb4285a79",
+   "sizeBytes": 891855
+  },
+  {
+   "path": "documents/medium/gsa-mas-it-labor-0014.pdf",
+   "sha256": "f46d1046d04dd94ae84f21b06f89b58e7c31e702d3df9ccacb4e211cae1180b5",
+   "sizeBytes": 544625
+  },
+  {
+   "path": "documents/medium/gsa-mas-it-labor-0016.pdf",
+   "sha256": "2fd00143fdf2eea21213ae8fd75af67b812137a2bc0d182420fb315b09297ae7",
+   "sizeBytes": 367054
+  },
+  {
+   "path": "documents/medium/gsa-mas-it-labor-0018.pdf",
+   "sha256": "fca78892b214f85f1efd378a1f2bb313b0c08109294e1e969a13feb67db502df",
+   "sizeBytes": 517801
+  },
+  {
+   "path": "documents/medium/gsa-mas-it-labor-0019.pdf",
+   "sha256": "42758886a5d1b12a16d5b4869b7e0091bba12e57a7c89ebe01e94eb7e79a7a08",
+   "sizeBytes": 887376
+  },
+  {
+   "path": "documents/medium/hpe-earnings-deck-q4fy25.pdf",
+   "sha256": "1ba8fe2bfbb85b45968f5a286115758bb99f655ffd10b8916df6f5d48381117c",
+   "sizeBytes": 9448471
+  },
+  {
+   "path": "documents/medium/jackson-college-2024-federal-awards-audit.pdf",
+   "sha256": "663dbcb067b8d54d0305352df3a8dabcecab40f1adae08e161e94688ed1758df",
+   "sizeBytes": 1210559
+  },
+  {
+   "path": "documents/medium/nport-advisors-inner-circle-fund.pdf",
+   "sha256": "e45d67a8e8fb392d54b49d6f91bb339f552030bf58afc5d0c2b544b1a36d8027",
+   "sizeBytes": 191704
+  },
+  {
+   "path": "documents/medium/nport-dunham-funds.pdf",
+   "sha256": "a4949f7eec7c3525e72fcb86e0dbdfff7e0e70e62927ca53832382ec7ee9e6ec",
+   "sizeBytes": 361383
+  },
+  {
+   "path": "documents/medium/nport-sei-etf-2025q4.pdf",
+   "sha256": "423907c9b1238cfdff5c3d241925a5970bb677984330c67a6f0307cfee4da448",
+   "sizeBytes": 244496
+  },
+  {
+   "path": "documents/medium/q4-2025-earnings-press-release.pdf",
+   "sha256": "bfa2b12a9b3e0066a8f3caf24185fc485964ec53804963e0b3d8d87cff3f163d",
+   "sizeBytes": 997590
+  },
+  {
+   "path": "documents/medium/real-bbb-service-list-corrupted.pdf",
+   "sha256": "c39a3abeaff126d4c81c94e1b6775616a853b7e730cf6be5010ce885c3e88936",
+   "sizeBytes": 8099653
+  },
+  {
+   "path": "documents/medium/real-bbb-service-list.pdf",
+   "sha256": "15887c833b78b53f4279d544298bf88cd5799a82e8c2736c0a8ce71dba33cf44",
+   "sizeBytes": 561932
+  },
+  {
+   "path": "documents/medium/real-blackrock-muni-bmn.pdf",
+   "sha256": "babd4623b4af91091ed8ad8a2ac04fd88a721226838be4841500a21772a6b73b",
+   "sizeBytes": 533932
+  },
+  {
+   "path": "documents/medium/real-blackrock-schedule-full.pdf",
+   "sha256": "b88d571de59cdeb522d0b73ba88d9906ac2167e1af5bcf08e8d37370db806ed3",
+   "sizeBytes": 592959
+  },
+  {
+   "path": "documents/medium/real-cooke-co-tx-2024.pdf",
+   "sha256": "f8ebffb929232a744a5e4e458d44a8c1d6ec293ae66b70efe6b2758858cb5525",
+   "sizeBytes": 1124882
+  },
+  {
+   "path": "documents/medium/real-dcd-sumf-full.pdf",
+   "sha256": "7579253d09326763598ea3c2592f980f1119784d7bcd21979bbfe43b3bcbee39",
+   "sizeBytes": 234866
+  },
+  {
+   "path": "documents/medium/real-enotes-deviations.pdf",
+   "sha256": "b4022dbb65ec75d10df5e7268b4128d74747a24c6681e2c05addad0b95bdc8cc",
+   "sizeBytes": 1082706
+  },
+  {
+   "path": "documents/medium/real-fidelity-northstar.pdf",
+   "sha256": "ee0086c874948b2cfa5b9ab5db2b0fa8d4e4d6af8f81832b49be5fbec71dcdf6",
+   "sizeBytes": 489374
+  },
+  {
+   "path": "documents/medium/real-franklin-sep-2025.pdf",
+   "sha256": "5fba53c8dd825e284b0c4e3d0fd4cac5d8dc5bbf35ae4686e76f247d3c79efb3",
+   "sizeBytes": 733167
+  },
+  {
+   "path": "documents/medium/real-penn-hills-pa-2023.pdf",
+   "sha256": "a64c7512684f3946c3cfb43b960544e6087e0f7c70f41a97ba93ea93f4ab8309",
+   "sizeBytes": 1235173
+  },
+  {
+   "path": "documents/medium/real-pueblo-oct-2025.pdf",
+   "sha256": "aa3548beb298d8de582016b1f4fd9e2b066c983fc7759462901506ef19bca3e8",
+   "sizeBytes": 980011
+  },
+  {
+   "path": "documents/medium/real-sm0801-dispositions-full-corrupted.pdf",
+   "sha256": "e8e5b1e5559481c373d1acc15d4d5d79eafd947a7675b968103f4b650abe7fba",
+   "sizeBytes": 6138363
+  },
+  {
+   "path": "documents/medium/real-sm0801-dispositions-full.pdf",
+   "sha256": "79b75ea283392178507f8d747334ebb2bf75062b6fbccb05d00622f2a063d38a",
+   "sizeBytes": 153902
+  },
+  {
+   "path": "documents/medium/real-vg-divappr-full.pdf",
+   "sha256": "ec2e062ad7cd1b10c2d3869be8d7ad85048e3dd20cd2529b1e2865866e7c26ac",
+   "sizeBytes": 484842
+  },
+  {
+   "path": "documents/medium/real-vg-divgrowth-full.pdf",
+   "sha256": "1ef0218e38e7811e939868a666ce47a44fd82a253f424fa644f36479c37bdf26",
+   "sizeBytes": 442054
+  },
+  {
+   "path": "documents/medium/real-vg-equity-income-full.pdf",
+   "sha256": "764ec9ea56e0ec62210dc1b1986f991ed567385d2d81f213ce90b77efd580e2f",
+   "sizeBytes": 422347
+  },
+  {
+   "path": "documents/medium/real-vg-esg-full.pdf",
+   "sha256": "d27136f7532559055fdb3625b2ab0dac1e98f2882c4b81c96386c3f8d9ac0b7a",
+   "sizeBytes": 426175
+  },
+  {
+   "path": "documents/medium/real-vg-gcc-full.pdf",
+   "sha256": "9b36aa2d35916895892c0d88f2d33b75605f2c886842ded608f0830015ba64db",
+   "sizeBytes": 434455
+  },
+  {
+   "path": "documents/medium/real-vg-healthcare-full.pdf",
+   "sha256": "790e014adabd036b0ec24e1f91e49ac3ee6598e2961a2f87ff60a0e1d3e4a76a",
+   "sizeBytes": 484300
+  },
+  {
+   "path": "documents/medium/real-vg-megacap-full.pdf",
+   "sha256": "899bf1968422addd1770cb7ff5286ebe4e41f981f841d96b361454913817a263",
+   "sizeBytes": 331842
+  },
+  {
+   "path": "documents/medium/real-vg-primecap-full.pdf",
+   "sha256": "b6764c4202c2547cc3cb7e531e58ea4bcc4f571c43a95edff7e0b44cf02787d0",
+   "sizeBytes": 318390
+  },
+  {
+   "path": "documents/medium/real-vg-reit-full.pdf",
+   "sha256": "71e9723806448f3e841e9cd97bbcfd345740201d801f12be1645b117c019af76",
+   "sizeBytes": 523411
+  },
+  {
+   "path": "documents/medium/real-vg-reit2-full.pdf",
+   "sha256": "5ae01339c578201ec136f3114899d72df8e92b72e66d50bab8e6ee10f14c6224",
+   "sizeBytes": 475530
+  },
+  {
+   "path": "documents/medium/real-wright-co-mn.pdf",
+   "sha256": "6cf1aeb8d02f37cca71c4ce5fc3df53aee81f4a9b3c1ffb0ce93b0ce3602470f",
+   "sizeBytes": 1110977
+  },
+  {
+   "path": "documents/medium/sched-i-akron-community-foundation-ty2024.pdf",
+   "sha256": "899acb43a978ac39fe4bb5d0e8572dfaa4a7701137b86a5de5ee4bdfb41a22f5",
+   "sizeBytes": 190888
+  },
+  {
+   "path": "documents/medium/sched-i-united-way-worldwide-ty2024.pdf",
+   "sha256": "3cca80e459e7e73a4b279035219b3d6657ef0c3f5f20ece828c7ecd3047e41e9",
+   "sizeBytes": 134661
+  },
+  {
+   "path": "documents/medium/schwab-dana-jones-2012.pdf",
+   "sha256": "b5c1770bc842533dad0ac998ca18e1cec4a1ed41a1362b7d58e0585bd4a07598",
+   "sizeBytes": 495226
+  },
+  {
+   "path": "documents/medium/sec-13f-0031-loomis-sayles.pdf",
+   "sha256": "c23b9f8cfec4f05d1a3ab98c92eb7207f104487fd5a84a36d10f7588454d415c",
+   "sizeBytes": 5068825
+  },
+  {
+   "path": "documents/medium/sf1449-supplies-services-0003.pdf",
+   "sha256": "13e437eda68e6922625340505e91f7397bb797a726c1d2937bb1a2721cfcd368",
+   "sizeBytes": 481452
+  },
+  {
+   "path": "documents/medium/sf1449-supplies-services-0046.pdf",
+   "sha256": "a7f371e60b6e37daa35886e8e892bc555735078b7e8b64bc65493ba17a26136b",
+   "sizeBytes": 285837
+  },
+  {
+   "path": "documents/medium/sf1449-supplies-services-0047.pdf",
+   "sha256": "d31bafaaad5650ceea3737418da57180539d823feea8de38578306eced08e274",
+   "sizeBytes": 266882
+  },
+  {
+   "path": "documents/medium/smfg-kessan-tanshin-2024-ja.pdf",
+   "sha256": "8cff8c5b3b51dc9148a4deb79c75e08b9fa91d082cbaaa77480dd83db6059d5f",
+   "sizeBytes": 1087921
+  },
+  {
+   "path": "documents/medium/sunoco-investor-deck-march-2026.pdf",
+   "sha256": "106047676f64e1774763ddf8cd3eeaa63c73c6b414ffbca6ae8109e99d155fa6",
+   "sizeBytes": 2648476
+  },
+  {
+   "path": "documents/medium/synchrony-investor-deck-q1-2026.pdf",
+   "sha256": "8197903af9846cda568e599ae457d8c5dc61f88d88318022103d3e1d550c5123",
+   "sizeBytes": 797357
+  },
+  {
+   "path": "documents/medium/sysco-earnings-deck-q2fy26.pdf",
+   "sha256": "c3bc4a31210edf844a776a0864fdebeead0aa5e18ed223c1aa66702c298ec116",
+   "sizeBytes": 1173057
+  },
+  {
+   "path": "documents/medium/transunion-earnings-deck-q4fy25.pdf",
+   "sha256": "4623bfa1f3bb2277268626f8ed0fa5df9ebfc048dfb089392e446b72f08ed93c",
+   "sizeBytes": 1954966
+  },
+  {
+   "path": "documents/medium/united-way-san-antonio-fy23-single-audit.pdf",
+   "sha256": "820e6b98a7764ce0853137e2d5640e3a33968ad4a98f22b9ada2b4894e2b1219",
+   "sizeBytes": 730525
+  },
+  {
+   "path": "documents/medium/veralto-earnings-deck-q4fy25.pdf",
+   "sha256": "0b434fe01dc376c8972ede272df0551c30965f58b880dcecdc37bb254de970ce",
+   "sizeBytes": 1722236
+  },
+  {
+   "path": "documents/short/00581-2011-p0050.pdf",
+   "sha256": "2f226254360f8f7c73185242a3c57e7b81f7df0d8cf4dae2e81d2f0db5d4d341",
+   "sizeBytes": 72963
+  },
+  {
+   "path": "documents/short/00581-2011-p0052.pdf",
+   "sha256": "a8505844ea3a28e4959381da4dcf6d795572fcdbcfa0f5599583972d20e4852e",
+   "sizeBytes": 75491
+  },
+  {
+   "path": "documents/short/00581-2011-p0098.pdf",
+   "sha256": "45d67fc0692146ca39e614efe42927df12741c89106e6883c82ade47e84100d3",
+   "sizeBytes": 73777
+  },
+  {
+   "path": "documents/short/00581-2011-p0102.pdf",
+   "sha256": "47ae2f0e36c19f9e143206a936912e286847d5a9427a09a42f31439449ff86f5",
+   "sizeBytes": 79851
+  },
+  {
+   "path": "documents/short/02-10121-h-12-7-2-2024-f-22628.pdf",
+   "sha256": "879a2d82b22864b8033f787d5288959c36c8180e8fa88f08ff07a724140f7d7c",
+   "sizeBytes": 1005012
+  },
+  {
+   "path": "documents/short/07021-2016-p0014.pdf",
+   "sha256": "451e7e94014e17bea24c8dbf98b93f3f6fc77aa80eeea4498c91a1d14ba6427a",
+   "sizeBytes": 72715
+  },
+  {
+   "path": "documents/short/07021-2016-p0016.pdf",
+   "sha256": "be11dccda724dbe4c43fc67c1309a128abdf351d7ea91311d686006a3d098995",
+   "sizeBytes": 72587
+  },
+  {
+   "path": "documents/short/07021-2016-p0018.pdf",
+   "sha256": "e667acf072151b34ddaee54965db1c838855019efce443d610c826b21472cdb5",
+   "sizeBytes": 71469
+  },
+  {
+   "path": "documents/short/07021-2016-p0026.pdf",
+   "sha256": "ff03b46f1104e1bf2daa410d905c3cd0cd007fc948d76f55c27c9550dcc2616b",
+   "sizeBytes": 60599
+  },
+  {
+   "path": "documents/short/07021-2016-p0029.pdf",
+   "sha256": "c485552704ad1ffe0fc0f65bb593641313f1a094ddf94d073bc486fec1866f72",
+   "sizeBytes": 60989
+  },
+  {
+   "path": "documents/short/07021-2016-p0032.pdf",
+   "sha256": "500865852320964777300d94e324732bc6f4822bedd52ea926e0017347fd4168",
+   "sizeBytes": 58104
+  },
+  {
+   "path": "documents/short/07021-2016-p0038.pdf",
+   "sha256": "ad6d9e5870e12e4b28836ca6efc77cdea539fbc0fb59dafebdbcda508c759156",
+   "sizeBytes": 62970
+  },
+  {
+   "path": "documents/short/07021-2016-p0039.pdf",
+   "sha256": "4df1f5b8613c4b8ad12902a27aca838b24fcfc1aa1277266fdfe63caeae8ca2b",
+   "sizeBytes": 64267
+  },
+  {
+   "path": "documents/short/07021-2016-p0040.pdf",
+   "sha256": "406d283581c82c4c9063bd530b06a4e2a3721d5615191c236ade6efb32e220b2",
+   "sizeBytes": 62697
+  },
+  {
+   "path": "documents/short/07021-2016-p0051.pdf",
+   "sha256": "b9b8e2d4f4c8bd7b63a3493e182be82c2620b2724f6e5eb568e685789577460d",
+   "sizeBytes": 61142
+  },
+  {
+   "path": "documents/short/07021-2016-p0052.pdf",
+   "sha256": "ba003a58c09db7ab2c4f08e99fc12ee46ab20253160a3750afdc6917bf3b3bb2",
+   "sizeBytes": 60384
+  },
+  {
+   "path": "documents/short/07021-2016-p0053.pdf",
+   "sha256": "883af88dda9084694bbcea38f33c6b8e9c9ff5fcc1aa973470ed164716992501",
+   "sizeBytes": 61375
+  },
+  {
+   "path": "documents/short/07021-2016-p0074.pdf",
+   "sha256": "0b280f5c605466472836c5790705260a4c6231c512c668270aa86eae66c27853",
+   "sizeBytes": 60036
+  },
+  {
+   "path": "documents/short/07021-2016-p0078.pdf",
+   "sha256": "fd76a5753d93969a1a6343c32d0179b06d62acbd734fe96868df425b60ba0f27",
+   "sizeBytes": 63195
+  },
+  {
+   "path": "documents/short/07021-2016-p0082.pdf",
+   "sha256": "84a290d5fd28524dc35cf074f957e078ffc377e16e37a0046f24beeab030fa1e",
+   "sizeBytes": 65533
+  },
+  {
+   "path": "documents/short/08-15427-h-12-1-21-2003-f-01341.pdf",
+   "sha256": "16af340b6eff8c6dad73a18a99053a459bb0bd5e22fe10fd80f16d7947ad7d7b",
+   "sizeBytes": 221574
+  },
+  {
+   "path": "documents/short/08-20813-h-12-10-17-2008-f-01094a.pdf",
+   "sha256": "be7344e838525d62fcd0ce1b4061a2f03b218acbcb4051875d65ff232e36db79",
+   "sizeBytes": 134648
+  },
+  {
+   "path": "documents/short/08-37943-h-12-09-25-2014-f-01249.pdf",
+   "sha256": "a21839643f0b39b0c8c1328ee6ec14a17f0abdb67291db1c6c8c8f6e47b6dcb9",
+   "sizeBytes": 129701
+  },
+  {
+   "path": "documents/short/08-43259-h-12-3-18-2024-f-22737.pdf",
+   "sha256": "0638ae0316daeded32ba6516904945588c5c450be138f73dffc68e59acd45cf9",
+   "sizeBytes": 1080630
+  },
+  {
+   "path": "documents/short/08-51344-h-12-10-2-2023-f-22666.pdf",
+   "sha256": "d69c8ed8cd0b27bb24cfc592fe04f374c2f67eed7a194716565fd1110642ee19",
+   "sizeBytes": 987248
+  },
+  {
+   "path": "documents/short/13f-audent-global-2025q4.pdf",
+   "sha256": "65735b5f9fb4e836a0a7a95103f54ccd38a92f54762113651170b5abffe55678",
+   "sizeBytes": 70794
+  },
+  {
+   "path": "documents/short/13f-dedeker-financial-llc.pdf",
+   "sha256": "612289723da0dd9c69d540471803cd27c242e7dc773fa36a57ebfa4ac03eaffa",
+   "sizeBytes": 70276
+  },
+  {
+   "path": "documents/short/13f-radnor-capital-management-llc.pdf",
+   "sha256": "c1998e41740248c2bbf014482fd841a8564b122243c2e1c42c21388fd4a566c3",
+   "sizeBytes": 154029
+  },
+  {
+   "path": "documents/short/13f-sl-advisors-llc.pdf",
+   "sha256": "80db34d7bbea9feec78853c636fe8998c428d41744e4c7077bf634cb412ec302",
+   "sizeBytes": 70374
+  },
+  {
+   "path": "documents/short/2a-27-103150-116454.pdf",
+   "sha256": "194175ea26333f81e3bdd1913a2373f77ae74ab9d46f7a430ccaa05bef4cbbfe",
+   "sizeBytes": 1834235
+  },
+  {
+   "path": "documents/short/2a-9-136008-97695.pdf",
+   "sha256": "e98937c710737bdf74b2b8e85f19c15bce520bfe4b4a62058e5938d0c2eba25a",
+   "sizeBytes": 875644
+  },
+  {
+   "path": "documents/short/2a-9-156032-107792.pdf",
+   "sha256": "a7b87c60cbeb7808e88a902458745a0ff24da5c83a6701e8a789e3cba90c86a6",
+   "sizeBytes": 1089582
+  },
+  {
+   "path": "documents/short/2a-9-160248-109904.pdf",
+   "sha256": "82a5b87de6469aaa3541a945d7b7a31f2a74a5d106e9a2ecd02bbd7bb7b75cd1",
+   "sizeBytes": 944097
+  },
+  {
+   "path": "documents/short/2a-9-160258-109909.pdf",
+   "sha256": "45894f55ba5b75dc9ef1b57f7c6b3f7fdc92a945b0429d7e5b74005e583a91b9",
+   "sizeBytes": 866709
+  },
+  {
+   "path": "documents/short/2a-9-160266-109913.pdf",
+   "sha256": "46cc21fd397adeb17ba28c9e6f6fadbf69715c8ae259b3fc67ab6cdaa4afd3b1",
+   "sizeBytes": 872199
+  },
+  {
+   "path": "documents/short/2a-9-160268-109914.pdf",
+   "sha256": "79b8cf582f228affbe1375bd42e1443a839aae4225119047cfe23c53847175eb",
+   "sizeBytes": 905927
+  },
+  {
+   "path": "documents/short/2a-9-160282-109921.pdf",
+   "sha256": "47e43cc990a1e135c16fc4117c05f1e5d657ab5ded07dc2db2f8d180ec682bef",
+   "sizeBytes": 880898
+  },
+  {
+   "path": "documents/short/2a-9-160294-109927.pdf",
+   "sha256": "a1a6b49f8e924dfe2bf44d073c1c40e936448b3842a64f99630de350703645de",
+   "sizeBytes": 410792
+  },
+  {
+   "path": "documents/short/2a-9-160298-109929.pdf",
+   "sha256": "27e072e0639e41105da4e3626ff6fb90ccaf1791c80eb9ca776a88c5477f275f",
+   "sizeBytes": 881340
+  },
+  {
+   "path": "documents/short/2a-9-160318-109939.pdf",
+   "sha256": "6eb89365449fd666ad5e85c02c08530d6e6bd2021569fa08cf84e787f2debf1e",
+   "sizeBytes": 894083
+  },
+  {
+   "path": "documents/short/3n1ab7ap8fy283932-professional-valuation-corrupted.pdf",
+   "sha256": "e90c4beca98df74689c8b32c96e832d5407bb6b95b9d531a6c98e145d162be1a",
+   "sizeBytes": 2859630
+  },
+  {
+   "path": "documents/short/3n1ab7ap8fy283932-professional-valuation.pdf",
+   "sha256": "18479ab374f0d551fce40ef62c62bffe22f6e6253a0f1e3f7732370537785e20",
+   "sizeBytes": 329854
+  },
+  {
+   "path": "documents/short/593338187-200912-990pf-p0023.pdf",
+   "sha256": "5d70ec757c665ca2538117faf9716c926c5b949994a6df0822f8423f55ebadba",
+   "sizeBytes": 97936
+  },
+  {
+   "path": "documents/short/593338187-200912-990pf-p0024.pdf",
+   "sha256": "a5f6eadb94ecb254d27f60f0ca43bd7a438c1c7078962a296b4702ad01e3292d",
+   "sizeBytes": 93791
+  },
+  {
+   "path": "documents/short/593338187-200912-990pf-p0025.pdf",
+   "sha256": "e2d6a56db142fe85d4ce048fea7f525a9bfa6433e5654bfb5a4069a0f6ec3492",
+   "sizeBytes": 84029
+  },
+  {
+   "path": "documents/short/593338187-200912-990pf-p0026.pdf",
+   "sha256": "cba609ad1602769be08f49dc04444ee87a0494d4d28d252e4b8e4e418bbd6bc5",
+   "sizeBytes": 94941
+  },
+  {
+   "path": "documents/short/593338187-200912-990pf-p0027.pdf",
+   "sha256": "6908617ae5617bf9e1eee314913203d8912d052e03bd3e76cc76e3b4b7df2607",
+   "sizeBytes": 83304
+  },
+  {
+   "path": "documents/short/593338187-200912-990pf-p0030.pdf",
+   "sha256": "1e3a9d1abdd1123653312a88c4c63318d59225f616ab8c5fdf5b4ae6d3675782",
+   "sizeBytes": 67766
+  },
+  {
+   "path": "documents/short/593338187-200912-990pf-p0031.pdf",
+   "sha256": "8786c0e901723ab90d95bd86547e5b74ed04f41d8719f5445506a33a62c75b9a",
+   "sizeBytes": 65034
+  },
+  {
+   "path": "documents/short/593338187-200912-990pf-p0032.pdf",
+   "sha256": "9949639ac32831cf8319a127cbd3e4fcdb96c124804bca352c75e67a3cb1cc88",
+   "sizeBytes": 64942
+  },
+  {
+   "path": "documents/short/593338187-200912-990pf-p0033.pdf",
+   "sha256": "fc38c693fce73e9736ed37dd339686b1740e40e4725a5a27dcf9a9f7a50fc960",
+   "sizeBytes": 70015
+  },
+  {
+   "path": "documents/short/593338187-200912-990pf-p0034.pdf",
+   "sha256": "234e23685b437291e80a49797244958e0454f72c403735eecc94cc9c9980392c",
+   "sizeBytes": 64960
+  },
+  {
+   "path": "documents/short/593338187-200912-990pf-p0035.pdf",
+   "sha256": "457569ef86f77865badbe5c8741cb7ff36f8f7fdb1e736fe27b07dd15052f503",
+   "sizeBytes": 65093
+  },
+  {
+   "path": "documents/short/593338187-200912-990pf-p0036.pdf",
+   "sha256": "1730c051085ca71ada2c1ee2ad718e1aec8e81ba09837d044878d6346ed6986c",
+   "sizeBytes": 67654
+  },
+  {
+   "path": "documents/short/593338187-200912-990pf-p0037.pdf",
+   "sha256": "66012a0560e53420fd383ccdd0224fe8862e87edc2139c08b436544d7103f7e6",
+   "sizeBytes": 65851
+  },
+  {
+   "path": "documents/short/593338187-200912-990pf-p0038.pdf",
+   "sha256": "ba3376f090a964b5a1a9953fe4b62c57203fbc938f54de45c53f24aaa49f7569",
+   "sizeBytes": 65679
+  },
+  {
+   "path": "documents/short/7c-02014-h-12-5-20-2013-f-01083.pdf",
+   "sha256": "601ccd331c6821f30113ca0b6869ad23a21561d36bace4cd3eac78f65767c8a7",
+   "sizeBytes": 130407
+  },
+  {
+   "path": "documents/short/7c-04947-h-12-12-7-2009-f-01079.pdf",
+   "sha256": "0cf75a5a307d3446c48f5f5c5218bc796177c8ecbb539683d6da9cc2843b2e22",
+   "sizeBytes": 606777
+  },
+  {
+   "path": "documents/short/aclu-cdwg-invoice.pdf",
+   "sha256": "8a87cfd1c8006b7f23c958de052b65316b2d39c32e1699f98861d938510f1c0b",
+   "sizeBytes": 97667
+  },
+  {
+   "path": "documents/short/brand-price-list-lifescience-2024-corrupted.pdf",
+   "sha256": "7b2b45d19db204c2e1c7557d9b17a843737876faa5dfd82ba96da648df9b136b",
+   "sizeBytes": 1812299
+  },
+  {
+   "path": "documents/short/brand-price-list-lifescience-2024.pdf",
+   "sha256": "f25e9de511345bed35024a1c19ef76880a2427c676a2fe6cbdd82a2ca1ea86cc",
+   "sizeBytes": 137084
+  },
+  {
+   "path": "documents/short/budget-appendix-doe.pdf",
+   "sha256": "7a2066a4e04327a913dad57a0644c6a3fa66aa4eb1dea6f042b25d533e45cbf2",
+   "sizeBytes": 95579
+  },
+  {
+   "path": "documents/short/budget-appendix-legis.pdf",
+   "sha256": "436b2659c1002cb2e7aac4cc9cf3b421d251fedc99082eafd20072e38aba3afe",
+   "sizeBytes": 89669
+  },
+  {
+   "path": "documents/short/ca-rad-crossover-inpatient-p5-corrupted.pdf",
+   "sha256": "a5b97b3ec0b114adba68d523bc9345e1d33134b098e189b8a5e08452043a60f8",
+   "sizeBytes": 326958
+  },
+  {
+   "path": "documents/short/ca-rad-crossover-inpatient-p5.pdf",
+   "sha256": "a1b71ba11308fa832e235b62954bbb230fab77e921fc309805ebcec6c01c2bd2",
+   "sizeBytes": 101477
+  },
+  {
+   "path": "documents/short/ca-rad-crossover-outpatient-p5-corrupted.pdf",
+   "sha256": "0045db2f577520af36c1bedda0886a413a4dc43f383901c4fc55608bc4549018",
+   "sizeBytes": 410754
+  },
+  {
+   "path": "documents/short/ca-rad-crossover-outpatient-p5.pdf",
+   "sha256": "f1391851e87db3dad74827f3a20eccb299861b87b34e0b0b71f0924e49fa3151",
+   "sizeBytes": 144015
+  },
+  {
+   "path": "documents/short/caterpillar-spec-sheet-312c-excavator-corrupted.pdf",
+   "sha256": "acae3c16a4e19dd75d4f1060e0d81a6dceda4c243f1de90ffe09bdae6b5bb414",
+   "sizeBytes": 427761
+  },
+  {
+   "path": "documents/short/caterpillar-spec-sheet-312c-excavator.pdf",
+   "sha256": "273da886c2e150c04d5577424a099a12369612317598aaca8f4900e5bb9a4fc7",
+   "sizeBytes": 25115
+  },
+  {
+   "path": "documents/short/caterpillar-spec-sheet-330-excavator-corrupted.pdf",
+   "sha256": "1823bd680846485f668443b7d969b0d2f8f25e81401006fa768ca979e007b6ab",
+   "sizeBytes": 231933
+  },
+  {
+   "path": "documents/short/caterpillar-spec-sheet-330-excavator.pdf",
+   "sha256": "521739ebf245900cac628bd7b424b7c67d9aac5101ccdf4e3ef7ce20cfdd6267",
+   "sizeBytes": 156255
+  },
+  {
+   "path": "documents/short/cbp-7501-continuation-0001.pdf",
+   "sha256": "eb4418971b4ccdbea1a78e456c304f91f65f5cc4d372ab215d7516f6f155a62a",
+   "sizeBytes": 125769
+  },
+  {
+   "path": "documents/short/cbp-7501-continuation-0002.pdf",
+   "sha256": "dc6de6c12c8aa232225b4a4307c88e73e56060830457957f47fb8a58b8458858",
+   "sizeBytes": 748678
+  },
+  {
+   "path": "documents/short/cbp-7501-continuation-0007.pdf",
+   "sha256": "bad87db82d08420fa5e5c2bc1e0e24bb0b216434aa8095ef7c8d03f53298fdbf",
+   "sizeBytes": 114224
+  },
+  {
+   "path": "documents/short/cbp-7501-continuation-0016.pdf",
+   "sha256": "bb9dd2dc1ff51415558f222793a9aad405530de7cbe4af43a0f76e83ec43d7e4",
+   "sizeBytes": 98949
+  },
+  {
+   "path": "documents/short/cbp-7501-continuation-0018.pdf",
+   "sha256": "554b6a413f4b8187fdbb2444c145bed9b8a8981b80f3f3e4908d204ef9be6d3d",
+   "sizeBytes": 1111739
+  },
+  {
+   "path": "documents/short/ccc-online-0005-american-family-chevrolet-sonic-corrupted.pdf",
+   "sha256": "b8315dc32c2a9392a8df9676984d9d7185770103d073608fb335bf62dbcff6b7",
+   "sizeBytes": 2097674
+  },
+  {
+   "path": "documents/short/ccc-online-0005-american-family-chevrolet-sonic.pdf",
+   "sha256": "01627e30b05293fed5e878faedeeb9e810a125181de7a6993caecaa949774986",
+   "sizeBytes": 526262
+  },
+  {
+   "path": "documents/short/ccc-online-0006-esurance-toyota-rav4-corrupted.pdf",
+   "sha256": "a708438680dd52b4e3555f32e32370fff2e9e9d6de33ec8a03c58bff29763450",
+   "sizeBytes": 1861389
+  },
+  {
+   "path": "documents/short/ccc-online-0006-esurance-toyota-rav4.pdf",
+   "sha256": "2f7ce7cf8292565f19fd458759fa232fcce7c5019ddffe99a9809dbeebd20d30",
+   "sizeBytes": 307088
+  },
+  {
+   "path": "documents/short/census-statab-12s0035.pdf",
+   "sha256": "46525faea141ed004b57ec485f58eac0cef9a7360ab7671e9af47f8695de0bf5",
+   "sizeBytes": 207607
+  },
+  {
+   "path": "documents/short/census-statab-12s0711.pdf",
+   "sha256": "08bace05a48f2ec0f5a8cd07c8c2fe52ddb6240d597fb8e489acdf678e299a44",
+   "sizeBytes": 230896
+  },
+  {
+   "path": "documents/short/census-statab-employment.pdf",
+   "sha256": "2745b48bd1458ba2324b0009bcf8ca8784164e39babb75985d3257445cf71bf2",
+   "sizeBytes": 235645
+  },
+  {
+   "path": "documents/short/census-statab-income-by-state.pdf",
+   "sha256": "7c61ade898ba39371b58387bcd8bd97913094fc06b23a03cb1e65323d032ff5d",
+   "sizeBytes": 202305
+  },
+  {
+   "path": "documents/short/census-statab.pdf",
+   "sha256": "f02c347dfe01e5720aff8d532933a8e478e6abf52a21a1af16a31fc86f6194d6",
+   "sizeBytes": 130562
+  },
+  {
+   "path": "documents/short/cfpb-closing-disclosure-filled-sample-corrupted.pdf",
+   "sha256": "257964ee735970ddf25d6dd56b3e34af80fcca8c473f9cc79eb8388ea253bc7b",
+   "sizeBytes": 2304252
+  },
+  {
+   "path": "documents/short/cfpb-closing-disclosure-filled-sample.pdf",
+   "sha256": "9f5dc39bf904a75c6a43266fed3c0617e93cdaef4ed770861a33ce5cd1ac9c1b",
+   "sizeBytes": 65800
+  },
+  {
+   "path": "documents/short/cfpb-closing-disclosure-h25e-corrupted.pdf",
+   "sha256": "a889c5b7a0d82e15fd99a7c47dd49a1dd245f5175623ade64758d9c71d056d16",
+   "sizeBytes": 2238939
+  },
+  {
+   "path": "documents/short/cfpb-closing-disclosure-h25e.pdf",
+   "sha256": "75611b4dded3424d71aa46b4716324bd75d35e248e6d1cf1ecdb5b703b6e4fc6",
+   "sizeBytes": 97213
+  },
+  {
+   "path": "documents/short/cfpb-closing-disclosure-h25f-corrupted.pdf",
+   "sha256": "32881402fe099d28dca393e60c9b94559161ac511c854f7cd1f7aec51b9fbaff",
+   "sizeBytes": 479264
+  },
+  {
+   "path": "documents/short/cfpb-closing-disclosure-h25f.pdf",
+   "sha256": "1a1de1fbddb2f6f26f3227195406f369e1c4aba0b15729bda35917d20a81bfa0",
+   "sizeBytes": 62191
+  },
+  {
+   "path": "documents/short/dc-pepco-residential-bill.pdf",
+   "sha256": "8796ed60843ea1a0c779b95f1564ac8130bdab3b6effba09353cec217cbac119",
+   "sizeBytes": 797397
+  },
+  {
+   "path": "documents/short/dd1155-schedule-continuation-0002.pdf",
+   "sha256": "dca8584ecda4bbba8418a0bfcfa43f3a9f97318d4b7aa64f055c3d9c12c53d5e",
+   "sizeBytes": 166706
+  },
+  {
+   "path": "documents/short/dd1155-schedule-continuation-0008.pdf",
+   "sha256": "d23348a012161e4fe9f438053f082f3fed9e48a2fae09ece92c5e4d296eb5914",
+   "sizeBytes": 137060
+  },
+  {
+   "path": "documents/short/fidelity-0002-sample.pdf",
+   "sha256": "7ef11e73f6097c0473cbd6fda2dc04a58817582be1273bfc0703d9b50b58a50f",
+   "sizeBytes": 939195
+  },
+  {
+   "path": "documents/short/fort-bend-operativeiq-invoice.pdf",
+   "sha256": "b260a7591b54983e0e04f696a6a508f2fdfde1db2038ea3f77527c7ee79285b2",
+   "sizeBytes": 178517
+  },
+  {
+   "path": "documents/short/golden-corral-receipt-refugio-county-auditor.pdf",
+   "sha256": "77109a6f067ff1f62dc8342dd47db3228cf7be53ab0f0b50b1ea8f6b442daf01",
+   "sizeBytes": 359019
+  },
+  {
+   "path": "documents/short/grafton-isotrope-invoice-19503.pdf",
+   "sha256": "7b6f8dba51da521091b8f14e46572fba0a50b4069bac899b51284e7970f1e519",
+   "sizeBytes": 31859
+  },
+  {
+   "path": "documents/short/gsa-mas-it-labor-0004.pdf",
+   "sha256": "26f6c7b1f91464b24b9b414ab96e130001e2eebbb8a0f2dd5018132dfe535c15",
+   "sizeBytes": 283964
+  },
+  {
+   "path": "documents/short/gsa-mas-it-labor-0020.pdf",
+   "sha256": "d23c37fe2190868ade379087eeaa8f692d7f17becdf0a5c9fc35daa0b6888952",
+   "sizeBytes": 542896
+  },
+  {
+   "path": "documents/short/h5filing-45659-1.pdf",
+   "sha256": "377c9c0028e5ff234b6b69e97841393ff51e24932000bafd10face8b51039ebd",
+   "sizeBytes": 9697
+  },
+  {
+   "path": "documents/short/h5filing-45884-1.pdf",
+   "sha256": "50f579794bbf055a921dbf240c56b953bcdd22b5639ea97fc981ab8cb8832155",
+   "sizeBytes": 9731
+  },
+  {
+   "path": "documents/short/h5filing-45887-1.pdf",
+   "sha256": "6bf704f88102a145e77602cdefe532ec0cc1edd5cdeffc1ca87599d80761e8db",
+   "sizeBytes": 9744
+  },
+  {
+   "path": "documents/short/h5filing-45919-1.pdf",
+   "sha256": "24b60d5581f9401bbfacd5a698f4f8f71e57f05afdf7b41d46c1e032e307a2a8",
+   "sizeBytes": 9978
+  },
+  {
+   "path": "documents/short/h5filing-46302-1.pdf",
+   "sha256": "833f6818b88176b84e287ad3899a4f02c8cd5c150d73a05db45a507d9c2aad44",
+   "sizeBytes": 10188
+  },
+  {
+   "path": "documents/short/h5filing-46383-1.pdf",
+   "sha256": "bfce0614803b3333a6778ee6b0e3f8b238d6095a82ee321624ad2e8cb1780018",
+   "sizeBytes": 9672
+  },
+  {
+   "path": "documents/short/h5filing-46384-1.pdf",
+   "sha256": "7ef1679349e04871c2799c991e4797a055ee0ed5dc64eead54dd4691ad936996",
+   "sizeBytes": 9677
+  },
+  {
+   "path": "documents/short/h5filing-46780-1.pdf",
+   "sha256": "ff6508315b3284186e922fe6bfb831db9c93173e70519da3c19383c20c8bcb63",
+   "sizeBytes": 9651
+  },
+  {
+   "path": "documents/short/h5filing-47175-1.pdf",
+   "sha256": "316bb09a40e54407734ccdbdedb1b76409fac96ce32929f7729d08cf8af5f547",
+   "sizeBytes": 9803
+  },
+  {
+   "path": "documents/short/h5filing-48982-1.pdf",
+   "sha256": "47c32419d0b4a13e888b4355043cc546c67e227865930346fc5001720db31d6e",
+   "sizeBytes": 9754
+  },
+  {
+   "path": "documents/short/h5filing-49070-1.pdf",
+   "sha256": "d04a256609405828f96820307a5051023b549675d5d3e53996d36630cd9dd544",
+   "sizeBytes": 9749
+  },
+  {
+   "path": "documents/short/h5filing-50745-2.pdf",
+   "sha256": "6202430be71d2c5ab414ab5882f8e7fdd5b4f1b09c204c7447e93dad6f51aa46",
+   "sizeBytes": 9780
+  },
+  {
+   "path": "documents/short/h5filing-66006-1.pdf",
+   "sha256": "d211bca5823c77ea72d892eceebcf0af7203d12483f1efdd19b88640690cd4a5",
+   "sizeBytes": 9743
+  },
+  {
+   "path": "documents/short/h9-53-1621-1656.pdf",
+   "sha256": "91043855cae1445c5ad336624cfead3cb8adfa9d6e1467f265ff5567cf6ddaf8",
+   "sizeBytes": 60777
+  },
+  {
+   "path": "documents/short/h9-53-2119-2144.pdf",
+   "sha256": "5c50024d0b251a6457c906f191c444d8ab3b13b455126d8f703c42ba1ca0b422",
+   "sizeBytes": 60213
+  },
+  {
+   "path": "documents/short/h9-53-23-23.pdf",
+   "sha256": "24edfbc5a9f677789b671a025035040f940236bc67eaa8456566d7ecc61ed7f0",
+   "sizeBytes": 59585
+  },
+  {
+   "path": "documents/short/h9-53-24-24.pdf",
+   "sha256": "b1442c68ee2835c7d4322c8118442280cfb8198ec4cb4872f17e92ee92654a69",
+   "sizeBytes": 60591
+  },
+  {
+   "path": "documents/short/h9-53-30-30.pdf",
+   "sha256": "7903f5c7ed4f9cd5f0a4dea400f509c616738be7a8ffe327635d15101611d3b1",
+   "sizeBytes": 69693
+  },
+  {
+   "path": "documents/short/h9-53-31-31.pdf",
+   "sha256": "bb59dc4e7e4d4906d52ce3763901ffd41624449318af43307ba59531466257d5",
+   "sizeBytes": 68069
+  },
+  {
+   "path": "documents/short/h9-53-319-311.pdf",
+   "sha256": "28ad6ff2e0a4e430ed73e2ebdbab9be7180e0c30e40344da64d28468f9cf5efe",
+   "sizeBytes": 57621
+  },
+  {
+   "path": "documents/short/h9-53-32-32.pdf",
+   "sha256": "99d197d64fa621b8fc5caafaa1f893981ebb69f4b431c56477e2e4e35df459fa",
+   "sizeBytes": 61625
+  },
+  {
+   "path": "documents/short/h9-53-514-1043.pdf",
+   "sha256": "c754d48c9d5985ef14d5fb73261af439ecb507775e865b7515368b868da119ad",
+   "sizeBytes": 66835
+  },
+  {
+   "path": "documents/short/h9-53-59-60.pdf",
+   "sha256": "3138b0b9eb5558bd7a4926da7fd6fcbe9dc6416d598bf3b8a45721151bfb28b4",
+   "sizeBytes": 61367
+  },
+  {
+   "path": "documents/short/h9-53-7226-7240.pdf",
+   "sha256": "0f7729ec4db3c679c0bc2c5d53b68c72799bb988a388d6d48caa214ef429b07c",
+   "sizeBytes": 61009
+  },
+  {
+   "path": "documents/short/h9-53-7234-7248.pdf",
+   "sha256": "a231d4cca9d00885eec4d48b3658eaa4395fd21460dea411e1323dd968c16d4d",
+   "sizeBytes": 59149
+  },
+  {
+   "path": "documents/short/h9-53-7239-7253.pdf",
+   "sha256": "2af1284c9a65af93d12f3b0d723d6f4e4ad70b981c5778047e09e74d647067e2",
+   "sizeBytes": 59413
+  },
+  {
+   "path": "documents/short/h9-53-9349-9509.pdf",
+   "sha256": "b1c2ff4ee60678ce5a816e1a3d7615f4b9115d50bd516131fa2d207f1e455383",
+   "sizeBytes": 61833
+  },
+  {
+   "path": "documents/short/h9-53-9386-9545.pdf",
+   "sha256": "083d79321c0a160e2ad2cc4a3cf31274016f6b9a4d041c766e4131224c474b96",
+   "sizeBytes": 66971
+  },
+  {
+   "path": "documents/short/hingham-grainger-invoice.pdf",
+   "sha256": "41cb782032cca14b7625e7eb6ef41091b04f9ab62748b577c5011e8b66e401ab",
+   "sizeBytes": 82842
+  },
+  {
+   "path": "documents/short/hingham-lowes-receipt.pdf",
+   "sha256": "2a636b87a3a73becf52de2ecf9467be6144bf921fb4a93bb87870afe91cf485f",
+   "sizeBytes": 322519
+  },
+  {
+   "path": "documents/short/hingham-wbmason-invoice.pdf",
+   "sha256": "ae91473d351decd2cd36ad4b8486d62f16dadd2393b3e42c3684e3c23090d701",
+   "sizeBytes": 78642
+  },
+  {
+   "path": "documents/short/lancaster-county-ne-requisition-po-husker-steel-corrupted.pdf",
+   "sha256": "47ec12bf52083e85e5bfa7197b22734195a0871e414a0e7b4db588df2b89f41c",
+   "sizeBytes": 1610570
+  },
+  {
+   "path": "documents/short/lancaster-county-ne-requisition-po-husker-steel.pdf",
+   "sha256": "f1cda8d78cc6ff55d35fed5d4277f4b6ef2421690fb61b5cb71ea772bdb51dbd",
+   "sizeBytes": 250123
+  },
+  {
+   "path": "documents/short/mcdonalds-receipt-chicago-documentcloud.pdf",
+   "sha256": "7733dfb56fe7f3b58d5f9070463d1f9341a44794f871c5aaacccb6278ac5ddd6",
+   "sizeBytes": 25888
+  },
+  {
+   "path": "documents/short/mission-tx-tyler-invoice.pdf",
+   "sha256": "e9f18a603c0f9ce128463d30e964b04058c22aaeda7098ca0703fdabe874694a",
+   "sizeBytes": 81453
+  },
+  {
+   "path": "documents/short/ms-medicaid-ra-adjustments-corrupted.pdf",
+   "sha256": "9b17b95061663faaa627a2fb38558cc2a4e030a7e9669755b1e0e2792a83bf4e",
+   "sizeBytes": 762548
+  },
+  {
+   "path": "documents/short/ms-medicaid-ra-adjustments.pdf",
+   "sha256": "7b9cc56d8d1cb0f1ee76789b390a4fa959dc8adb58c9b8707385ebd03924b592",
+   "sizeBytes": 255619
+  },
+  {
+   "path": "documents/short/ms-medicaid-ra-paid-denied-claims-corrupted.pdf",
+   "sha256": "2d246cc02c1cfe0734485c0506b522c955d4873f6e07b7e93d0c479bd92f335f",
+   "sizeBytes": 1666107
+  },
+  {
+   "path": "documents/short/ms-medicaid-ra-paid-denied-claims.pdf",
+   "sha256": "75d97f5c16b858946167a98d2ceea215647971d2f2436283876c69e22a9bbc61",
+   "sizeBytes": 311830
+  },
+  {
+   "path": "documents/short/nport-bullfinch-fund-inc.pdf",
+   "sha256": "4004554c5e453e3f87dda906117d5e8de35d38b011ef7f9ac81105c2b0807625",
+   "sizeBytes": 73967
+  },
+  {
+   "path": "documents/short/nport-gabelli-growth-fund-2025q4.pdf",
+   "sha256": "6b1890cc78823387e82f41c03913e8c5a3730414c54b685d6ea3ea9809e0e023",
+   "sizeBytes": 74196
+  },
+  {
+   "path": "documents/short/nport-oak-associates-funds.pdf",
+   "sha256": "89f096790d5395eb0385fea5a387b1790069d4d94490ac5d38fcf910cd7bc0af",
+   "sizeBytes": 73068
+  },
+  {
+   "path": "documents/short/oklahoma-county-purchase-order-avl-systems-corrupted.pdf",
+   "sha256": "b170b8a09284b569e6ed8a0f99ae268d8cc70650266a8b0b2f9ab0eb01cfcbd3",
+   "sizeBytes": 476346
+  },
+  {
+   "path": "documents/short/oklahoma-county-purchase-order-avl-systems.pdf",
+   "sha256": "da2b6b3d032eb37e19e37102892d414f92b229102ee090911b663d2db19d72fb",
+   "sizeBytes": 491171
+  },
+  {
+   "path": "documents/short/p18-28-1547.pdf",
+   "sha256": "a5e745098890dda9548454a5569eea2ff88713994e6927863d448cd6dee0ee7d",
+   "sizeBytes": 69999
+  },
+  {
+   "path": "documents/short/p18-28-21-77.pdf",
+   "sha256": "f517d816d69d1d48c079ec6c23427301fd08a86efe0a2806beb97b205a2ac395",
+   "sizeBytes": 77357
+  },
+  {
+   "path": "documents/short/p18-28-35-39.pdf",
+   "sha256": "9c2eb3ad26045ddcf2ec50d751bcce3d15c5e3f581aabe4c594f270fbd2f0aff",
+   "sizeBytes": 82247
+  },
+  {
+   "path": "documents/short/p18-28-43-44.pdf",
+   "sha256": "bac565814afe042172f8d4a167477796595deddc745ba4a27a9ad5a56d98d68b",
+   "sizeBytes": 69997
+  },
+  {
+   "path": "documents/short/p18-28-44-45.pdf",
+   "sha256": "49c8e65028901fa89df55d9d00cd6f304976303b97454e7dba2ed6771b11b1f9",
+   "sizeBytes": 133599
+  },
+  {
+   "path": "documents/short/p18-28-50-51.pdf",
+   "sha256": "455fb956dcc87354dcd99cc0f428c0a3410da632aafd94e4f0887cacede4ac72",
+   "sizeBytes": 105603
+  },
+  {
+   "path": "documents/short/p18-28-52-53.pdf",
+   "sha256": "de9898abdfc5403b95252e91691a2d80c916a9dad7372eaddf527ccc7f848816",
+   "sizeBytes": 469231
+  },
+  {
+   "path": "documents/short/p18-28-54-55.pdf",
+   "sha256": "7e3d2e25639fa9f0cd661a00b3d168f6d2e6679b18a5e6a5380f852dfcee6ae3",
+   "sizeBytes": 71969
+  },
+  {
+   "path": "documents/short/p18-28-55-56.pdf",
+   "sha256": "51a3aa089ac724f4486eddb93a869de9e955990a5f38f74fdc55f0ab75d6e3ba",
+   "sizeBytes": 81907
+  },
+  {
+   "path": "documents/short/p18-28-56-57.pdf",
+   "sha256": "e190b1c4db48adde563781634cf5485f8f4d5c94d39b134992eddd1056c22276",
+   "sizeBytes": 72277
+  },
+  {
+   "path": "documents/short/p18-28-62-62.pdf",
+   "sha256": "a8495e5d339302326f1f5a6e2fcf9183974678eb1afb0bae9909709b6eed148a",
+   "sizeBytes": 70229
+  },
+  {
+   "path": "documents/short/p4-27-51022-74198.pdf",
+   "sha256": "337d6c013bd204f174e76d34fbec8868abbf106da330084b055dc5a4beaff34e",
+   "sizeBytes": 2038543
+  },
+  {
+   "path": "documents/short/p4-27-51094-74234.pdf",
+   "sha256": "e06b664cd5a3b7c805fc7d6524d1e3b3e0f3a7f8fd4daffe0c71d713c631a24c",
+   "sizeBytes": 2366757
+  },
+  {
+   "path": "documents/short/p4-27-51220-74625.pdf",
+   "sha256": "015bba21b22a78a0b3ce6bc478fe45da1b3d6f9800bc4454e61bddd201af72e4",
+   "sizeBytes": 3440813
+  },
+  {
+   "path": "documents/short/p4-27-51300-74665.pdf",
+   "sha256": "55d90b9423e9be459bdc14fcd8df2bd89479a225d311d3e3228e875a86e06946",
+   "sizeBytes": 4473325
+  },
+  {
+   "path": "documents/short/p4-27-51318-74674.pdf",
+   "sha256": "e10472ec8d5ef66d6e6600d92f7fd188ed1d647f02b37560b3443a82127e0be9",
+   "sizeBytes": 1293021
+  },
+  {
+   "path": "documents/short/p4-83-199-29.pdf",
+   "sha256": "6b8d1a9aaeb2002f980d3f52b451190d270fbb13270f576e09fb8d76307827d2",
+   "sizeBytes": 1060087
+  },
+  {
+   "path": "documents/short/p4-83-201-30.pdf",
+   "sha256": "3df5bb893d805bc09aed6dd3f102a549e0d8fb372d7c75797defb0735310b0d8",
+   "sizeBytes": 1200593
+  },
+  {
+   "path": "documents/short/p4-83-211-35.pdf",
+   "sha256": "01e2ef3d2229479f413d5240a20ba4bcc278baeb600199384039ee1fe5c70da1",
+   "sizeBytes": 1211449
+  },
+  {
+   "path": "documents/short/p4-83-433-147.pdf",
+   "sha256": "398f686ceb31fb016dba0cf0cf59477e0ff3a597ec946ea4de3e8c1515950c02",
+   "sizeBytes": 1170794
+  },
+  {
+   "path": "documents/short/p4-83-443-152.pdf",
+   "sha256": "2a1d7207a15763faa4419696092240a37d0c181b55e9d3025f3c4dd29f7a9d21",
+   "sizeBytes": 1102860
+  },
+  {
+   "path": "documents/short/p4-83-449-155.pdf",
+   "sha256": "27c6fb613a665e76669f2d6b55b46f22304b46ee8074fb352a2366004408a646",
+   "sizeBytes": 1157324
+  },
+  {
+   "path": "documents/short/p4-83-457-159.pdf",
+   "sha256": "87e1ab1e4767c144a5494b52ac90a8bc6f9d87ff10a395ee5750121bb8c27df6",
+   "sizeBytes": 4155579
+  },
+  {
+   "path": "documents/short/p4-83-631-246.pdf",
+   "sha256": "dab2c9cc04b065775684b4c8fe1eab6ff28b65825bb270ea641023f256dda4d1",
+   "sizeBytes": 2298315
+  },
+  {
+   "path": "documents/short/p4-83-693-277.pdf",
+   "sha256": "672ccee145726116ad6846e15a02955148ff41f894f5a580f68dc3a391e2ab84",
+   "sizeBytes": 1185648
+  },
+  {
+   "path": "documents/short/p4-historical-single-signature83-10963-5480.pdf",
+   "sha256": "91e6c084622131653977e8e0f244fe4f13dbae34c8509172948939bdc94d1076",
+   "sizeBytes": 1108378
+  },
+  {
+   "path": "documents/short/p4-historical-single-signature83-223-41.pdf",
+   "sha256": "adf4d00fdb7b318aa50028f86f40d3a41ef37fdceb7f7ad0c47363798e9cf552",
+   "sizeBytes": 1128852
+  },
+  {
+   "path": "documents/short/p4-historical-single-signature83-257-58.pdf",
+   "sha256": "af03226f99a51c7bc51ca330f3f8dcc4fe6b442303e8794eee51e6528bf45369",
+   "sizeBytes": 1145472
+  },
+  {
+   "path": "documents/short/passcoag-2020-w2-p0002-r1.pdf",
+   "sha256": "14147d0a5f089fb79e820f5e495a926da2b2a4d76b016568a6d7351e8efc1e64",
+   "sizeBytes": 162432
+  },
+  {
+   "path": "documents/short/passcoag-2020-w2-p0002-r2.pdf",
+   "sha256": "9770bbc1a9e1ed3f0abb00e4b1f1e5bb3ededffecfd7256ba06c3f8d0fd8dde9",
+   "sizeBytes": 150802
+  },
+  {
+   "path": "documents/short/passcoag-2020-w2-p0002-r3.pdf",
+   "sha256": "3d5e0c966143e7710e8f8ab87301cf18cfc1bfbd28433dd73a482f7e98481d74",
+   "sizeBytes": 164872
+  },
+  {
+   "path": "documents/short/passcoag-2020-w2-p0002-r4.pdf",
+   "sha256": "a990d259e7f474253620f9c3ed2f24d2fd09cb998b5f12b473dc799fe7e8a820",
+   "sizeBytes": 167259
+  },
+  {
+   "path": "documents/short/passcoag-2020-w2-p0003-r1.pdf",
+   "sha256": "591026c6762f831f10b19321fed611b58e23719600111ca1ca4992f1998d0322",
+   "sizeBytes": 157006
+  },
+  {
+   "path": "documents/short/passcoag-2020-w2-p0003-r2.pdf",
+   "sha256": "02cc63cef7908aad42996809ef02fec416ec6128c101c54b3d9d840d8b8fbc1c",
+   "sizeBytes": 153277
+  },
+  {
+   "path": "documents/short/passcoag-2020-w2-p0003-r3.pdf",
+   "sha256": "ecb75a6a8deaf1d61e044a92d4c5fc06fb9ddefbb120f0b1d953ea200879aa6b",
+   "sizeBytes": 154691
+  },
+  {
+   "path": "documents/short/passcoag-2020-w2-p0003-r4.pdf",
+   "sha256": "97837090044250faf3530036408df95272aaa6f6a7c37e69a39fd2c2b21af9c2",
+   "sizeBytes": 156863
+  },
+  {
+   "path": "documents/short/passcoag-2020-w2-p0004-r1.pdf",
+   "sha256": "e668faab418d8f010c29928f82ce8ef76319f284fa7464add84d5044418eeac3",
+   "sizeBytes": 154305
+  },
+  {
+   "path": "documents/short/passcoag-2020-w2-p0004-r2.pdf",
+   "sha256": "c374decfb2048c65c46faea2383395e56a0ecd9ee8221fd3eda32ec930aba3bf",
+   "sizeBytes": 154890
+  },
+  {
+   "path": "documents/short/passcoag-2020-w2-p0004-r3.pdf",
+   "sha256": "187d1f2dbdadb6937bf69d77535ceef066962dc006e4284c37a11f2cc02daff2",
+   "sizeBytes": 163000
+  },
+  {
+   "path": "documents/short/passcoag-2020-w2-p0004-r4.pdf",
+   "sha256": "0e1ea352514aa3c71ba020b80ddaa112cfea8ddf2aef699279acf803d06e72cc",
+   "sizeBytes": 165472
+  },
+  {
+   "path": "documents/short/passcoag-2020-w2-p0005-r1.pdf",
+   "sha256": "ef4bad5e304a163abc0b0d1dfbd09e3b0bd0ef5e79d16bd75bf59c38797974cb",
+   "sizeBytes": 156111
+  },
+  {
+   "path": "documents/short/passcoag-2020-w2-p0005-r2.pdf",
+   "sha256": "21e3019919f9537a14f08f17773390b3aaa29b65eb0c6e84c5c2eda544a2eda6",
+   "sizeBytes": 151530
+  },
+  {
+   "path": "documents/short/passcoag-2020-w2-p0005-r3.pdf",
+   "sha256": "40f872b701f69b7612fee7efbb0639fb1c940ddff7397415914660a543b05bf0",
+   "sizeBytes": 156699
+  },
+  {
+   "path": "documents/short/passcoag-2020-w2-p0005-r4.pdf",
+   "sha256": "98b94e69a177778465497be7ee7ce3079c40bde5ad1746c4068eeb0f8ff18390",
+   "sizeBytes": 155948
+  },
+  {
+   "path": "documents/short/passcoag-2020-w2-p0006-r1.pdf",
+   "sha256": "64465710c4737b5067cc08bfaebbb03655259aeae2d6dcf92d5e1d333f03c845",
+   "sizeBytes": 159475
+  },
+  {
+   "path": "documents/short/passcoag-2020-w2-p0006-r2.pdf",
+   "sha256": "b969a5962a0863131c755861086b0da4411f017c2ce98a32a32af76a473c0082",
+   "sizeBytes": 154712
+  },
+  {
+   "path": "documents/short/passcoag-2020-w2-p0006-r3.pdf",
+   "sha256": "2363e07f7f702bdf40d4d5a5da29cfbb12db082d13b2d27b9a410bc858396216",
+   "sizeBytes": 163332
+  },
+  {
+   "path": "documents/short/passcoag-2020-w2-p0006-r4.pdf",
+   "sha256": "a1788c8a63f679e040e3c333c40912da812c55b943cb2315f8b309269e2512d7",
+   "sizeBytes": 159597
+  },
+  {
+   "path": "documents/short/pershing-0001.pdf",
+   "sha256": "cd5e78d0712d920e321c28a6a4d2c8897157f24ae3b8f2a7ddb243dcbcd94d81",
+   "sizeBytes": 424965
+  },
+  {
+   "path": "documents/short/ppl-two-bill-example.pdf",
+   "sha256": "9c27a6132d1e39d9cb257e6b605ecac12a0d715139b263c0df63fc0bcb7be025",
+   "sizeBytes": 206478
+  },
+  {
+   "path": "documents/short/real-clinton-property-25-11073-corrupted.pdf",
+   "sha256": "e5764c68739c187c67af868200a39b3a06efab3da8a929284f1415aeab46fea5",
+   "sizeBytes": 3670648
+  },
+  {
+   "path": "documents/short/real-clinton-property-25-11073.pdf",
+   "sha256": "05828044c0b81a100aa7baff0a092ae7f732fe20dc7fd9731224d961d9d243b0",
+   "sizeBytes": 558743
+  },
+  {
+   "path": "documents/short/real-franklin-aug-2025.pdf",
+   "sha256": "416e65f870e4dbaa09ceea3b47be198016af6f45b88d09d893fd2d69bbefec9a",
+   "sizeBytes": 383748
+  },
+  {
+   "path": "documents/short/real-franklin-nov-2025.pdf",
+   "sha256": "358d58775ba52d60afcf7f81b962989134b556440e095a153707890bdaafb423",
+   "sizeBytes": 322990
+  },
+  {
+   "path": "documents/short/real-wyo-goshen-2024.pdf",
+   "sha256": "391d65fe5cda94842ac341cf515f947f7a1f554a00f0cc473d14fde6523282a7",
+   "sizeBytes": 304618
+  },
+  {
+   "path": "documents/short/real-wyo-niobrara-2024.pdf",
+   "sha256": "1b61963a177cba54b2bbf1480ea03e9394aa5550c0ed4854a5bbc96f5eb60870",
+   "sizeBytes": 158019
+  },
+  {
+   "path": "documents/short/real-wyo-weston-2024.pdf",
+   "sha256": "14b0a91c253096d7dd6ee678eb8f9bac48a01d929fff0a62f167f88f7241df47",
+   "sizeBytes": 206915
+  },
+  {
+   "path": "documents/short/redacted-2007-nissan-murano-professional-valuation.pdf",
+   "sha256": "e3d5e2405c119a214f1d5fae8fdcc48ff60a32c1c58bd0952db37a4fecc87762",
+   "sizeBytes": 606687
+  },
+  {
+   "path": "documents/short/roger-winfield-scott-foundation-inc-2009-580655183-p0023.pdf",
+   "sha256": "903124a599db469d91ac37b53bddfffc9c8d5fd257de37e44638b1f001b6802c",
+   "sizeBytes": 55430
+  },
+  {
+   "path": "documents/short/roger-winfield-scott-foundation-inc-2009-580655183-p0024.pdf",
+   "sha256": "683a95d43d0abbe8d100c03403309adc3fb4566f2a41d982cfb07106d13567d8",
+   "sizeBytes": 56731
+  },
+  {
+   "path": "documents/short/roger-winfield-scott-foundation-inc-2009-580655183-p0025.pdf",
+   "sha256": "87d7ed4ebdbe33b173bff7ec6b1fbdf87d48838a6793f022055b67bb6ded9d37",
+   "sizeBytes": 45576
+  },
+  {
+   "path": "documents/short/sched-i-after-violence-project-ty2024.pdf",
+   "sha256": "502d1bb898d363590f535039feaafec052f16d75b3c580ce5eb5fbb2290616fe",
+   "sizeBytes": 55595
+  },
+  {
+   "path": "documents/short/sched-i-idaho-humanities-council-inc-ty2023.pdf",
+   "sha256": "049364899312a50c798051ebc68ee4f0c9ea4c3b9eb1d4afc3b658c9bb665dca",
+   "sizeBytes": 56134
+  },
+  {
+   "path": "documents/short/sched-i-rotary-club-ty2024.pdf",
+   "sha256": "edc3247f8b7f15d9e4fdfac0bde6ea8ba3e8bfb171d03997cd78b0f7221d37db",
+   "sizeBytes": 56021
+  },
+  {
+   "path": "documents/short/sched-i-the-women-s-foundation-of-colorado-inc-ty2024.pdf",
+   "sha256": "d85a99dd62f6398057e1baceb2597f76e65da432f7620308eb89cad5c66eda30",
+   "sizeBytes": 87527
+  },
+  {
+   "path": "documents/short/sec-13f-0009-coatue-management.pdf",
+   "sha256": "d5d2dc20bf2b28cc9103fecab77e528264a36e32c307257fa0f76a9f58aae3dd",
+   "sizeBytes": 935819
+  },
+  {
+   "path": "documents/short/sec-13f-0019-soros-fund-management.pdf",
+   "sha256": "38deff0d26b09f344944bcaa447fc9d2dd11049b7a65fbc9a40cb8980683f628",
+   "sizeBytes": 1209733
+  },
+  {
+   "path": "documents/short/southampton-ny-york-env-invoice.pdf",
+   "sha256": "c484f0f748a7a0ce705841824832b7fa7cbf4d1014df18d8e291820b7665f069",
+   "sizeBytes": 134269
+  },
+  {
+   "path": "documents/short/stephenville-axon-invoice.pdf",
+   "sha256": "f2244076de12708e1ed9713ec8d8383a3833edc703671b5851e72d19501ba4af",
+   "sizeBytes": 130127
+  },
+  {
+   "path": "documents/short/texas-facilities-commission-purchase-order-shelton-keller-corrupted.pdf",
+   "sha256": "4840fd5b81fea6a589743c2f84249629efe8c7286dd7a2b2e255ada0aa2082bf",
+   "sizeBytes": 1128461
+  },
+  {
+   "path": "documents/short/texas-facilities-commission-purchase-order-shelton-keller.pdf",
+   "sha256": "cfdb1daba82b972d19162e4293adcd6fadc2b39e558540cdbc3b968b221f3f64",
+   "sizeBytes": 162292
+  },
+  {
+   "path": "documents/short/ti-spec-sheet-ne555-timer-corrupted.pdf",
+   "sha256": "41c924a50878889d86c4df20b857df7aeda7d6dc55a673f2bc96d3a7a683f72d",
+   "sizeBytes": 365359
+  },
+  {
+   "path": "documents/short/ti-spec-sheet-ne555-timer.pdf",
+   "sha256": "e184d1254982325132df51600e380ebbae371f88301800dafba3d116eb926336",
+   "sizeBytes": 107837
+  },
+  {
+   "path": "documents/short/uillinois-rate-card-carpool-2024-corrupted.pdf",
+   "sha256": "2a43245fd46cc7c82643ddbcf3240df184e248ecd4dc0a9c55f401b905bc681c",
+   "sizeBytes": 389065
+  },
+  {
+   "path": "documents/short/uillinois-rate-card-carpool-2024.pdf",
+   "sha256": "5ecb62098487c91d4f534b7a47dd1b70b08e0556d113ae62a59cf03b815a111e",
+   "sizeBytes": 280108
+  },
+  {
+   "path": "documents/short/utah-fleet-rate-schedule-fy2024-corrupted.pdf",
+   "sha256": "ba73baf995feffdcbca642b94031f83ad986e15e729515a4045467d98420faa6",
+   "sizeBytes": 597907
+  },
+  {
+   "path": "documents/short/utah-fleet-rate-schedule-fy2024.pdf",
+   "sha256": "0b3841123954a66b6eec5cc0cd75c42c58910e6ac0558a65bdb21591af6bcc30",
+   "sizeBytes": 126626
+  },
+  {
+   "path": "documents/short/viega-price-list-propress-2026-corrupted.pdf",
+   "sha256": "79d03eef0d990e0f4dab1c515b0c8aec42d9d1ef7b8021fcf14f920150d76947",
+   "sizeBytes": 2418687
+  },
+  {
+   "path": "documents/short/w-1-9-258-260.pdf",
+   "sha256": "e274aae61550ad5c93e23d95dcd0a9b8f0c043372136dee6b5a20ef732183fe5",
+   "sizeBytes": 95526
+  },
+  {
+   "path": "documents/short/w-1-9-260-262.pdf",
+   "sha256": "b8d17febb6989713b459d788c470f4915501cdadf52ebd182b6b05aad5d81bf9",
+   "sizeBytes": 136731
+  },
+  {
+   "path": "documents/short/w-1-9-261-263.pdf",
+   "sha256": "26cfe733bd7ae8ea435ce8638f7e8e7ff69e005676b9ac817dbd63c38ad0d392",
+   "sizeBytes": 107307
+  },
+  {
+   "path": "documents/short/we-energies-sample-bill.pdf",
+   "sha256": "a76fec7cb1eb15749093aa35e1f507fe51c9c859586a5b0719cba55271e6751a",
+   "sizeBytes": 285378
+  },
+  {
+   "path": "documents/short/wvwjk73c19p047779-professional-valuation-corrupted.pdf",
+   "sha256": "adcbd1f42d4890824641785d82c185e0f4b39205dc0f3140adc6287f5e89dcd4",
+   "sizeBytes": 2755690
+  },
+  {
+   "path": "documents/short/wvwjk73c19p047779-professional-valuation.pdf",
+   "sha256": "004176e394dd5e7f708729afc38c17ff59a9ea88337971e8e69c2818775305db",
+   "sizeBytes": 2252762
+  },
+  {
+   "path": "documents/short/yv4952bl2c1140915-professional-valuation-corrupted.pdf",
+   "sha256": "f35e446b5b23c9c94da5086b7a6f4f485ecfe2b21fc7f2e22448edff84864162",
+   "sizeBytes": 1419647
+  },
+  {
+   "path": "documents/short/yv4952bl2c1140915-professional-valuation.pdf",
+   "sha256": "b1c78255a3a63d08853ebbb3b183d2535f269e69317b5756600a9cb10592b167",
+   "sizeBytes": 2620474
+  },
+  {
+   "path": "grader/references/long/dd1155-schedule-continuation-0011.test.json.gz",
+   "sha256": "069c1f21f90237e25b46502562918ff85509eaa1c42ab9a72371497a5d18912e",
+   "sizeBytes": 8250
+  },
+  {
+   "path": "grader/references/long/gov-clin-schedule-0005.test.json.gz",
+   "sha256": "81c1fa3bfb9a093f2caeecf4652458ec0a0cb65068b648bf66ae81b0ca4f6770",
+   "sizeBytes": 8732
+  },
+  {
+   "path": "grader/references/long/gov-clin-schedule-0031.test.json.gz",
+   "sha256": "42877d3f6d244bd616bb17060cf399074c586e80f5add880adcddb23b4ace979",
+   "sizeBytes": 10014
+  },
+  {
+   "path": "grader/references/long/real-credit-strategies-full.test.json.gz",
+   "sha256": "01d3ce28c1cd19c5732ebde7a92f34a50cad47b69c64deba383eab1b964877d2",
+   "sizeBytes": 163502
+  },
+  {
+   "path": "grader/references/long/real-freer-register-full.test.json.gz",
+   "sha256": "a8eeeccf3bf4976ceeb2e0799c45f0589b934ccd1363b60b59227dcfe2283f5c",
+   "sizeBytes": 550885
+  },
+  {
+   "path": "grader/references/long/real-ftx-full.test.json.gz",
+   "sha256": "6d1681a06970bd66f7e71b448cb0c7c6cb39e691e86ed277f227e234f07f4eb5",
+   "sizeBytes": 811209
+  },
+  {
+   "path": "grader/references/long/real-ishares-iboxx-bond-etfs.test.json.gz",
+   "sha256": "8fac9fd74caae9d4132f1b8a51febe7b8c2c22d784b36fc3be201294e0595215",
+   "sizeBytes": 714115
+  },
+  {
+   "path": "grader/references/long/real-ofac-ssi-full.test.json.gz",
+   "sha256": "cb847d717c52b5de91ef9bfa915beb6945b9ce77b0d169ae144147d2b8c611e4",
+   "sizeBytes": 1479136
+  },
+  {
+   "path": "grader/references/long/real-sm0801-ae-full.test.json.gz",
+   "sha256": "0f53881a420d4ca15260bf6b1f1631baba298171caf6587a7fa0c752bceb7688",
+   "sizeBytes": 158813
+  },
+  {
+   "path": "grader/references/long/real-sm0801-eco-full.test.json.gz",
+   "sha256": "ab4878fac77b8b74ca9b4a74515c72d07612d1a42668c92d3402e77a43b8611a",
+   "sizeBytes": 92397
+  },
+  {
+   "path": "grader/references/long/sec-13f-0026-brown-brothers-harriman.test.json.gz",
+   "sha256": "a2d8accd62696afc9775f4b91ddd7f8b435b38491ab18fe7896a3ef6290fcf85",
+   "sizeBytes": 413604
+  },
+  {
+   "path": "grader/references/long/sf1449-supplies-services-0042.test.json.gz",
+   "sha256": "f0cb34dc7df199d1c86a444d31e9ef77149731c5e486fbb2edf4250d71a1af2b",
+   "sizeBytes": 14442
+  },
+  {
+   "path": "grader/references/long/sf1449-supplies-services-0059.test.json.gz",
+   "sha256": "4976822d2745c80a5c068f1f0721070d3939149c2a2175af8e12f5075e629ee8",
+   "sizeBytes": 26635
+  },
+  {
+   "path": "grader/references/medium/13f-leonteq-securities-2025q4.test.json.gz",
+   "sha256": "8b146f50511d78f399cf6df258f1ebb2c396e1909d8ec0a2401bdb1a21bae097",
+   "sizeBytes": 280392
+  },
+  {
+   "path": "grader/references/medium/13f-nalls-sherbakoff-2025q4.test.json.gz",
+   "sha256": "7935a0b4bcc926b38a94d45154dcba563334d9b48de350090d605d8e2b35698e",
+   "sizeBytes": 99540
+  },
+  {
+   "path": "grader/references/medium/1g1pc5sb6e7111015-professional-valuation-corrupted.test.json.gz",
+   "sha256": "be5edb447b1ac961dbec403c7289d54b1d82e8f004d1886eb23f8f07049ee00d",
+   "sizeBytes": 14906
+  },
+  {
+   "path": "grader/references/medium/1g1pc5sb6e7111015-professional-valuation.test.json.gz",
+   "sha256": "7f5e4889de6fe773bcbe2e7bc2c3cdfa14c23694032482698c6f495b99bbc7d5",
+   "sizeBytes": 19774
+  },
+  {
+   "path": "grader/references/medium/baker-hughes-earnings-deck-q4fy25.test.json.gz",
+   "sha256": "f01f192c5ea82cdc3712e0d21110eeff8cc333866667c121d509d2e0c15030f7",
+   "sizeBytes": 5648
+  },
+  {
+   "path": "grader/references/medium/byline-bancorp-investor-deck-q2-2023.test.json.gz",
+   "sha256": "302a13caa47b4ba22741bb5f23a96b59cf42f7130acaea815cc76336d1532a52",
+   "sizeBytes": 5294
+  },
+  {
+   "path": "grader/references/medium/ccc-online-0003-geico-ford-crown-victoria-corrupted.test.json.gz",
+   "sha256": "6c2f933d79e593cfe38706eb8ab2da7c8cfc7bdf5cb980a2e3c8981237e1c0da",
+   "sizeBytes": 13456
+  },
+  {
+   "path": "grader/references/medium/ccc-online-0003-geico-ford-crown-victoria.test.json.gz",
+   "sha256": "ee9d94b75996bcc74cdff78ec7bd49f78dd96bddfcb02a8c10eae62d5b62b217",
+   "sizeBytes": 17753
+  },
+  {
+   "path": "grader/references/medium/ccc-online-0004-liberty-dodge-journey-corrupted.test.json.gz",
+   "sha256": "def969dc6e019d26fc2a9bfb3f759b61404100d563caf80af1747f8d6babdc50",
+   "sizeBytes": 10861
+  },
+  {
+   "path": "grader/references/medium/ccc-online-0004-liberty-dodge-journey.test.json.gz",
+   "sha256": "462ee9e7a51d5e6d26fe1d7a27423c2e46556bd0a016443299f508afdf7a8f3e",
+   "sizeBytes": 13872
+  },
+  {
+   "path": "grader/references/medium/ccc-online-0008-state-farm-genesis-gv80-corrupted.test.json.gz",
+   "sha256": "6e01a2e4bfbfc3c0e24140098447186b54e455844d4bdd836d1a5ff1905efab6",
+   "sizeBytes": 12324
+  },
+  {
+   "path": "grader/references/medium/ccc-online-0008-state-farm-genesis-gv80.test.json.gz",
+   "sha256": "3453b8c129562d73ca769442b1aa841bd820a651c4a140232a52eacff202508a",
+   "sizeBytes": 16143
+  },
+  {
+   "path": "grader/references/medium/ccc-online-0009-travelers-ford-f150-corrupted.test.json.gz",
+   "sha256": "234a0a4718ab49e4a17ef5ce63899322e8f27b6a8141061f6d4433d46f4debb1",
+   "sizeBytes": 10776
+  },
+  {
+   "path": "grader/references/medium/ccc-online-0009-travelers-ford-f150.test.json.gz",
+   "sha256": "5aaed454189774c395a62096da5c753b7429f5bc67d739bb12a0b7cfd71dde6c",
+   "sizeBytes": 13884
+  },
+  {
+   "path": "grader/references/medium/ccc-online-0010-travelers-ford-explorer-corrupted.test.json.gz",
+   "sha256": "66ddb24279e9cf53c7ca1b5719d358b4da7e04f41e352624f66f62b0d6e4723c",
+   "sizeBytes": 11860
+  },
+  {
+   "path": "grader/references/medium/ccc-online-0010-travelers-ford-explorer.test.json.gz",
+   "sha256": "de774d322ba6fcfdec7a9412d28b7278e722b9207e17b4dd4864c9579341c3b5",
+   "sizeBytes": 15423
+  },
+  {
+   "path": "grader/references/medium/ccc-online-0011-infinity-toyota-tacoma-corrupted.test.json.gz",
+   "sha256": "e4f9c490b82d59dcb6f459d5fd895fdba6aeb3dde99e9977ef7d9ba671ca8ad5",
+   "sizeBytes": 12294
+  },
+  {
+   "path": "grader/references/medium/ccc-online-0011-infinity-toyota-tacoma.test.json.gz",
+   "sha256": "98269eb3e358f102832e55451e61e8eae8f0db5b6864ce77efd8c8ddb5c307f0",
+   "sizeBytes": 15869
+  },
+  {
+   "path": "grader/references/medium/ccc-online-0012-chubb-dodge-durango-corrupted.test.json.gz",
+   "sha256": "28aca50562565115aad3b72935635a71b8eb64b7c78f104d15c9f94b1eb1b100",
+   "sizeBytes": 10019
+  },
+  {
+   "path": "grader/references/medium/ccc-online-0012-chubb-dodge-durango.test.json.gz",
+   "sha256": "6c761fb632d83b5639ef891500229609e9b5613da2c682548dd76b2d8ea8291b",
+   "sizeBytes": 12158
+  },
+  {
+   "path": "grader/references/medium/coreweave-earnings-deck-q4fy25.test.json.gz",
+   "sha256": "80c1e82b24aa5daf286ad23c54db1420d4e9b2fa783314224c5a7ae076e4ab78",
+   "sizeBytes": 5631
+  },
+  {
+   "path": "grader/references/medium/crh-results-deck-q4fy25.test.json.gz",
+   "sha256": "654b3cc0e89ecabcd73b6e9dda9a6f65a3a0891fa63704e1503cff925c624b86",
+   "sizeBytes": 5662
+  },
+  {
+   "path": "grader/references/medium/dd1155-schedule-continuation-0007.test.json.gz",
+   "sha256": "9d2d23708a4bec4c502d75150e907e21b9311e9eeeeb9a17a231ad05b5d6b4b2",
+   "sizeBytes": 6651
+  },
+  {
+   "path": "grader/references/medium/erie-county-2017-single-audit.test.json.gz",
+   "sha256": "b698b247568b65d1e96cc0fa98f2104c41e55fb94e1b44af9262b2ef2c39abd8",
+   "sizeBytes": 30920
+  },
+  {
+   "path": "grader/references/medium/gov-clin-schedule-0033.test.json.gz",
+   "sha256": "cc172d428107089cff63d59c828c152be4c6de18b569e818ddc16de575b263b7",
+   "sizeBytes": 8885
+  },
+  {
+   "path": "grader/references/medium/gov-clin-schedule-0035.test.json.gz",
+   "sha256": "ac50aee1a66a1fa8e99bf4712098359768eecfb851f270464f026b1d72927976",
+   "sizeBytes": 6721
+  },
+  {
+   "path": "grader/references/medium/gov-clin-schedule-0038.test.json.gz",
+   "sha256": "a0b8e1d18e955c07988b74beaba6098a03d17152c79d7faf52f8a9b711e92df4",
+   "sizeBytes": 7881
+  },
+  {
+   "path": "grader/references/medium/gsa-mas-it-labor-0003.test.json.gz",
+   "sha256": "e10a5d0d2bd668c6a3b6a12a0b84bb631b7c2af218f5f553d909fce920bb7dc6",
+   "sizeBytes": 29884
+  },
+  {
+   "path": "grader/references/medium/gsa-mas-it-labor-0005.test.json.gz",
+   "sha256": "a98deebb4d08baef7c6513a712153024682bea633cd1fd82297269e9e1a1c2d1",
+   "sizeBytes": 24501
+  },
+  {
+   "path": "grader/references/medium/gsa-mas-it-labor-0006.test.json.gz",
+   "sha256": "00e1267c307fba0b013fa40748656101b4d43bfdb4619f352d8827c50f73fc96",
+   "sizeBytes": 8664
+  },
+  {
+   "path": "grader/references/medium/gsa-mas-it-labor-0007.test.json.gz",
+   "sha256": "e94398e897ad65432e6d168422af81f64a99ce43b7525ceefc04d22ed5f6417d",
+   "sizeBytes": 14396
+  },
+  {
+   "path": "grader/references/medium/gsa-mas-it-labor-0008.test.json.gz",
+   "sha256": "9ac0227c5e804113d4b6c9a2e9bafdf7e09f89a2f839c4827fa40942280c1b09",
+   "sizeBytes": 16076
+  },
+  {
+   "path": "grader/references/medium/gsa-mas-it-labor-0010.test.json.gz",
+   "sha256": "02cc9608e78b5545b68595fb6cca5c7bcb9210a7572c65e4c1ea7e913c345603",
+   "sizeBytes": 6979
+  },
+  {
+   "path": "grader/references/medium/gsa-mas-it-labor-0011.test.json.gz",
+   "sha256": "e61dd09839ab495770b93a6d8feaa99e19aa6c04063b7acb96e199b9da5a401b",
+   "sizeBytes": 34055
+  },
+  {
+   "path": "grader/references/medium/gsa-mas-it-labor-0014.test.json.gz",
+   "sha256": "5cf137d73ad89327c4cd3c5773ac303d2cc7fa254024dc744dc083af297cfa18",
+   "sizeBytes": 12196
+  },
+  {
+   "path": "grader/references/medium/gsa-mas-it-labor-0016.test.json.gz",
+   "sha256": "6116d9a1bbd79d3c302a7c4c17dbe6a015b9cdbf31c947a95fe517f5ebae02a9",
+   "sizeBytes": 17247
+  },
+  {
+   "path": "grader/references/medium/gsa-mas-it-labor-0018.test.json.gz",
+   "sha256": "7d1953643f745e6cc70db60f84d19a54ddd096238b3d90c3815b2814ccab1ce2",
+   "sizeBytes": 23310
+  },
+  {
+   "path": "grader/references/medium/gsa-mas-it-labor-0019.test.json.gz",
+   "sha256": "fccfef169525c5ad8cf6e30e2d977252533f795d4088a278386ddb4cce9f7e5c",
+   "sizeBytes": 33865
+  },
+  {
+   "path": "grader/references/medium/hpe-earnings-deck-q4fy25.test.json.gz",
+   "sha256": "b884fd477548b6c541e6780e71abb34b57655f34122a7e356da3108c13c4977b",
+   "sizeBytes": 6698
+  },
+  {
+   "path": "grader/references/medium/jackson-college-2024-federal-awards-audit.test.json.gz",
+   "sha256": "dbe6a60c0618b356abeaa34d3a8629687727efcadbee3e9a78cbd96cafe466ba",
+   "sizeBytes": 6443
+  },
+  {
+   "path": "grader/references/medium/nport-advisors-inner-circle-fund.test.json.gz",
+   "sha256": "287b485fb0ac14d3bffff5c9d93339ddbae108b4cbc3703dd047d7db9e513f60",
+   "sizeBytes": 100230
+  },
+  {
+   "path": "grader/references/medium/nport-dunham-funds.test.json.gz",
+   "sha256": "ef5a6ae2e9cc54fbde4dc0e42b31c74196bdc9b624d25e4c9e4f8a7ae834f2e8",
+   "sizeBytes": 214128
+  },
+  {
+   "path": "grader/references/medium/nport-sei-etf-2025q4.test.json.gz",
+   "sha256": "2025000a845a51c293705fcefbc183045467aeffc26f98c681e0fcc519de1887",
+   "sizeBytes": 133062
+  },
+  {
+   "path": "grader/references/medium/q4-2025-earnings-press-release.test.json.gz",
+   "sha256": "e70ff28f588ae230d698e2871b655b1e081267147bc4021a5697239a20aea37b",
+   "sizeBytes": 5711
+  },
+  {
+   "path": "grader/references/medium/real-bbb-service-list-corrupted.test.json.gz",
+   "sha256": "b97b0303c6390ce97f36c323376f6ba81dca178be4eb84ed9461a5d795b130b3",
+   "sizeBytes": 99971
+  },
+  {
+   "path": "grader/references/medium/real-bbb-service-list.test.json.gz",
+   "sha256": "10adba13af91b697c6cdeaebebeec3bc13141a621c2d1088b6e51b91df9e66c9",
+   "sizeBytes": 78971
+  },
+  {
+   "path": "grader/references/medium/real-blackrock-muni-bmn.test.json.gz",
+   "sha256": "e88c1deb03f01dabc4ffb30a41e4b23740450b3f792bd64f9242c361ac61aa84",
+   "sizeBytes": 39713
+  },
+  {
+   "path": "grader/references/medium/real-blackrock-schedule-full.test.json.gz",
+   "sha256": "47fdb9cede673090b3a71a35ebd805f93d22d5210caf48f8bebb472b8eeaeca6",
+   "sizeBytes": 64165
+  },
+  {
+   "path": "grader/references/medium/real-cooke-co-tx-2024.test.json.gz",
+   "sha256": "c2dad6d70e60c4f1b5c18e54ffab22b414d8da6da0f10bb8c9692e5f58b8635f",
+   "sizeBytes": 79643
+  },
+  {
+   "path": "grader/references/medium/real-dcd-sumf-full.test.json.gz",
+   "sha256": "bbd15b9b9b447644bd90b078ec6380799b3ec5b6d2861dbaff9af7b8baa7b9ae",
+   "sizeBytes": 65289
+  },
+  {
+   "path": "grader/references/medium/real-enotes-deviations.test.json.gz",
+   "sha256": "e80e0269d35ccf14cb9762b18908c5284bb3a1d9c7d06d9d175ff64600315a8f",
+   "sizeBytes": 46853
+  },
+  {
+   "path": "grader/references/medium/real-fidelity-northstar.test.json.gz",
+   "sha256": "d76ce41e17cafc1212f08a8bcc7a7c9568e439f846e974a6c2e9e654370caac4",
+   "sizeBytes": 143468
+  },
+  {
+   "path": "grader/references/medium/real-franklin-sep-2025.test.json.gz",
+   "sha256": "b483df119ededc44e4c06a4e65cd094a7e27da31ccdf971ba3d34c13590e1239",
+   "sizeBytes": 55530
+  },
+  {
+   "path": "grader/references/medium/real-penn-hills-pa-2023.test.json.gz",
+   "sha256": "950c1d244e08af5ca4bb0297d4636ebce44cafe3243994d8c2c8fb3f5bfb96cc",
+   "sizeBytes": 81364
+  },
+  {
+   "path": "grader/references/medium/real-pueblo-oct-2025.test.json.gz",
+   "sha256": "a02fae4c9b38773507c02caace50cc9e758c8a28e3e0b06e07d784d27825d6a8",
+   "sizeBytes": 69716
+  },
+  {
+   "path": "grader/references/medium/real-sm0801-dispositions-full-corrupted.test.json.gz",
+   "sha256": "98d588ba1c9df4aec75d7ef6a51b05f594882f9f5f59efbc01b44f95358d7739",
+   "sizeBytes": 31086
+  },
+  {
+   "path": "grader/references/medium/real-sm0801-dispositions-full.test.json.gz",
+   "sha256": "72729e2e48d6c9e309226d0b4ec9bece4c1fe1eddff8c114865473d5a18891ce",
+   "sizeBytes": 22028
+  },
+  {
+   "path": "grader/references/medium/real-vg-divappr-full.test.json.gz",
+   "sha256": "2b249fa0ecf5f095a55ef96c2022663d97b7cdc0f973e730075ea111521010cd",
+   "sizeBytes": 44680
+  },
+  {
+   "path": "grader/references/medium/real-vg-divgrowth-full.test.json.gz",
+   "sha256": "4c2d0d1135575120f559eb74ace93b32ba4ecaac433490122515c80e836dbcc6",
+   "sizeBytes": 10251
+  },
+  {
+   "path": "grader/references/medium/real-vg-equity-income-full.test.json.gz",
+   "sha256": "69a2134422025a32294edcea1db9c489623437d8d5ec669b138868bc37282bd0",
+   "sizeBytes": 30104
+  },
+  {
+   "path": "grader/references/medium/real-vg-esg-full.test.json.gz",
+   "sha256": "1f89426941093fc355f36775312372c311f225cb4978b56b530edda2a31d5ef8",
+   "sizeBytes": 7339
+  },
+  {
+   "path": "grader/references/medium/real-vg-gcc-full.test.json.gz",
+   "sha256": "dc898145dc9b79434a653b6edc611ebc3105d4b392e53b46e63d5251dd00c90b",
+   "sizeBytes": 13933
+  },
+  {
+   "path": "grader/references/medium/real-vg-healthcare-full.test.json.gz",
+   "sha256": "6d1acdc140fd07616f6a10ca2255c5aeac8a67e8b61eb4f915660ff2b5ef6d49",
+   "sizeBytes": 17100
+  },
+  {
+   "path": "grader/references/medium/real-vg-megacap-full.test.json.gz",
+   "sha256": "247ea1f9c273f3e1f3af6bd2000ca37b28d7f7a56dc4a7ed1fcfe4b4fa7aeff2",
+   "sizeBytes": 9982
+  },
+  {
+   "path": "grader/references/medium/real-vg-primecap-full.test.json.gz",
+   "sha256": "276354520d4e7fd909577b89a09a25e4a9f993a4e5e69ff2d92e66b641b44bde",
+   "sizeBytes": 25300
+  },
+  {
+   "path": "grader/references/medium/real-vg-reit-full.test.json.gz",
+   "sha256": "2ed94b910932a62b38e2d90e969c6f85859c56f56e205eb5075e9528e80329a0",
+   "sizeBytes": 23017
+  },
+  {
+   "path": "grader/references/medium/real-vg-reit2-full.test.json.gz",
+   "sha256": "51ec7a4da17700dbabfd52dace4bff47cec63c4e4430b9e86dd967594b3ee180",
+   "sizeBytes": 22074
+  },
+  {
+   "path": "grader/references/medium/real-wright-co-mn.test.json.gz",
+   "sha256": "1cc7e5a19838f97abfe6eaa032407ed54d517628f24fb428721d3a72ff3a664f",
+   "sizeBytes": 87442
+  },
+  {
+   "path": "grader/references/medium/sched-i-akron-community-foundation-ty2024.test.json.gz",
+   "sha256": "d8bbaf9d7bf20e4a121e478ebb3badc722bb1aaed9849713e2ed984935584adc",
+   "sizeBytes": 122891
+  },
+  {
+   "path": "grader/references/medium/sched-i-united-way-worldwide-ty2024.test.json.gz",
+   "sha256": "d4959889a2d17f7e5db2d99411e2cb62b3c2a357d463e8d2939a213904335437",
+   "sizeBytes": 73766
+  },
+  {
+   "path": "grader/references/medium/schwab-dana-jones-2012.test.json.gz",
+   "sha256": "820f9f354f19ac6f9a38241b57a56427b2942a6bd04f8ab321a8b3cbed79661c",
+   "sizeBytes": 16828
+  },
+  {
+   "path": "grader/references/medium/sec-13f-0031-loomis-sayles.test.json.gz",
+   "sha256": "16f49e7b8e3da970f64bee550722bbdc235058aae6947ab67c29999e1ad2f6e3",
+   "sizeBytes": 274480
+  },
+  {
+   "path": "grader/references/medium/sf1449-supplies-services-0003.test.json.gz",
+   "sha256": "d61240969b4e9ad6f14c8cb96306cd1afad69d81bfe628dd3e77852ab4b742f1",
+   "sizeBytes": 15147
+  },
+  {
+   "path": "grader/references/medium/sf1449-supplies-services-0046.test.json.gz",
+   "sha256": "77f5fa326b38e61cf4465935eb1c6f06ac2d24521d4b96f27e814fd3d4d4b2ef",
+   "sizeBytes": 13395
+  },
+  {
+   "path": "grader/references/medium/sf1449-supplies-services-0047.test.json.gz",
+   "sha256": "44cd73395b36eed21fd37965f5451b696dca7bd23e56660498a00f8ee6f6c88c",
+   "sizeBytes": 14605
+  },
+  {
+   "path": "grader/references/medium/smfg-kessan-tanshin-2024-ja.test.json.gz",
+   "sha256": "11cb8c07291f83e2c28ca41460c109d7de9c676a066ee8dadefbe88183110606",
+   "sizeBytes": 6092
+  },
+  {
+   "path": "grader/references/medium/sunoco-investor-deck-march-2026.test.json.gz",
+   "sha256": "d10879cf33323285caddc2bb5678bf8097cbcaabee5ac3ee6bf72cc501d994e9",
+   "sizeBytes": 5181
+  },
+  {
+   "path": "grader/references/medium/synchrony-investor-deck-q1-2026.test.json.gz",
+   "sha256": "63e91d81ff6b87d629f17491d4c7f6ce1f6462680299b0470fdb28217ea42ec4",
+   "sizeBytes": 5334
+  },
+  {
+   "path": "grader/references/medium/sysco-earnings-deck-q2fy26.test.json.gz",
+   "sha256": "402a7667a492ddbb2fb9f387089700673f542fc65257016cf522c1fb1fa95072",
+   "sizeBytes": 5943
+  },
+  {
+   "path": "grader/references/medium/transunion-earnings-deck-q4fy25.test.json.gz",
+   "sha256": "b063af2776ebd07b6f453a82447dbad7cc9fc79e7d98fc12736c6ab90213cb24",
+   "sizeBytes": 6096
+  },
+  {
+   "path": "grader/references/medium/united-way-san-antonio-fy23-single-audit.test.json.gz",
+   "sha256": "4e6e3867790f95333ec296b682d3d75b542289224381beb4f495611e251ea32b",
+   "sizeBytes": 7827
+  },
+  {
+   "path": "grader/references/medium/veralto-earnings-deck-q4fy25.test.json.gz",
+   "sha256": "9bae3254fe6f4b89605d3fd2581ac8ba3e981d3cd676a1785f86f17397c6fb9b",
+   "sizeBytes": 5512
+  },
+  {
+   "path": "grader/references/short/00581-2011-p0050.test.json.gz",
+   "sha256": "7656efc059bfe30b0ced77d9b232a90a98bf3fdced10a348e3e5927238e28f57",
+   "sizeBytes": 5205
+  },
+  {
+   "path": "grader/references/short/00581-2011-p0052.test.json.gz",
+   "sha256": "a9b23aea08aac6ef7ce01805e89245979cd241a323c344e16ca293bec42df0cc",
+   "sizeBytes": 5273
+  },
+  {
+   "path": "grader/references/short/00581-2011-p0098.test.json.gz",
+   "sha256": "4eb3b92f566edbf5d78879b01e32130edc85d8e7947d3d89df325e2e5d3b323c",
+   "sizeBytes": 5484
+  },
+  {
+   "path": "grader/references/short/00581-2011-p0102.test.json.gz",
+   "sha256": "d0497cbab260c5f766a104bd8e5d766e5eb7bc23b42f4a73ba2519b7c45e4197",
+   "sizeBytes": 5434
+  },
+  {
+   "path": "grader/references/short/02-10121-h-12-7-2-2024-f-22628.test.json.gz",
+   "sha256": "a0cb2432b952ec256d296d06e03a13dd50f58c9cf739994cf494a5fb8be8e914",
+   "sizeBytes": 10288
+  },
+  {
+   "path": "grader/references/short/07021-2016-p0014.test.json.gz",
+   "sha256": "fcb25d59992a517044141aa3fc2470b2cbcb8fd2cad9e8a83c81b986a2ed0604",
+   "sizeBytes": 5006
+  },
+  {
+   "path": "grader/references/short/07021-2016-p0016.test.json.gz",
+   "sha256": "0786ac9cf62e4c437b93d38955f36ee0c747275bc2dbf94522eb28a377bc3a87",
+   "sizeBytes": 5031
+  },
+  {
+   "path": "grader/references/short/07021-2016-p0018.test.json.gz",
+   "sha256": "67a974a89d1174f6dbb3e29714d0a364e0485073f0f4c0a846f5f4514f601e08",
+   "sizeBytes": 5019
+  },
+  {
+   "path": "grader/references/short/07021-2016-p0026.test.json.gz",
+   "sha256": "b09aabadd7798b21e66c858c5737864048bd70dac1e0bae38bc2d68b74e28bf0",
+   "sizeBytes": 4940
+  },
+  {
+   "path": "grader/references/short/07021-2016-p0029.test.json.gz",
+   "sha256": "958bf086f602b113d0f2b79b50ee08327c869e76419776eb2c271a4cc0c71063",
+   "sizeBytes": 4979
+  },
+  {
+   "path": "grader/references/short/07021-2016-p0032.test.json.gz",
+   "sha256": "1f1a2e5cb2cd932b26ae41a745da4dd2e6f0eb71ca0e3b65555f48fa1806b63f",
+   "sizeBytes": 5012
+  },
+  {
+   "path": "grader/references/short/07021-2016-p0038.test.json.gz",
+   "sha256": "1be9d6375dcd345b0c643526c10261b1394bab40377b2457a5b7af99a2915bdb",
+   "sizeBytes": 3109
+  },
+  {
+   "path": "grader/references/short/07021-2016-p0039.test.json.gz",
+   "sha256": "b532ffa919d75eb5924ff3b867a443f78d7f5184c1302bc2fa69d2c8a3bea096",
+   "sizeBytes": 3098
+  },
+  {
+   "path": "grader/references/short/07021-2016-p0040.test.json.gz",
+   "sha256": "c8586b7fd9b10c33a92ef4130e5b2e15012d70bda81c1d2ae5d9e3a36f85d5d2",
+   "sizeBytes": 3117
+  },
+  {
+   "path": "grader/references/short/07021-2016-p0051.test.json.gz",
+   "sha256": "c8f43220be0a8a693a12eed25c42e74c9f2ceb062a0a8940df644592adbbc795",
+   "sizeBytes": 3193
+  },
+  {
+   "path": "grader/references/short/07021-2016-p0052.test.json.gz",
+   "sha256": "b7b73e1bd9fdd95042d880ef5e9c8cbedbaa48d7079ff71d9d89dfc66406c305",
+   "sizeBytes": 3133
+  },
+  {
+   "path": "grader/references/short/07021-2016-p0053.test.json.gz",
+   "sha256": "30cb44fdc0158054f7f28bbae4e996af8359a16f3086628c4a59104eb08ba15c",
+   "sizeBytes": 3120
+  },
+  {
+   "path": "grader/references/short/07021-2016-p0074.test.json.gz",
+   "sha256": "ec156a5af90c3ffc4147e982d52c1596bea7f0a4fb5ea0a7f760cea9faa9cdf4",
+   "sizeBytes": 3170
+  },
+  {
+   "path": "grader/references/short/07021-2016-p0078.test.json.gz",
+   "sha256": "3bcf134d1f818535997448f97852584dc5949d604581c85f00b73faec795d9e7",
+   "sizeBytes": 3115
+  },
+  {
+   "path": "grader/references/short/07021-2016-p0082.test.json.gz",
+   "sha256": "c90d7964acda96bf55910b3fde2cb9b700237351ecebf1de4d68043c7791ce28",
+   "sizeBytes": 3108
+  },
+  {
+   "path": "grader/references/short/08-15427-h-12-1-21-2003-f-01341.test.json.gz",
+   "sha256": "36d73d5a77a30a43808cf433cd1f7529f0a8af67cf0d7bc85bf6000141431228",
+   "sizeBytes": 11331
+  },
+  {
+   "path": "grader/references/short/08-20813-h-12-10-17-2008-f-01094a.test.json.gz",
+   "sha256": "428c4d657138a0b5511110e22be1cc43f114a1ca8306ccfc67f6cad7406e4cd0",
+   "sizeBytes": 10757
+  },
+  {
+   "path": "grader/references/short/08-37943-h-12-09-25-2014-f-01249.test.json.gz",
+   "sha256": "23389f411f8db2cf392ccacbfecb1a88148aa4fd52680e88e4d4a75d91f37f7e",
+   "sizeBytes": 11259
+  },
+  {
+   "path": "grader/references/short/08-43259-h-12-3-18-2024-f-22737.test.json.gz",
+   "sha256": "bab78c69cf7c032fe176878318811b5bbbd6713033f71fce6a1f6237edc5338b",
+   "sizeBytes": 10805
+  },
+  {
+   "path": "grader/references/short/08-51344-h-12-10-2-2023-f-22666.test.json.gz",
+   "sha256": "810c2a289882097b083ef43f9dcabecd8c4e2dd4906813b7d79c904b8459384c",
+   "sizeBytes": 10437
+  },
+  {
+   "path": "grader/references/short/13f-audent-global-2025q4.test.json.gz",
+   "sha256": "9ed1f226c326d412eb80c79317856821e5ca86139f2f28918a9e2fc621e2b501",
+   "sizeBytes": 14053
+  },
+  {
+   "path": "grader/references/short/13f-dedeker-financial-llc.test.json.gz",
+   "sha256": "218d4df05f1060d76e22b204a1ae315318ac7cf20a0bc4d062952acb8b8a3a0b",
+   "sizeBytes": 13692
+  },
+  {
+   "path": "grader/references/short/13f-radnor-capital-management-llc.test.json.gz",
+   "sha256": "88e45ccb65d73efd671cffd7a128525b1b86f24285b667ef5b611680c5544bcf",
+   "sizeBytes": 75215
+  },
+  {
+   "path": "grader/references/short/13f-sl-advisors-llc.test.json.gz",
+   "sha256": "8eef66c2e056e79a36c3b1278170c348c2d27fa062e77164074ae002c66fc447",
+   "sizeBytes": 14094
+  },
+  {
+   "path": "grader/references/short/2a-27-103150-116454.test.json.gz",
+   "sha256": "35d59f136468cebe7782e93bc2f62beaed7592767a07727dfe531851ce02afab",
+   "sizeBytes": 11958
+  },
+  {
+   "path": "grader/references/short/2a-9-136008-97695.test.json.gz",
+   "sha256": "19e20c675a4889fdc9b6a24e8efe0b12c9e0157b8fad2d6bd3deaaf7150cebde",
+   "sizeBytes": 11515
+  },
+  {
+   "path": "grader/references/short/2a-9-156032-107792.test.json.gz",
+   "sha256": "502ddffe7cb00809c344967ede0a5a68918cb575b678328ec6ca0da5088120e6",
+   "sizeBytes": 11207
+  },
+  {
+   "path": "grader/references/short/2a-9-160248-109904.test.json.gz",
+   "sha256": "d273666c3e134ec4737e433be3fd25e61278024f547216402bafe23f53ca73d5",
+   "sizeBytes": 11509
+  },
+  {
+   "path": "grader/references/short/2a-9-160258-109909.test.json.gz",
+   "sha256": "70cbea9ec8a1bd74a77249afa8d93c8777cbd9cd6057e66066c077251191b249",
+   "sizeBytes": 11151
+  },
+  {
+   "path": "grader/references/short/2a-9-160266-109913.test.json.gz",
+   "sha256": "e3fbae5dbf0091b1880d8e9e1c0ea606739b1584091a44484bb32e7049abdd3d",
+   "sizeBytes": 10933
+  },
+  {
+   "path": "grader/references/short/2a-9-160268-109914.test.json.gz",
+   "sha256": "d263c2eb86d414c7c453e94ae05341836417a305ad6dbd5c7e62ffaf323dff1b",
+   "sizeBytes": 11105
+  },
+  {
+   "path": "grader/references/short/2a-9-160282-109921.test.json.gz",
+   "sha256": "290c64fa51155358ba84fd5a1d3e4c9a668845c05941d993fbcfab1962946110",
+   "sizeBytes": 11073
+  },
+  {
+   "path": "grader/references/short/2a-9-160294-109927.test.json.gz",
+   "sha256": "ad1258d93dd12fefb2f7c388917f40aeafab649578ad048dce3c4cd37fba856c",
+   "sizeBytes": 9990
+  },
+  {
+   "path": "grader/references/short/2a-9-160298-109929.test.json.gz",
+   "sha256": "6290142a8e375efcbfe8bdb93375a6013db7f969285f3869b155a56be0c90d3d",
+   "sizeBytes": 11250
+  },
+  {
+   "path": "grader/references/short/2a-9-160318-109939.test.json.gz",
+   "sha256": "9f033dcb1816b3078ad8aa92b3bf39547d72ecd7f54d59ba5429065b0f12411f",
+   "sizeBytes": 11283
+  },
+  {
+   "path": "grader/references/short/3n1ab7ap8fy283932-professional-valuation-corrupted.test.json.gz",
+   "sha256": "94b313aea72b873835b4350ce1232b51c17d83d6a2ef54aad53f1f0bb44ef004",
+   "sizeBytes": 12199
+  },
+  {
+   "path": "grader/references/short/3n1ab7ap8fy283932-professional-valuation.test.json.gz",
+   "sha256": "56c5b960939fc0d7758c6394a713449eb816bd87acd5b51e6fdafac7a9c9dca7",
+   "sizeBytes": 14112
+  },
+  {
+   "path": "grader/references/short/593338187-200912-990pf-p0023.test.json.gz",
+   "sha256": "4a02df3c131dcafd3880987a9de55fd35c05d779d30f47053f095e43f40aa828",
+   "sizeBytes": 8866
+  },
+  {
+   "path": "grader/references/short/593338187-200912-990pf-p0024.test.json.gz",
+   "sha256": "a71c8697d33f1a346bbd4e98d587435f3be580a9ab8e766b7d0ccac69402c72f",
+   "sizeBytes": 9232
+  },
+  {
+   "path": "grader/references/short/593338187-200912-990pf-p0025.test.json.gz",
+   "sha256": "600791b03402920a8f1cda37eec8f2aedb9d33b49927cef78dae5641bf4b3de8",
+   "sizeBytes": 9314
+  },
+  {
+   "path": "grader/references/short/593338187-200912-990pf-p0026.test.json.gz",
+   "sha256": "4d647545c7ea65ee4481585ef3fb3403ceda44fb5a0e8c5584ae2972bd7dcfb5",
+   "sizeBytes": 8892
+  },
+  {
+   "path": "grader/references/short/593338187-200912-990pf-p0027.test.json.gz",
+   "sha256": "87adb7c1ef1cab88e93535ba4953035be01460da1a4a33f8a31bd295bf2fbe0f",
+   "sizeBytes": 8931
+  },
+  {
+   "path": "grader/references/short/593338187-200912-990pf-p0030.test.json.gz",
+   "sha256": "11dd82be42d5c1b122ed5b5d6abcbdb28704c01b9cbaff875cde17d48aec341b",
+   "sizeBytes": 9188
+  },
+  {
+   "path": "grader/references/short/593338187-200912-990pf-p0031.test.json.gz",
+   "sha256": "98ec14bd36ff876b65faeb8550c01ae7f18971507cc6693c5f8526971c1bafaa",
+   "sizeBytes": 9414
+  },
+  {
+   "path": "grader/references/short/593338187-200912-990pf-p0032.test.json.gz",
+   "sha256": "f28a86cc1c8d41237270a24505ba9248145199eea32028d2566352c6833e2752",
+   "sizeBytes": 8660
+  },
+  {
+   "path": "grader/references/short/593338187-200912-990pf-p0033.test.json.gz",
+   "sha256": "a8a3a3183d7de451f37b030a3ece8168be1402782ced6385a7fe81c507bfa435",
+   "sizeBytes": 9584
+  },
+  {
+   "path": "grader/references/short/593338187-200912-990pf-p0034.test.json.gz",
+   "sha256": "290e07da6b8452e2063cb4199ec9496e019d0f028a4eef90fdbbc4eeff3aea42",
+   "sizeBytes": 9334
+  },
+  {
+   "path": "grader/references/short/593338187-200912-990pf-p0035.test.json.gz",
+   "sha256": "252470734a73bc99b8b28395d8eac3e839dc3d7216f4a9367ce5748360b4da12",
+   "sizeBytes": 9133
+  },
+  {
+   "path": "grader/references/short/593338187-200912-990pf-p0036.test.json.gz",
+   "sha256": "e5f45108f34f7afdd201a5f2d6b1a400e203cca62dd39c784687c3ac038fb9dd",
+   "sizeBytes": 9632
+  },
+  {
+   "path": "grader/references/short/593338187-200912-990pf-p0037.test.json.gz",
+   "sha256": "ef62df5c9a9d337c88ad7ce586ed202546bdb43c1c2c10f66bd5d291e09beb9b",
+   "sizeBytes": 9271
+  },
+  {
+   "path": "grader/references/short/593338187-200912-990pf-p0038.test.json.gz",
+   "sha256": "e59bf5ef68ae6d453aa9ca1d2d49337becefac919d072eefab1615beaf39e52d",
+   "sizeBytes": 9526
+  },
+  {
+   "path": "grader/references/short/7c-02014-h-12-5-20-2013-f-01083.test.json.gz",
+   "sha256": "8823e5cfaa95d87d36a271364cfa7b94338baed3d3735164e6995d8d5dd33e66",
+   "sizeBytes": 10621
+  },
+  {
+   "path": "grader/references/short/7c-04947-h-12-12-7-2009-f-01079.test.json.gz",
+   "sha256": "fb745c90c7a2428270d1e58582c8bfba6504c11f4441eef228abdec1b99536f0",
+   "sizeBytes": 10379
+  },
+  {
+   "path": "grader/references/short/aclu-cdwg-invoice.test.json.gz",
+   "sha256": "f7a01bae6725b2786ad24aec8c455987f48989e3e8e5932af2bbb9856bbb463d",
+   "sizeBytes": 6770
+  },
+  {
+   "path": "grader/references/short/brand-price-list-lifescience-2024-corrupted.test.json.gz",
+   "sha256": "e9c4afa559c53cf6d86fac64330dad07ef7d43f89ca04430903b53bba14c6bb0",
+   "sizeBytes": 11307
+  },
+  {
+   "path": "grader/references/short/brand-price-list-lifescience-2024.test.json.gz",
+   "sha256": "c13ba76a4d3b0a04f57314943a1ef562802d39d75589619354713abd47eb8790",
+   "sizeBytes": 17562
+  },
+  {
+   "path": "grader/references/short/budget-appendix-doe.test.json.gz",
+   "sha256": "d01756345611fb75ee2171efac15ac433fa423c409a3b3ec3d967c618314a1c2",
+   "sizeBytes": 16087
+  },
+  {
+   "path": "grader/references/short/budget-appendix-legis.test.json.gz",
+   "sha256": "c17204c1c3a8eda3962c2257410ee9738f935258ef856f159f95df29d5078588",
+   "sizeBytes": 10757
+  },
+  {
+   "path": "grader/references/short/ca-rad-crossover-inpatient-p5-corrupted.test.json.gz",
+   "sha256": "52fd3821e931cb23f604d354dfc4f2bab9a31e627665ccb6ec7de604f5d97bfa",
+   "sizeBytes": 4481
+  },
+  {
+   "path": "grader/references/short/ca-rad-crossover-inpatient-p5.test.json.gz",
+   "sha256": "c13fc38afa464c8e5833cd8cfa9271f439e9274e620e1f0baccbe1cf4dacf719",
+   "sizeBytes": 4964
+  },
+  {
+   "path": "grader/references/short/ca-rad-crossover-outpatient-p5-corrupted.test.json.gz",
+   "sha256": "25bf5b8c958835cd8779202808a7fcc2dd2497233a9434015f961cec4f74daf6",
+   "sizeBytes": 4196
+  },
+  {
+   "path": "grader/references/short/ca-rad-crossover-outpatient-p5.test.json.gz",
+   "sha256": "f08d84ff44987a9d94212bf0e13461955b8fd52d471a19e55b297b37d143eec9",
+   "sizeBytes": 4668
+  },
+  {
+   "path": "grader/references/short/caterpillar-spec-sheet-312c-excavator-corrupted.test.json.gz",
+   "sha256": "85440453f29a4fabfa23b274ffaf2dba0d0c6812270424492c4af9024c094864",
+   "sizeBytes": 7577
+  },
+  {
+   "path": "grader/references/short/caterpillar-spec-sheet-312c-excavator.test.json.gz",
+   "sha256": "e24cd3164668c53e93997a6150939cb7286b0205bc0c8dbb1d05c00bc5f2a65d",
+   "sizeBytes": 9823
+  },
+  {
+   "path": "grader/references/short/caterpillar-spec-sheet-330-excavator-corrupted.test.json.gz",
+   "sha256": "7bb9c45bd6cc8f3b42b1323647d748af62be9c3a253795de0489e2aae5db7764",
+   "sizeBytes": 7453
+  },
+  {
+   "path": "grader/references/short/caterpillar-spec-sheet-330-excavator.test.json.gz",
+   "sha256": "d34ed09e539427ade10d63dff924a1b5080af66e0693fa8914e4558ed3361632",
+   "sizeBytes": 9566
+  },
+  {
+   "path": "grader/references/short/cbp-7501-continuation-0001.test.json.gz",
+   "sha256": "0a4a0c0f9afab262faada7636c562c1c4afdb09f5e9daea73d6fed4421c37f6e",
+   "sizeBytes": 17921
+  },
+  {
+   "path": "grader/references/short/cbp-7501-continuation-0002.test.json.gz",
+   "sha256": "23505f257381a2a85e323a8cce4356c5b01977b7da03304734ed0f0652aaf3b5",
+   "sizeBytes": 16326
+  },
+  {
+   "path": "grader/references/short/cbp-7501-continuation-0007.test.json.gz",
+   "sha256": "54e28de28237c38b8527b5be642cc757d58227cb53931185ea97a313280e1adc",
+   "sizeBytes": 15582
+  },
+  {
+   "path": "grader/references/short/cbp-7501-continuation-0016.test.json.gz",
+   "sha256": "d31b2f3f41d7f724ed1cd026dfdb23523d0bb024f099618a544293c26184c09c",
+   "sizeBytes": 15237
+  },
+  {
+   "path": "grader/references/short/cbp-7501-continuation-0018.test.json.gz",
+   "sha256": "c773b3397469ecc6caa6d99a5b366c2350766da6257b5281235c47f940daedef",
+   "sizeBytes": 29848
+  },
+  {
+   "path": "grader/references/short/ccc-online-0005-american-family-chevrolet-sonic-corrupted.test.json.gz",
+   "sha256": "8866560f75ec3e3b226d9d4ff04f6c01261b2e246ad448e55999254d976f1493",
+   "sizeBytes": 9791
+  },
+  {
+   "path": "grader/references/short/ccc-online-0005-american-family-chevrolet-sonic.test.json.gz",
+   "sha256": "1f9fea1a85ac51411c035b340fb5ebc27610c70d9e80835f1b4d3cf4104f5538",
+   "sizeBytes": 11211
+  },
+  {
+   "path": "grader/references/short/ccc-online-0006-esurance-toyota-rav4-corrupted.test.json.gz",
+   "sha256": "d2400028a1e40e088fc8ea441b1f96f068ed845c70783ba1a88bcce8106c7fb4",
+   "sizeBytes": 10244
+  },
+  {
+   "path": "grader/references/short/ccc-online-0006-esurance-toyota-rav4.test.json.gz",
+   "sha256": "31f8146b49f67536fa9280b0bbdabb0b487e78886703849b6241e55dd736957f",
+   "sizeBytes": 12296
+  },
+  {
+   "path": "grader/references/short/census-statab-12s0035.test.json.gz",
+   "sha256": "273cb2214f1d9d8271da5cd34d912445f50237bbb80fcf0bfa64035831ca2fc7",
+   "sizeBytes": 8797
+  },
+  {
+   "path": "grader/references/short/census-statab-12s0711.test.json.gz",
+   "sha256": "542ed506e0c7f21c8eba2376b6d5d822e4e3a9a0b0891fc01b9c8cb8a89f2206",
+   "sizeBytes": 11613
+  },
+  {
+   "path": "grader/references/short/census-statab-employment.test.json.gz",
+   "sha256": "380c12a7c609b478104eb96537703492928d890a14846f9403a22ab816a528db",
+   "sizeBytes": 12559
+  },
+  {
+   "path": "grader/references/short/census-statab-income-by-state.test.json.gz",
+   "sha256": "1bcb33826e931a5465e1a9875b062c0adf41684f476ecbb14919e2f33d079b8f",
+   "sizeBytes": 10468
+  },
+  {
+   "path": "grader/references/short/census-statab.test.json.gz",
+   "sha256": "3de11d77d3df961617e931f645f7b3d55fff0abccde32ae020dfb450a83482b5",
+   "sizeBytes": 11105
+  },
+  {
+   "path": "grader/references/short/cfpb-closing-disclosure-filled-sample-corrupted.test.json.gz",
+   "sha256": "bac1ab414a5b0db9c55298bd0f73c0bb636f23a98a103a3fc2568fa319865e1a",
+   "sizeBytes": 11285
+  },
+  {
+   "path": "grader/references/short/cfpb-closing-disclosure-filled-sample.test.json.gz",
+   "sha256": "66ececa2d7b6d57c3b9b2770d837a3211841e00cc642006a2107be44dbad4c2d",
+   "sizeBytes": 14176
+  },
+  {
+   "path": "grader/references/short/cfpb-closing-disclosure-h25e-corrupted.test.json.gz",
+   "sha256": "4c890fd94f3f4b0dd09d12ab044897bb5a57122e796929858ad822966f81aa95",
+   "sizeBytes": 10454
+  },
+  {
+   "path": "grader/references/short/cfpb-closing-disclosure-h25e.test.json.gz",
+   "sha256": "b6dfe97e9bdea6699d7d76a5743fdafb8a5bb5ddf0861b4424d4db7cf05c11ba",
+   "sizeBytes": 12681
+  },
+  {
+   "path": "grader/references/short/cfpb-closing-disclosure-h25f-corrupted.test.json.gz",
+   "sha256": "37bc4e336cb720635213f7b2888d4a4998365dca1f37f55f3e2c008ec96df69f",
+   "sizeBytes": 8206
+  },
+  {
+   "path": "grader/references/short/cfpb-closing-disclosure-h25f.test.json.gz",
+   "sha256": "c8f74d6150a49b08316946673df2badcb89facde99a923f68890abdb531589fc",
+   "sizeBytes": 8632
+  },
+  {
+   "path": "grader/references/short/dc-pepco-residential-bill.test.json.gz",
+   "sha256": "52330c18dc92fa821cd0dbbe91eaf0dd7a794d4b40a9a7930ee7fcde0b538c52",
+   "sizeBytes": 5405
+  },
+  {
+   "path": "grader/references/short/dd1155-schedule-continuation-0002.test.json.gz",
+   "sha256": "48376f13f37bf699ad3ce368bc6f0e90d653f2e027774fbd5f0fd21ca757a8a6",
+   "sizeBytes": 6251
+  },
+  {
+   "path": "grader/references/short/dd1155-schedule-continuation-0008.test.json.gz",
+   "sha256": "f25747132001dd9e1caa74324e2960f5db35247254bd6c85f45dfe64eed7bb12",
+   "sizeBytes": 6754
+  },
+  {
+   "path": "grader/references/short/fidelity-0002-sample.test.json.gz",
+   "sha256": "06cd5d2e64507c0534d061b2348c880329a85b0d48d12121700b2812a7c90487",
+   "sizeBytes": 11202
+  },
+  {
+   "path": "grader/references/short/fort-bend-operativeiq-invoice.test.json.gz",
+   "sha256": "914afd0a8536fe1f1d063bf71dfb921ee198d22ec79e24b32812959b50765e6e",
+   "sizeBytes": 6609
+  },
+  {
+   "path": "grader/references/short/golden-corral-receipt-refugio-county-auditor.test.json.gz",
+   "sha256": "d17dc1e9d1e67d4ddfc318f8fb0ba6bddcb9c8f2f3aa370bc475ca8cc5ecde79",
+   "sizeBytes": 5068
+  },
+  {
+   "path": "grader/references/short/grafton-isotrope-invoice-19503.test.json.gz",
+   "sha256": "4cbb4a5db996646df4421cd51bbdb8bdc1dbceaaa15951b9995c249cb9acdc4c",
+   "sizeBytes": 6627
+  },
+  {
+   "path": "grader/references/short/gsa-mas-it-labor-0004.test.json.gz",
+   "sha256": "1bad6f5d016f092c0322cf41547e5d97e2f01ee4ddd2f0740cabc5b2d63a2909",
+   "sizeBytes": 8465
+  },
+  {
+   "path": "grader/references/short/gsa-mas-it-labor-0020.test.json.gz",
+   "sha256": "92552e9b0e6ce0e0335e0a547570802ca2475471f421a85698fdf85f8a1318e7",
+   "sizeBytes": 8548
+  },
+  {
+   "path": "grader/references/short/h5filing-45659-1.test.json.gz",
+   "sha256": "fb50bf717a61cefbf3f1e253dfb303ecd2ecb2aed3b82e8ccfe2e5c8e3b06385",
+   "sizeBytes": 9973
+  },
+  {
+   "path": "grader/references/short/h5filing-45884-1.test.json.gz",
+   "sha256": "732fb3216be7189d38cf066d480e0b1e3d07fdd43f9751b34d307df39a8ccc67",
+   "sizeBytes": 9722
+  },
+  {
+   "path": "grader/references/short/h5filing-45887-1.test.json.gz",
+   "sha256": "86d290caa86bc5653a254df484587201d468b31971b5988e27349225bec5dd42",
+   "sizeBytes": 9773
+  },
+  {
+   "path": "grader/references/short/h5filing-45919-1.test.json.gz",
+   "sha256": "23e78c9358f508eb1fc453539c04862b5c8b1324fd5df1b62d263c102dcde754",
+   "sizeBytes": 9990
+  },
+  {
+   "path": "grader/references/short/h5filing-46302-1.test.json.gz",
+   "sha256": "d23a24389b346ca2eb3377e0af3b001053d0dc24f60fae1da8a0d6c10f0d664f",
+   "sizeBytes": 10333
+  },
+  {
+   "path": "grader/references/short/h5filing-46383-1.test.json.gz",
+   "sha256": "dfd924a004c8bfbf20e6a9aa73f18e454326439399ea7fd6c00e4cb692a79c16",
+   "sizeBytes": 9650
+  },
+  {
+   "path": "grader/references/short/h5filing-46384-1.test.json.gz",
+   "sha256": "c2262622abfa3703cc2d276631b9f3b817e51c2bc300cb52a65ca24eb4b71c53",
+   "sizeBytes": 9636
+  },
+  {
+   "path": "grader/references/short/h5filing-46780-1.test.json.gz",
+   "sha256": "60168c5ff7dc4cf1c6766982dc2e7ca58662f35022d365e15921390a1f14da6b",
+   "sizeBytes": 9616
+  },
+  {
+   "path": "grader/references/short/h5filing-47175-1.test.json.gz",
+   "sha256": "9a42f969fc07ecd0605a673ef33cdc72c54adeaf5d60d07fa5d75a4fdc55ab08",
+   "sizeBytes": 9831
+  },
+  {
+   "path": "grader/references/short/h5filing-48982-1.test.json.gz",
+   "sha256": "e3c0e6deabfd8eeb16d603abd67d9f812df35545c1f8a6b7ad64fb0b793f2cc0",
+   "sizeBytes": 9854
+  },
+  {
+   "path": "grader/references/short/h5filing-49070-1.test.json.gz",
+   "sha256": "271851fa945d406215abe51948198d95ed8835980005249387fa9395d7d7741d",
+   "sizeBytes": 9771
+  },
+  {
+   "path": "grader/references/short/h5filing-50745-2.test.json.gz",
+   "sha256": "7068a8e3029cc0abccf046d010ae30ffaf56d5df659917ce8470fc204fe3980d",
+   "sizeBytes": 9902
+  },
+  {
+   "path": "grader/references/short/h5filing-66006-1.test.json.gz",
+   "sha256": "fb8377cee8e3e2b01475164e8251ff6f0e8fbb48f34e43aa2017ca55f2ff40d3",
+   "sizeBytes": 9824
+  },
+  {
+   "path": "grader/references/short/h9-53-1621-1656.test.json.gz",
+   "sha256": "8dea17d5e07e842119e7c795e18613e73de12bf874786fc9c10e0b8cae0e965d",
+   "sizeBytes": 9159
+  },
+  {
+   "path": "grader/references/short/h9-53-2119-2144.test.json.gz",
+   "sha256": "7d282fe27b877ffdd1f18094f11185324f8297b1f69e900e25a8372a20a3d4ed",
+   "sizeBytes": 9225
+  },
+  {
+   "path": "grader/references/short/h9-53-23-23.test.json.gz",
+   "sha256": "a2355c884c15aa2518c8b2c0f065be90339cbaa7dc681b1550e6a27246b8746a",
+   "sizeBytes": 8971
+  },
+  {
+   "path": "grader/references/short/h9-53-24-24.test.json.gz",
+   "sha256": "268d6226cb223c4aa437977f50e383d64a681c24286e22e0fbea4af603288a61",
+   "sizeBytes": 9085
+  },
+  {
+   "path": "grader/references/short/h9-53-30-30.test.json.gz",
+   "sha256": "900e4ce9b68e02856dd2e4d97cf0798b2f2f5439cc9e51b5798b033b171121d1",
+   "sizeBytes": 9112
+  },
+  {
+   "path": "grader/references/short/h9-53-31-31.test.json.gz",
+   "sha256": "eaa5b0db52e7b54fbdfbd7e8acc1fd53cd92905ddcf5037aaf182400153cdb5a",
+   "sizeBytes": 9074
+  },
+  {
+   "path": "grader/references/short/h9-53-319-311.test.json.gz",
+   "sha256": "929c3f70248029f5a7f4a9060b3939dd88a34c4dd27d0dcd3ad89bd5bf5380bc",
+   "sizeBytes": 8880
+  },
+  {
+   "path": "grader/references/short/h9-53-32-32.test.json.gz",
+   "sha256": "e082ca2acbdca99a5e6fc1d8614bcdb39cfb87f446f4b262a7144431d9f6d5c7",
+   "sizeBytes": 9060
+  },
+  {
+   "path": "grader/references/short/h9-53-514-1043.test.json.gz",
+   "sha256": "8ed593c97a96d0f5e4926bb723c76a275170c4bc7e2b1c460f4dbc848eb1616d",
+   "sizeBytes": 9417
+  },
+  {
+   "path": "grader/references/short/h9-53-59-60.test.json.gz",
+   "sha256": "100be2ccf3107b9edbe08890909aec234f58e146e6c06c500dbbe7925aacb382",
+   "sizeBytes": 9177
+  },
+  {
+   "path": "grader/references/short/h9-53-7226-7240.test.json.gz",
+   "sha256": "c2c9e8577dc91b921c5fbb1eb7b5854793ba2fc4c4c41949a25bcb84841e3e43",
+   "sizeBytes": 9159
+  },
+  {
+   "path": "grader/references/short/h9-53-7234-7248.test.json.gz",
+   "sha256": "14151e295e26157cbf551ac498cd5cb60bad5ed7a0d8d3ad52a8451d7d60ec4b",
+   "sizeBytes": 9142
+  },
+  {
+   "path": "grader/references/short/h9-53-7239-7253.test.json.gz",
+   "sha256": "91a1680be7e41d989cdb0a9d2891c6136cfcf9866544cd2e2d7b73aa5866c875",
+   "sizeBytes": 9111
+  },
+  {
+   "path": "grader/references/short/h9-53-9349-9509.test.json.gz",
+   "sha256": "a16cf398dbc78192a340af99440ded4a87765dbbc2b156d2e7150764c9754ad3",
+   "sizeBytes": 8922
+  },
+  {
+   "path": "grader/references/short/h9-53-9386-9545.test.json.gz",
+   "sha256": "13203d81d0f945fa5f2e485a1d618b26b70ca4ae68280aae70d9e78fb4658c73",
+   "sizeBytes": 8804
+  },
+  {
+   "path": "grader/references/short/hingham-grainger-invoice.test.json.gz",
+   "sha256": "c7743131ae10d790d9c7921d1189eec369fbdf00afb12232340018a6d90798de",
+   "sizeBytes": 6441
+  },
+  {
+   "path": "grader/references/short/hingham-lowes-receipt.test.json.gz",
+   "sha256": "828fb2d39109a54acdbd450faa47a6a9b4e6455586871be39b4f85a9e171b8fb",
+   "sizeBytes": 5464
+  },
+  {
+   "path": "grader/references/short/hingham-wbmason-invoice.test.json.gz",
+   "sha256": "d02e22d56cc9d7759391f335231c0ebbb8fecb9daca3664064c52a3c021f8cd7",
+   "sizeBytes": 6564
+  },
+  {
+   "path": "grader/references/short/lancaster-county-ne-requisition-po-husker-steel-corrupted.test.json.gz",
+   "sha256": "772ee65f1184ff82bdcdaaf3eaad8de347ad2921dded2c48d492dd18b878f2e1",
+   "sizeBytes": 5614
+  },
+  {
+   "path": "grader/references/short/lancaster-county-ne-requisition-po-husker-steel.test.json.gz",
+   "sha256": "208999206f9a855b72b68948adbd740df42700b9eb4e78ac1cf0f8b00155e7e7",
+   "sizeBytes": 6321
+  },
+  {
+   "path": "grader/references/short/mcdonalds-receipt-chicago-documentcloud.test.json.gz",
+   "sha256": "a97912fbb77eef02a16cb98bd764c47a41dc66f23a5213907b7a50b6348a4b05",
+   "sizeBytes": 5574
+  },
+  {
+   "path": "grader/references/short/mission-tx-tyler-invoice.test.json.gz",
+   "sha256": "2e357f2eea490e7e8f169f7a3ffdd66a5ceef8747cc5de06a9d98eb479ada5ad",
+   "sizeBytes": 7340
+  },
+  {
+   "path": "grader/references/short/ms-medicaid-ra-adjustments-corrupted.test.json.gz",
+   "sha256": "9709a8d3bb7394f2bfbd6bef14da4072d97933d3d708575ea3c1b62cf475d586",
+   "sizeBytes": 3961
+  },
+  {
+   "path": "grader/references/short/ms-medicaid-ra-adjustments.test.json.gz",
+   "sha256": "9a3642f06fa7287016610e8916cc591509eb5da0d815cae46e5112cd168605f5",
+   "sizeBytes": 4599
+  },
+  {
+   "path": "grader/references/short/ms-medicaid-ra-paid-denied-claims-corrupted.test.json.gz",
+   "sha256": "65a6ba2e0e0cfba7f1c7746c547f3de020d0d733c9777bbc04eafcdbae5f6587",
+   "sizeBytes": 4863
+  },
+  {
+   "path": "grader/references/short/ms-medicaid-ra-paid-denied-claims.test.json.gz",
+   "sha256": "8a1e3dfc5c33d8e0179fbcf5e763f06699af0141a752acb6dee840dd3ad8e5e3",
+   "sizeBytes": 6238
+  },
+  {
+   "path": "grader/references/short/nport-bullfinch-fund-inc.test.json.gz",
+   "sha256": "162e0670a010df0ab13a25a99df7bec500ae216c5a7fcd7fc43ad91b8933a17f",
+   "sizeBytes": 14697
+  },
+  {
+   "path": "grader/references/short/nport-gabelli-growth-fund-2025q4.test.json.gz",
+   "sha256": "fdb1725f9468e80bdc8e23879b7057eb5f026cbbdf7d8ed2c7d80c5016167df6",
+   "sizeBytes": 14912
+  },
+  {
+   "path": "grader/references/short/nport-oak-associates-funds.test.json.gz",
+   "sha256": "26105752450f42f25b8c6ae897171fc7716851b38a9fe1704a25467769522d79",
+   "sizeBytes": 14336
+  },
+  {
+   "path": "grader/references/short/oklahoma-county-purchase-order-avl-systems-corrupted.test.json.gz",
+   "sha256": "9fcab101aaf10e42be3fef172e47b8011ae99599d682deba1e04369ed882028b",
+   "sizeBytes": 5750
+  },
+  {
+   "path": "grader/references/short/oklahoma-county-purchase-order-avl-systems.test.json.gz",
+   "sha256": "2224dfdde60838bdf6c9fdc5f350b7ef092bc988c9b9517d7ef8f8f01b691f0d",
+   "sizeBytes": 6157
+  },
+  {
+   "path": "grader/references/short/p18-28-1547.test.json.gz",
+   "sha256": "ee5b1b89faeb9dd82a4f7b5f6864e3eb44bd73330c86bf0fa9bf4728314a74fe",
+   "sizeBytes": 10684
+  },
+  {
+   "path": "grader/references/short/p18-28-21-77.test.json.gz",
+   "sha256": "c8ff374f7c13d95cee2bbf14bace5c90f08ce6aa63891fe687f185b2fe0136c0",
+   "sizeBytes": 10450
+  },
+  {
+   "path": "grader/references/short/p18-28-35-39.test.json.gz",
+   "sha256": "16f1fccf11c395e0a790a4be894b172d863f3cc87a248ecfebe318a24543ec64",
+   "sizeBytes": 10799
+  },
+  {
+   "path": "grader/references/short/p18-28-43-44.test.json.gz",
+   "sha256": "bc936685ebaf105169c4981754afddf604d1e8f2d1877a05b1a725df0c06363f",
+   "sizeBytes": 10413
+  },
+  {
+   "path": "grader/references/short/p18-28-44-45.test.json.gz",
+   "sha256": "e3cc07af4ac8018e468eaa10a27ec6686bec94ca28ad7f0396ce11f97d46b3a7",
+   "sizeBytes": 10482
+  },
+  {
+   "path": "grader/references/short/p18-28-50-51.test.json.gz",
+   "sha256": "4dae320dce950ed14e3bf0873d3d18415d497e94b9125a6253ad59e9f8dcda32",
+   "sizeBytes": 10562
+  },
+  {
+   "path": "grader/references/short/p18-28-52-53.test.json.gz",
+   "sha256": "26800303e3afa288f13f012b4b9864e7fd72574450fc5f6c98cfd2e0be58e0f4",
+   "sizeBytes": 10526
+  },
+  {
+   "path": "grader/references/short/p18-28-54-55.test.json.gz",
+   "sha256": "bb46065ab0fc2cdb05f00578c19aa67bd8cc97bc4f7bba08be1ead231e0bcc26",
+   "sizeBytes": 10116
+  },
+  {
+   "path": "grader/references/short/p18-28-55-56.test.json.gz",
+   "sha256": "99fe5f4b0da25324298705714bc061d49c6071a1042d7e756dffa0f04e48757d",
+   "sizeBytes": 10386
+  },
+  {
+   "path": "grader/references/short/p18-28-56-57.test.json.gz",
+   "sha256": "d397eb431472606231a343004ba2d7bd62846ffe20d0bcf0d6c1e687490c46ce",
+   "sizeBytes": 10187
+  },
+  {
+   "path": "grader/references/short/p18-28-62-62.test.json.gz",
+   "sha256": "2f708fad476f5a96f31d7b973f119db236cf268943f5187d3b68523c6f3a1467",
+   "sizeBytes": 10372
+  },
+  {
+   "path": "grader/references/short/p4-27-51022-74198.test.json.gz",
+   "sha256": "97167491bdda2c777c4d7304b7dc8d2ac3b36afb7a3383539ef2088b037a00b7",
+   "sizeBytes": 8407
+  },
+  {
+   "path": "grader/references/short/p4-27-51094-74234.test.json.gz",
+   "sha256": "e635382e1e308e6871c0183f1303cf62fedd60c2ada4795d414bd5b7b6bee63d",
+   "sizeBytes": 8449
+  },
+  {
+   "path": "grader/references/short/p4-27-51220-74625.test.json.gz",
+   "sha256": "3f5180787c25558867bc2974c8970a4cd8e570095c8cb60f9276c576c4e313cd",
+   "sizeBytes": 8452
+  },
+  {
+   "path": "grader/references/short/p4-27-51300-74665.test.json.gz",
+   "sha256": "af957a814ec918c46d353b2997bff7202a14870f82a489fdedfd524222e53fc2",
+   "sizeBytes": 7976
+  },
+  {
+   "path": "grader/references/short/p4-27-51318-74674.test.json.gz",
+   "sha256": "866ed1ba08e699c408c1155d699fa4c6fbf66a74845b4183b58ff3ba57f9ebc3",
+   "sizeBytes": 8103
+  },
+  {
+   "path": "grader/references/short/p4-83-199-29.test.json.gz",
+   "sha256": "beb13c09d60afd68af62137fccad38d138386a11b70785beb70171781f868a38",
+   "sizeBytes": 8236
+  },
+  {
+   "path": "grader/references/short/p4-83-201-30.test.json.gz",
+   "sha256": "327a9535bbc403f9e6c62e10153ffc9f550d8221a91fe909f7582c392b97a5c7",
+   "sizeBytes": 8322
+  },
+  {
+   "path": "grader/references/short/p4-83-211-35.test.json.gz",
+   "sha256": "ae61b842f3d56df2f14353a55e5531360ebbe84075f66178f108e78c7f6bfc28",
+   "sizeBytes": 8124
+  },
+  {
+   "path": "grader/references/short/p4-83-433-147.test.json.gz",
+   "sha256": "3b2fb7a5336b99ff93dc229bc41806ca1ca58df96ab594ba8b5b39dc2063c250",
+   "sizeBytes": 7979
+  },
+  {
+   "path": "grader/references/short/p4-83-443-152.test.json.gz",
+   "sha256": "016181d92f2090948cfe92de15018c6553a10a609263a157dd90efb6ce187a65",
+   "sizeBytes": 7781
+  },
+  {
+   "path": "grader/references/short/p4-83-449-155.test.json.gz",
+   "sha256": "1fd798c2e158a032fb30ab311e034e8a8db9ea00c2dec8e0a8c0160db2db82e1",
+   "sizeBytes": 8514
+  },
+  {
+   "path": "grader/references/short/p4-83-457-159.test.json.gz",
+   "sha256": "eb6f959b4ae8ca83588ac65f52384999a4d64701dccc072d734d4206b0428e08",
+   "sizeBytes": 7856
+  },
+  {
+   "path": "grader/references/short/p4-83-631-246.test.json.gz",
+   "sha256": "bcc741254f749cc7fdba581eddf59a56ecae48f152a582d1c88bbff532fd495b",
+   "sizeBytes": 8023
+  },
+  {
+   "path": "grader/references/short/p4-83-693-277.test.json.gz",
+   "sha256": "35bba70ff921b258d148e378c6cc3c40b89e5f57aa6628f0ac32201d00710090",
+   "sizeBytes": 7807
+  },
+  {
+   "path": "grader/references/short/p4-historical-single-signature83-10963-5480.test.json.gz",
+   "sha256": "c429b4b619fa05ba3914e6addc59405679278850f532879c0e8ed7e90cd80017",
+   "sizeBytes": 7462
+  },
+  {
+   "path": "grader/references/short/p4-historical-single-signature83-223-41.test.json.gz",
+   "sha256": "dad5f605265d6cc889032e9f95b36a4fef4651bcded62a623b359900b8603d51",
+   "sizeBytes": 7772
+  },
+  {
+   "path": "grader/references/short/p4-historical-single-signature83-257-58.test.json.gz",
+   "sha256": "743a31d218c0eae21a25eb27b82179533bbf9fee60e4a82d3615a7dd3fa2d3ef",
+   "sizeBytes": 8457
+  },
+  {
+   "path": "grader/references/short/passcoag-2020-w2-p0002-r1.test.json.gz",
+   "sha256": "c7c257ac1c3bc5638efd5ddfb65c0289826c48b241291ead3c54da3871b090f9",
+   "sizeBytes": 5117
+  },
+  {
+   "path": "grader/references/short/passcoag-2020-w2-p0002-r2.test.json.gz",
+   "sha256": "487c0e31e6c0d49ded1e0e5ed362700b75e8927c7f94f222df2b7b1fe01e81e3",
+   "sizeBytes": 4595
+  },
+  {
+   "path": "grader/references/short/passcoag-2020-w2-p0002-r3.test.json.gz",
+   "sha256": "65d7b8563d5ef723535f715ee807c3022757eabec86b9061add3c0cfdd676ba7",
+   "sizeBytes": 4660
+  },
+  {
+   "path": "grader/references/short/passcoag-2020-w2-p0002-r4.test.json.gz",
+   "sha256": "1c27a0a8a1ccbff93e8823b335ebd067f37cb9028a2d3f086fbaf694239eb224",
+   "sizeBytes": 4689
+  },
+  {
+   "path": "grader/references/short/passcoag-2020-w2-p0003-r1.test.json.gz",
+   "sha256": "8eba1549108043bfce18b6ed052faddda39925faa478377291005a92327202ca",
+   "sizeBytes": 4670
+  },
+  {
+   "path": "grader/references/short/passcoag-2020-w2-p0003-r2.test.json.gz",
+   "sha256": "afe8723d7b4f90c7b529178c04f89237a23c88f6a65ce71c9391d73369de8063",
+   "sizeBytes": 4540
+  },
+  {
+   "path": "grader/references/short/passcoag-2020-w2-p0003-r3.test.json.gz",
+   "sha256": "a96638475a34c10880b74302b335e12c16f07a00b563879384325b2f4be74d5a",
+   "sizeBytes": 4512
+  },
+  {
+   "path": "grader/references/short/passcoag-2020-w2-p0003-r4.test.json.gz",
+   "sha256": "24c6949ae7f211093cabbb243d124b3fb3efa9ca3664be2ce127c08c60a1b155",
+   "sizeBytes": 4606
+  },
+  {
+   "path": "grader/references/short/passcoag-2020-w2-p0004-r1.test.json.gz",
+   "sha256": "0027fcd96b04c680b53aced215a86b25d4b3c66d816fedec4bfe9eac8d5f9b17",
+   "sizeBytes": 4825
+  },
+  {
+   "path": "grader/references/short/passcoag-2020-w2-p0004-r2.test.json.gz",
+   "sha256": "acd07ef27435b5071d93c8bcd8af6654c168991112d99d724af72d7e5bca635e",
+   "sizeBytes": 4631
+  },
+  {
+   "path": "grader/references/short/passcoag-2020-w2-p0004-r3.test.json.gz",
+   "sha256": "24c02dafb60bfd60bb811199374468fcd6afd00ad32d087358ad31b1690e50c0",
+   "sizeBytes": 4617
+  },
+  {
+   "path": "grader/references/short/passcoag-2020-w2-p0004-r4.test.json.gz",
+   "sha256": "d8adfde5465cf9abb1153d94fa6dbb3ee3cf3ffa4e035ffbb051a56e72fd5b0b",
+   "sizeBytes": 4660
+  },
+  {
+   "path": "grader/references/short/passcoag-2020-w2-p0005-r1.test.json.gz",
+   "sha256": "02843e408a957cd7b26c3317786cdad573bfea811ca98bfdce1f01b590950576",
+   "sizeBytes": 4639
+  },
+  {
+   "path": "grader/references/short/passcoag-2020-w2-p0005-r2.test.json.gz",
+   "sha256": "0c36ec21407a26d343941546c5e9dca79367a982399e1ee929c0f4908a0579e4",
+   "sizeBytes": 4615
+  },
+  {
+   "path": "grader/references/short/passcoag-2020-w2-p0005-r3.test.json.gz",
+   "sha256": "2989fa91e4ca57ee4951cc794b003f55a9193f828d36a96afeef258a99ad5ba4",
+   "sizeBytes": 4635
+  },
+  {
+   "path": "grader/references/short/passcoag-2020-w2-p0005-r4.test.json.gz",
+   "sha256": "7da983f7b03396b3e1b6d8c506badada85836d192bba09fc2da5c750af742cac",
+   "sizeBytes": 4639
+  },
+  {
+   "path": "grader/references/short/passcoag-2020-w2-p0006-r1.test.json.gz",
+   "sha256": "8048064f41a9f4f0567b2b57c908b6d968b3ad93b97664932ead790c1d059dbd",
+   "sizeBytes": 4639
+  },
+  {
+   "path": "grader/references/short/passcoag-2020-w2-p0006-r2.test.json.gz",
+   "sha256": "e1ceb5d460a5f9d8e47dc4631b87a9893935c718667ac424dd43f8cb490f2c27",
+   "sizeBytes": 4839
+  },
+  {
+   "path": "grader/references/short/passcoag-2020-w2-p0006-r3.test.json.gz",
+   "sha256": "03f0dcdb71a13c5ef619a8e1a26c9d21dadc5765ae0cd89c2bdd12c72462befe",
+   "sizeBytes": 4649
+  },
+  {
+   "path": "grader/references/short/passcoag-2020-w2-p0006-r4.test.json.gz",
+   "sha256": "82dd6cf80bfca48e805f5d2f318a0f4a3ef34320ddeca271b4cb840ae25ece40",
+   "sizeBytes": 4653
+  },
+  {
+   "path": "grader/references/short/pershing-0001.test.json.gz",
+   "sha256": "efdef32d2789b090f881252d7a51eccc48bdd0117dee794779e255ec91741af9",
+   "sizeBytes": 18365
+  },
+  {
+   "path": "grader/references/short/ppl-two-bill-example.test.json.gz",
+   "sha256": "0c358a04383b97aa86980c21eef42b2527358619b83cda761c6447c506d7d4d2",
+   "sizeBytes": 5492
+  },
+  {
+   "path": "grader/references/short/real-clinton-property-25-11073-corrupted.test.json.gz",
+   "sha256": "317d1af87081c2923322d3fc4d39a341d283a1f2e7fa7b14f5dd4c70e43898ec",
+   "sizeBytes": 9720
+  },
+  {
+   "path": "grader/references/short/real-clinton-property-25-11073.test.json.gz",
+   "sha256": "f8ffba1821c12927d26d0b7be0cfdecf16d4e46a5a54d9b02d3a3ac6f56ebc16",
+   "sizeBytes": 6894
+  },
+  {
+   "path": "grader/references/short/real-franklin-aug-2025.test.json.gz",
+   "sha256": "03b000c8196b247d75b0d4afb6328bffee64f209367fb0e931a61ac27f624603",
+   "sizeBytes": 28298
+  },
+  {
+   "path": "grader/references/short/real-franklin-nov-2025.test.json.gz",
+   "sha256": "b78c3b6fd912e2a3ee9eb86b8a0f4b557015d801a78d7f5117f7a6aeadcadff8",
+   "sizeBytes": 23925
+  },
+  {
+   "path": "grader/references/short/real-wyo-goshen-2024.test.json.gz",
+   "sha256": "0d164aafd17ee924b1178bf5ff9e49b74b14697c677ebdc3ec58a881c36bf9f6",
+   "sizeBytes": 14699
+  },
+  {
+   "path": "grader/references/short/real-wyo-niobrara-2024.test.json.gz",
+   "sha256": "928a7169fd7e0e8225a34d2fbc0f8fe135ecc84d1fda602fd00454dd8839862b",
+   "sizeBytes": 6259
+  },
+  {
+   "path": "grader/references/short/real-wyo-weston-2024.test.json.gz",
+   "sha256": "3a0952c7ec527cb06a5326717e12dfdcddc0d8aa1f178adc38cfe3eb2f45c85a",
+   "sizeBytes": 9007
+  },
+  {
+   "path": "grader/references/short/redacted-2007-nissan-murano-professional-valuation.test.json.gz",
+   "sha256": "8f08955afaabafe4d63710769563de579ba6cc601382f462cbd30e8d2da535f2",
+   "sizeBytes": 16277
+  },
+  {
+   "path": "grader/references/short/roger-winfield-scott-foundation-inc-2009-580655183-p0023.test.json.gz",
+   "sha256": "6bdd52744c121d742d75b64c0060f9f34d66a89c9b68af17f96ee28635e396aa",
+   "sizeBytes": 10067
+  },
+  {
+   "path": "grader/references/short/roger-winfield-scott-foundation-inc-2009-580655183-p0024.test.json.gz",
+   "sha256": "52560db82d47b4636cf1e7b566597118381f44af8eccd1b6964d38ba343a379b",
+   "sizeBytes": 10211
+  },
+  {
+   "path": "grader/references/short/roger-winfield-scott-foundation-inc-2009-580655183-p0025.test.json.gz",
+   "sha256": "80d66f3043b4050b28a6542cd27344663d7903d76c82877a2e05fa5f4a71e321",
+   "sizeBytes": 7636
+  },
+  {
+   "path": "grader/references/short/sched-i-after-violence-project-ty2024.test.json.gz",
+   "sha256": "1fb0032264905aad4daf5f56244159029f2a2fa46da276eefea8b5cde393faf0",
+   "sizeBytes": 3290
+  },
+  {
+   "path": "grader/references/short/sched-i-idaho-humanities-council-inc-ty2023.test.json.gz",
+   "sha256": "cb7125ee489e7f8d05370ed04df9708cfe44933086bc1492d9fa170130b065f2",
+   "sizeBytes": 3652
+  },
+  {
+   "path": "grader/references/short/sched-i-rotary-club-ty2024.test.json.gz",
+   "sha256": "92f1695712a1ea7b1ab2822ed302d460492a9e8d8d102b855f6ef9c6ca8e98f8",
+   "sizeBytes": 3249
+  },
+  {
+   "path": "grader/references/short/sched-i-the-women-s-foundation-of-colorado-inc-ty2024.test.json.gz",
+   "sha256": "6257491537c5cb8652ecad39aea06f6491c5f437489cd1b64706b87765210d16",
+   "sizeBytes": 30900
+  },
+  {
+   "path": "grader/references/short/sec-13f-0009-coatue-management.test.json.gz",
+   "sha256": "9862f90358fc2c90fb14bd3af6b0b54b36b85aa95729ce1a24fa14de94ef5824",
+   "sizeBytes": 44455
+  },
+  {
+   "path": "grader/references/short/sec-13f-0019-soros-fund-management.test.json.gz",
+   "sha256": "f012d4094ee2cb011e3556438d804f3185f6e3ca494883c9b6b43a6726d37e33",
+   "sizeBytes": 70243
+  },
+  {
+   "path": "grader/references/short/southampton-ny-york-env-invoice.test.json.gz",
+   "sha256": "a821a213086d62286a1274667056144901cfafbd2275174e56f7ce6ee17186d5",
+   "sizeBytes": 6819
+  },
+  {
+   "path": "grader/references/short/stephenville-axon-invoice.test.json.gz",
+   "sha256": "8e9ca5884cbac8c0cb4760b4f0bb88cdcd820e8926402a833ee10d4c1f9528a5",
+   "sizeBytes": 12511
+  },
+  {
+   "path": "grader/references/short/texas-facilities-commission-purchase-order-shelton-keller-corrupted.test.json.gz",
+   "sha256": "a423eba0952896bf8995673aead5ab261e75605c0020ada67efc1f1e2e11da1b",
+   "sizeBytes": 6348
+  },
+  {
+   "path": "grader/references/short/texas-facilities-commission-purchase-order-shelton-keller.test.json.gz",
+   "sha256": "8d72971a23f91364f9a6ebabd97f88e128c4cd8876bff2085d95f670823ebcbb",
+   "sizeBytes": 7071
+  },
+  {
+   "path": "grader/references/short/ti-spec-sheet-ne555-timer-corrupted.test.json.gz",
+   "sha256": "26994fa842487356b73edccac4406db76b382546a40f3ec43fa457f6ced808cb",
+   "sizeBytes": 5701
+  },
+  {
+   "path": "grader/references/short/ti-spec-sheet-ne555-timer.test.json.gz",
+   "sha256": "0d4560efea19b08e9ebedff26e28dd9d8f111bff675432f77bcf963d68e5c385",
+   "sizeBytes": 7269
+  },
+  {
+   "path": "grader/references/short/uillinois-rate-card-carpool-2024-corrupted.test.json.gz",
+   "sha256": "ce530e90e537b082c12d569873bb9c8a35cfd44b7150bc7d778177d69fcab531",
+   "sizeBytes": 5155
+  },
+  {
+   "path": "grader/references/short/uillinois-rate-card-carpool-2024.test.json.gz",
+   "sha256": "1f71317d73802edae3d6ae2f3efadf5dda5f7971ba91cac562bbc930ac72c8dc",
+   "sizeBytes": 5874
+  },
+  {
+   "path": "grader/references/short/utah-fleet-rate-schedule-fy2024-corrupted.test.json.gz",
+   "sha256": "7a0e8f572d4da7a0098458fbead4b2a247af03e5024fdfb1a504eb47f1c935fc",
+   "sizeBytes": 6435
+  },
+  {
+   "path": "grader/references/short/utah-fleet-rate-schedule-fy2024.test.json.gz",
+   "sha256": "ba3cdcb6613fde32504160edbd1e13b13d4dd1d4e5f1e433323b9a725c2838b6",
+   "sizeBytes": 8500
+  },
+  {
+   "path": "grader/references/short/viega-price-list-propress-2026-corrupted.test.json.gz",
+   "sha256": "b6c37c9e07d38ba9fab31c9bafb3afa81b212c8da56c94a021088aa1ceaa777b",
+   "sizeBytes": 21137
+  },
+  {
+   "path": "grader/references/short/w-1-9-258-260.test.json.gz",
+   "sha256": "3ad92b79d62fa849d54d7e8e9612a29290f7a718cb915aa7dd9379d92e305612",
+   "sizeBytes": 9688
+  },
+  {
+   "path": "grader/references/short/w-1-9-260-262.test.json.gz",
+   "sha256": "7bbd16a8ad70998714d8fd8c95c3506657529a2daaaaff97c154401328c944cc",
+   "sizeBytes": 9939
+  },
+  {
+   "path": "grader/references/short/w-1-9-261-263.test.json.gz",
+   "sha256": "1631bc5a2e4bca1214bb1757490200160be169b2c5d2cff207633467b68a962b",
+   "sizeBytes": 9913
+  },
+  {
+   "path": "grader/references/short/we-energies-sample-bill.test.json.gz",
+   "sha256": "45c10935f10ac7fadaf6ea1f479ce7606c596061d22c547506dc2ab964286b9a",
+   "sizeBytes": 5497
+  },
+  {
+   "path": "grader/references/short/wvwjk73c19p047779-professional-valuation-corrupted.test.json.gz",
+   "sha256": "be6a1b5b374b974185578ee18764fb60f2578ab5e6d04675b6ad2b9c3b08e9c7",
+   "sizeBytes": 12102
+  },
+  {
+   "path": "grader/references/short/wvwjk73c19p047779-professional-valuation.test.json.gz",
+   "sha256": "35ac8d211c1e41b1319b6b76af4b8c76bb4ae7ddea74631658591387a53b4f73",
+   "sizeBytes": 14329
+  },
+  {
+   "path": "grader/references/short/yv4952bl2c1140915-professional-valuation-corrupted.test.json.gz",
+   "sha256": "721e728cc525c1c4a370989d917927a0da629753713bb0a2c64a37746f0f662c",
+   "sizeBytes": 11679
+  },
+  {
+   "path": "grader/references/short/yv4952bl2c1140915-professional-valuation.test.json.gz",
+   "sha256": "e69bf3cbc868fff3258066a5566f356c9c676a988459c070f716b8b39a55acb0",
+   "sizeBytes": 13391
+  }
+ ]
+}

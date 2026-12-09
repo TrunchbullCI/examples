@@ -1,0 +1,393 @@
+{
+  "datasetRevision": "cf8568882e56774bc550a58e054d88620176eb27",
+  "upstreamCommit": "db98148b2ce14a719dc36d932116e3e6b5cf9ff6",
+  "rows": {
+    "short": 252,
+    "medium": 98,
+    "long": 20
+  },
+  "cases": {
+    "short": 230,
+    "medium": 82,
+    "long": 13
+  },
+  "totalCases": 325,
+  "uniqueSchemas": 63,
+  "referenceBytes": {
+    "compressed": 9796331,
+    "uncompressed": 132368038,
+    "largestUncompressed": 19703531
+  },
+  "documentBytes": 305473145,
+  "limits": {
+    "attachmentBytes": 10000000,
+    "promptCharacters": 50000
+  },
+  "excludedDocuments": [
+    {
+      "document": "docs/long/dd1155_schedule_continuation_0012.pdf",
+      "reasons": [
+        "pdf_over_attachment_limit"
+      ],
+      "pdfBytes": 10232566,
+      "promptCharacters": 14773
+    },
+    {
+      "document": "docs/long/real_ftx_full_corrupted.pdf",
+      "reasons": [
+        "pdf_over_attachment_limit"
+      ],
+      "pdfBytes": 47877537,
+      "promptCharacters": 2425
+    },
+    {
+      "document": "docs/long/real_imedia_full.pdf",
+      "reasons": [
+        "pdf_over_attachment_limit"
+      ],
+      "pdfBytes": 11817422,
+      "promptCharacters": 2084
+    },
+    {
+      "document": "docs/long/real_imedia_full_corrupted.pdf",
+      "reasons": [
+        "pdf_over_attachment_limit"
+      ],
+      "pdfBytes": 59470077,
+      "promptCharacters": 2084
+    },
+    {
+      "document": "docs/long/real_oklahoma_unclaimed_2024.pdf",
+      "reasons": [
+        "pdf_over_attachment_limit"
+      ],
+      "pdfBytes": 14638730,
+      "promptCharacters": 1622
+    },
+    {
+      "document": "docs/long/real_sm0801_eco_full_corrupted.pdf",
+      "reasons": [
+        "pdf_over_attachment_limit"
+      ],
+      "pdfBytes": 15192047,
+      "promptCharacters": 2935
+    },
+    {
+      "document": "docs/long/sec_13f_0010_renaissance_technologies.pdf",
+      "reasons": [
+        "pdf_over_attachment_limit"
+      ],
+      "pdfBytes": 13878589,
+      "promptCharacters": 8982
+    },
+    {
+      "document": "docs/medium/arif-2023.pdf",
+      "reasons": [
+        "schema_over_prompt_limit"
+      ],
+      "pdfBytes": 869542,
+      "promptCharacters": 541029
+    },
+    {
+      "document": "docs/medium/bar-lev-2021.pdf",
+      "reasons": [
+        "schema_over_prompt_limit"
+      ],
+      "pdfBytes": 1371420,
+      "promptCharacters": 549278
+    },
+    {
+      "document": "docs/medium/bar-lev-2022.pdf",
+      "reasons": [
+        "schema_over_prompt_limit"
+      ],
+      "pdfBytes": 1256477,
+      "promptCharacters": 538096
+    },
+    {
+      "document": "docs/medium/bar-lev-2023.pdf",
+      "reasons": [
+        "schema_over_prompt_limit"
+      ],
+      "pdfBytes": 804005,
+      "promptCharacters": 541029
+    },
+    {
+      "document": "docs/medium/bar-lev-2024.pdf",
+      "reasons": [
+        "schema_over_prompt_limit"
+      ],
+      "pdfBytes": 1070575,
+      "promptCharacters": 548041
+    },
+    {
+      "document": "docs/medium/becerra-2021.pdf",
+      "reasons": [
+        "schema_over_prompt_limit"
+      ],
+      "pdfBytes": 1994781,
+      "promptCharacters": 549278
+    },
+    {
+      "document": "docs/medium/becerra-2022.pdf",
+      "reasons": [
+        "schema_over_prompt_limit"
+      ],
+      "pdfBytes": 1725063,
+      "promptCharacters": 538096
+    },
+    {
+      "document": "docs/medium/becerra-2023.pdf",
+      "reasons": [
+        "schema_over_prompt_limit"
+      ],
+      "pdfBytes": 1508979,
+      "promptCharacters": 541029
+    },
+    {
+      "document": "docs/medium/becerra-2024.pdf",
+      "reasons": [
+        "schema_over_prompt_limit"
+      ],
+      "pdfBytes": 1397999,
+      "promptCharacters": 548041
+    },
+    {
+      "document": "docs/medium/bianco-2021.pdf",
+      "reasons": [
+        "schema_over_prompt_limit"
+      ],
+      "pdfBytes": 949976,
+      "promptCharacters": 549278
+    },
+    {
+      "document": "docs/medium/bianco-2022.pdf",
+      "reasons": [
+        "schema_over_prompt_limit"
+      ],
+      "pdfBytes": 782131,
+      "promptCharacters": 538096
+    },
+    {
+      "document": "docs/medium/cabrera-2021.pdf",
+      "reasons": [
+        "schema_over_prompt_limit"
+      ],
+      "pdfBytes": 2831961,
+      "promptCharacters": 549278
+    },
+    {
+      "document": "docs/medium/cabrera-2022.pdf",
+      "reasons": [
+        "schema_over_prompt_limit"
+      ],
+      "pdfBytes": 4905933,
+      "promptCharacters": 538096
+    },
+    {
+      "document": "docs/medium/cabrera-2023.pdf",
+      "reasons": [
+        "schema_over_prompt_limit"
+      ],
+      "pdfBytes": 5127719,
+      "promptCharacters": 541029
+    },
+    {
+      "document": "docs/medium/real_dcd_sumf_full_corrupted.pdf",
+      "reasons": [
+        "pdf_over_attachment_limit"
+      ],
+      "pdfBytes": 11463018,
+      "promptCharacters": 1279
+    },
+    {
+      "document": "docs/medium/real_enotes_deviations_corrupted.pdf",
+      "reasons": [
+        "pdf_over_attachment_limit"
+      ],
+      "pdfBytes": 12207378,
+      "promptCharacters": 1851
+    },
+    {
+      "document": "docs/short/W14-2nd Sub 53269 Revised W14.pdf",
+      "reasons": [
+        "schema_over_prompt_limit"
+      ],
+      "pdfBytes": 2417086,
+      "promptCharacters": 180595
+    },
+    {
+      "document": "docs/short/W14-2nd Sub 55975 Revised W14 ADMIN REVIEWED.pdf",
+      "reasons": [
+        "schema_over_prompt_limit"
+      ],
+      "pdfBytes": 1582082,
+      "promptCharacters": 180595
+    },
+    {
+      "document": "docs/short/W14-52342_W14.pdf",
+      "reasons": [
+        "schema_over_prompt_limit"
+      ],
+      "pdfBytes": 166772,
+      "promptCharacters": 180595
+    },
+    {
+      "document": "docs/short/W14-53632_W14 ADMIN REVIEWED.pdf",
+      "reasons": [
+        "schema_over_prompt_limit"
+      ],
+      "pdfBytes": 837130,
+      "promptCharacters": 180595
+    },
+    {
+      "document": "docs/short/W14-54500_W14 admin reviewed.pdf",
+      "reasons": [
+        "schema_over_prompt_limit"
+      ],
+      "pdfBytes": 175186,
+      "promptCharacters": 180595
+    },
+    {
+      "document": "docs/short/W14-55311_W14 reviewed.pdf",
+      "reasons": [
+        "schema_over_prompt_limit"
+      ],
+      "pdfBytes": 158553,
+      "promptCharacters": 180595
+    },
+    {
+      "document": "docs/short/W14-55711_W14 ADMIN REVIEWED.pdf",
+      "reasons": [
+        "schema_over_prompt_limit"
+      ],
+      "pdfBytes": 230725,
+      "promptCharacters": 180595
+    },
+    {
+      "document": "docs/short/W14-57077_W14.pdf",
+      "reasons": [
+        "schema_over_prompt_limit"
+      ],
+      "pdfBytes": 247981,
+      "promptCharacters": 180595
+    },
+    {
+      "document": "docs/short/W14-57728_W14_REVISED.pdf",
+      "reasons": [
+        "schema_over_prompt_limit"
+      ],
+      "pdfBytes": 395875,
+      "promptCharacters": 180595
+    },
+    {
+      "document": "docs/short/W14-58025_W14 Admin Reviewed.pdf",
+      "reasons": [
+        "schema_over_prompt_limit"
+      ],
+      "pdfBytes": 349104,
+      "promptCharacters": 180595
+    },
+    {
+      "document": "docs/short/W14-58509_W14 2nd sub revised.pdf",
+      "reasons": [
+        "schema_over_prompt_limit"
+      ],
+      "pdfBytes": 1417572,
+      "promptCharacters": 180595
+    },
+    {
+      "document": "docs/short/W14-58549_W14.pdf",
+      "reasons": [
+        "schema_over_prompt_limit"
+      ],
+      "pdfBytes": 755148,
+      "promptCharacters": 180595
+    },
+    {
+      "document": "docs/short/W14-Atascosa SWD Well No. 4 - W-14 (Updated 01.22.2025).pdf",
+      "reasons": [
+        "schema_over_prompt_limit"
+      ],
+      "pdfBytes": 84826,
+      "promptCharacters": 180595
+    },
+    {
+      "document": "docs/short/W2-27-216874_212740.pdf",
+      "reasons": [
+        "schema_over_prompt_limit"
+      ],
+      "pdfBytes": 2469120,
+      "promptCharacters": 77849
+    },
+    {
+      "document": "docs/short/W2-27-217184_213122.pdf",
+      "reasons": [
+        "schema_over_prompt_limit"
+      ],
+      "pdfBytes": 3142777,
+      "promptCharacters": 77849
+    },
+    {
+      "document": "docs/short/W2-27-217314_213200.pdf",
+      "reasons": [
+        "schema_over_prompt_limit"
+      ],
+      "pdfBytes": 2452145,
+      "promptCharacters": 77849
+    },
+    {
+      "document": "docs/short/W2-27-217884_213729.pdf",
+      "reasons": [
+        "schema_over_prompt_limit"
+      ],
+      "pdfBytes": 2749135,
+      "promptCharacters": 77849
+    },
+    {
+      "document": "docs/short/arif-2021.pdf",
+      "reasons": [
+        "schema_over_prompt_limit"
+      ],
+      "pdfBytes": 469372,
+      "promptCharacters": 549278
+    },
+    {
+      "document": "docs/short/arif-2022.pdf",
+      "reasons": [
+        "schema_over_prompt_limit"
+      ],
+      "pdfBytes": 438551,
+      "promptCharacters": 538096
+    },
+    {
+      "document": "docs/short/arif-2024.pdf",
+      "reasons": [
+        "schema_over_prompt_limit"
+      ],
+      "pdfBytes": 547245,
+      "promptCharacters": 548041
+    },
+    {
+      "document": "docs/short/bianco-2024.pdf",
+      "reasons": [
+        "schema_over_prompt_limit"
+      ],
+      "pdfBytes": 593057,
+      "promptCharacters": 548041
+    },
+    {
+      "document": "docs/short/viega_price_list_propress_2026.pdf",
+      "reasons": [
+        "pdf_over_attachment_limit"
+      ],
+      "pdfBytes": 14473328,
+      "promptCharacters": 8837
+    }
+  ],
+  "generatedFiles": {
+    "data/cases.jsonl": "bc9034684cdbd85395d6689b3b10e1c2129a49d3ad766c6df18f72dcb1f3352d",
+    "data/schemas.json": "5fdd7b5dea25338bbeb87caf1020ff4805f3fa3bb671f3417820f332a8666779",
+    "grader/cases.json": "83ec85bc8b917ef93222ca10369def370cb5c431443d5b6098bf337c8df26ffe"
+  }
+}
