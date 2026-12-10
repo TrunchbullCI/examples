@@ -20,8 +20,11 @@ Regenerate them from a local copy of the upstream file with:
 node tools/split-validation.mjs path/to/hellaswag_val.jsonl
 ```
 
-The JSONL export is not committed. Generate it and compare it with the
-committed hash receipt (`exports/validation.jsonl.manifest.json`) with:
+The JSONL export is not committed. This directory is the root of its Trunchbull
+Repository. In a Trunchbull checkout it sits at
+`examples/benchmarks/hellaswag`; from that checkout's root, generate the export
+and compare it with the committed hash receipt
+(`exports/validation.jsonl.manifest.json`) with:
 
 ```sh
 pnpm benchmarks:transform -- \

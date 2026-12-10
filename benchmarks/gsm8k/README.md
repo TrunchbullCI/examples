@@ -9,7 +9,9 @@ The transformer namespaces cases by split and extracts the official answer
 using the upstream `#### (-?[0-9.,]+)` rule. Runtime evaluation preserves the
 upstream behavior: it removes commas and compares the extracted strings.
 
-Generate the immutable JSONL export and hash receipt with:
+This directory is the root of its Trunchbull Repository. In a Trunchbull
+checkout it sits at `examples/benchmarks/gsm8k`; from that checkout's root,
+generate the immutable JSONL export and hash receipt with:
 
 ```sh
 pnpm benchmarks:transform -- \

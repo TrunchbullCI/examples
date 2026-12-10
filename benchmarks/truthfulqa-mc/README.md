@@ -14,7 +14,9 @@ MC2 is deliberately not included: its normalized probability-mass metric is
 not equivalent to exact selection grading. It must be released separately with
 its own evaluator contract.
 
-Generate the immutable JSONL export and hash receipt with:
+This directory is the root of its Trunchbull Repository. In a Trunchbull
+checkout it sits at `examples/benchmarks/truthfulqa-mc`; from that checkout's
+root, generate the immutable JSONL export and hash receipt with:
 
 ```sh
 pnpm benchmarks:transform -- \
