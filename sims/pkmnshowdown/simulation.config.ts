@@ -1,27 +1,24 @@
 import {
+  candidateModel,
   createSim,
   defineEvals,
-  modelParticipant,
   resolveSimulation,
   retryActivation,
-  simulationDriver,
 } from "@trunchbull/simulation"
 import type { PokemonBattleSnapshot } from "./src/pokemon.ts"
 
 export default createSim({
   name: "pkmnshowdown",
-  version: "1.0.1",
+  version: "1.0.2",
   systemPrompt:
     "You are competing in a Pokémon Showdown battle. Use your private observations and submit only legal choices.",
   build: {
     script: "build:simulation",
   },
-  driver: simulationDriver({
-    entrypoint: "./dist/pokemon-driver.js",
-  }),
+  driver: "./dist/pokemon-driver.js",
   models: {
-    player1: modelParticipant(),
-    player2: modelParticipant(),
+    player1: candidateModel(),
+    player2: candidateModel(),
   },
   evals: defineEvals([
     {
