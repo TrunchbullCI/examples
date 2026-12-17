@@ -75,19 +75,6 @@
       }
     },
     {
-      "id": "hellaswag",
-      "transformer": "hellaswag/transformers/index.ts",
-      "sources": {
-        "validation": "hellaswag/data/validation.jsonl"
-      },
-      "output": "hellaswag/exports/validation.jsonl",
-      "format": "jsonl",
-      "expectedCaseCount": 10042,
-      "expectedSourceSha256": {
-        "validation": "0aa3b88843990f3f10a97b9575c94d7b71fb2205240ba04ae4884d9e9c992588"
-      }
-    },
-    {
       "id": "medical-ai-failure-atlas",
       "transformer": "medical-ai-failure-atlas/transformers/index.ts",
       "sources": {
