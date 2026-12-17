@@ -1,0 +1,17 @@
+# The runtime dependencies evalplus.evaluate and evalplus.sanitize import,
+# resolved with --exclude-newer at the pinned evalplus commit's date. The
+# provider SDKs evalplus also lists (openai, transformers, anthropic, ...)
+# are only used for generation and are not installed.
+numpy
+psutil
+tqdm
+termcolor
+tree_sitter
+tree-sitter-python
+datasets
+wget
+tempdir
+appdirs
+rich
+fire
+multipledispatch

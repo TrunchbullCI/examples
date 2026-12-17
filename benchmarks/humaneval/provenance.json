@@ -1,0 +1,45 @@
+{
+  "port": {
+    "repository": "https://github.com/TrunchbullCI/examples",
+    "path": "benchmarks/humaneval",
+    "statement": "Unofficial Trunchbull port of HumanEval and HumanEval+. Not maintained by or affiliated with OpenAI or the EvalPlus authors, and not a replacement for either project."
+  },
+  "upstream": {
+    "evalplus": {
+      "url": "https://github.com/evalplus/evalplus",
+      "commit": "26d6d00bb1fd0fa37f39c99d5290da67891d1c5e",
+      "license": "Apache-2.0",
+      "vendoredPath": "grader/upstream",
+      "vendoredFiles": 44,
+      "vendoredTreeSha256": "8642dc586f7d5546f06aa880a174406ffb98ecccbfeede74bb13820926c5fae8",
+      "modified": false,
+      "paper": "https://arxiv.org/abs/2305.01210"
+    },
+    "dataset": {
+      "name": "HumanEvalPlus",
+      "version": "v0.1.10",
+      "url": "https://github.com/evalplus/humanevalplus_release/releases/download/v0.1.10/HumanEvalPlus.jsonl.gz",
+      "sha256": "272720b90ac375502c8ed23cd791c2a93dfb22a911641a494da74a426c09f101",
+      "storage": "Protected object at grader/data/ in a Trunchbull Repository, fetched by tools/prepare.sh; never committed to Git."
+    },
+    "humaneval": {
+      "url": "https://github.com/openai/human-eval",
+      "commit": "b9453e8f1865df0a0057a1383767caa400acfbcf",
+      "license": "MIT",
+      "paper": "https://arxiv.org/abs/2107.03374",
+      "note": "HumanEvalPlus v0.1.10 carries HumanEval's 164 tasks, with EvalPlus's prompt and solution fixes and extended test inputs."
+    }
+  },
+  "grader": {
+    "context": "grader",
+    "committedFiles": 49,
+    "committedTreeSha256": "1126564acc7b45e2ff4a2eda67b5c390f7adc59224876f8105a6688373bf7398",
+    "requirements": "grader/requirements.txt, hashed, resolved with --exclude-newer 2025-10-03"
+  },
+  "cases": {
+    "tasks": 164,
+    "source": "data/prompts.jsonl",
+    "sourceSha256": "765573eda09bd9b771afed6c330cd055a83365383a127a7b8c9d9e7bd743aec0",
+    "generator": "tools/build_prompts.py"
+  }
+}
