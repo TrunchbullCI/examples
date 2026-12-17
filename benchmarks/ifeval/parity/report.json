@@ -1,0 +1,103 @@
+{
+  "command": "parity/run.sh 5",
+  "responses": "input_response_data_gpt4_20231107_145030.jsonl (upstream's GPT-4 responses, key 2785 prompt updated as described in parity.py)",
+  "prompts": 541,
+  "instructions": 834,
+  "grader": {
+    "promptStrict": 0.7707948243992606,
+    "promptLoose": 0.7966728280961183,
+    "instructionStrict": 0.8369304556354916,
+    "instructionLoose": 0.8561151079136691
+  },
+  "upstreamRuns": [
+    {
+      "run": 1,
+      "mismatches": 0,
+      "upstreamRandomDifferences": [
+        {
+          "key": 1122,
+          "instruction": "keywords:letter_frequency",
+          "grader": [true, true],
+          "upstream": [false, false]
+        },
+        {
+          "key": 1129,
+          "instruction": "keywords:letter_frequency",
+          "grader": [true, true],
+          "upstream": [false, true]
+        }
+      ],
+      "upstream": {
+        "promptStrict": 0.767097966728281,
+        "promptLoose": 0.7948243992606284,
+        "instructionStrict": 0.8345323741007195,
+        "instructionLoose": 0.854916067146283
+      }
+    },
+    {
+      "run": 2,
+      "mismatches": 0,
+      "upstreamRandomDifferences": [
+        {
+          "key": 1122,
+          "instruction": "keywords:letter_frequency",
+          "grader": [true, true],
+          "upstream": [false, false]
+        },
+        {
+          "key": 1129,
+          "instruction": "keywords:letter_frequency",
+          "grader": [true, true],
+          "upstream": [true, false]
+        }
+      ],
+      "upstream": {
+        "promptStrict": 0.7689463955637708,
+        "promptLoose": 0.7929759704251387,
+        "instructionStrict": 0.8357314148681055,
+        "instructionLoose": 0.8537170263788969
+      }
+    },
+    {
+      "run": 3,
+      "mismatches": 0,
+      "upstreamRandomDifferences": [],
+      "upstream": {
+        "promptStrict": 0.7707948243992606,
+        "promptLoose": 0.7966728280961183,
+        "instructionStrict": 0.8369304556354916,
+        "instructionLoose": 0.8561151079136691
+      }
+    },
+    {
+      "run": 4,
+      "mismatches": 0,
+      "upstreamRandomDifferences": [
+        {
+          "key": 1122,
+          "instruction": "keywords:letter_frequency",
+          "grader": [true, true],
+          "upstream": [false, true]
+        }
+      ],
+      "upstream": {
+        "promptStrict": 0.7689463955637708,
+        "promptLoose": 0.7966728280961183,
+        "instructionStrict": 0.8357314148681055,
+        "instructionLoose": 0.8561151079136691
+      }
+    },
+    {
+      "run": 5,
+      "mismatches": 0,
+      "upstreamRandomDifferences": [],
+      "upstream": {
+        "promptStrict": 0.7707948243992606,
+        "promptLoose": 0.7966728280961183,
+        "instructionStrict": 0.8369304556354916,
+        "instructionLoose": 0.8561151079136691
+      }
+    }
+  ],
+  "summary": "0 mismatches against every upstream run. The only differences are keys 1122 and 1129 (keywords:letter_frequency with letter '#' and '!'), which upstream replaces with a random letter on each evaluation; two of the five upstream runs agree with the grader on all 834 instructions."
+}

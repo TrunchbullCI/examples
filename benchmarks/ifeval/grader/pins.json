@@ -1,0 +1,10 @@
+{
+  "upstreamRepository": "https://github.com/google-research/google-research",
+  "upstreamPath": "instruction_following_eval",
+  "upstreamCommit": "e6890f85757dd84e27ca6df2dd30651dafad28e0",
+  "expectedPrompts": 541,
+  "punkt": {
+    "url": "https://raw.githubusercontent.com/nltk/nltk_data/1d3c34b4cfd6059986bf4bc604e5929335ab92ff/packages/tokenizers/punkt.zip",
+    "sha256": "51c3078994aeaf650bfc8e028be4fb42b4a0d177d41c012b6a983979653660ec"
+  }
+}
