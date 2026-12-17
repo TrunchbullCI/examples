@@ -1,0 +1,4 @@
+# Dataset files: stored as protected Trunchbull objects in R2; Git holds only
+# pointers. The HumanEvalPlus release file carries the canonical solutions
+# and test inputs the grader runs; tools/prepare.sh fetches it.
+grader/data/

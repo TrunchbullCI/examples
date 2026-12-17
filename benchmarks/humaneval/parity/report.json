@@ -1,0 +1,48 @@
+{
+  "command": "parity/run.sh",
+  "grader": "evalplus 26d6d00, HumanEvalPlus v0.1.10",
+  "canonicalSolutions": {
+    "tasks": 164,
+    "failures": 0,
+    "slowestCheckSeconds": 1.96
+  },
+  "samples": "EvalPlus release v0.1.0 greedy samples, one per task, sanitized by evalplus.sanitize and scored by evalplus.evaluate on the upstream side; sent raw to the grader",
+  "models": [
+    {
+      "model": "gpt-4_temp_0.0",
+      "base": 145,
+      "plus": 132,
+      "mismatches": 0,
+      "slowestCheckSeconds": 5.662
+    },
+    {
+      "model": "gpt-4-1106-preview_temp_0.0",
+      "base": 143,
+      "plus": 136,
+      "mismatches": 0,
+      "slowestCheckSeconds": 9.712
+    },
+    {
+      "model": "chatgpt_temp_0.0",
+      "base": 120,
+      "plus": 106,
+      "mismatches": 0,
+      "slowestCheckSeconds": 6.572
+    },
+    {
+      "model": "code-llama-13b_temp_0.0",
+      "base": 70,
+      "plus": 62,
+      "mismatches": 0,
+      "slowestCheckSeconds": 12.303
+    },
+    {
+      "model": "codegen-2b_temp_0.0",
+      "base": 40,
+      "plus": 35,
+      "mismatches": 0,
+      "slowestCheckSeconds": 4.137
+    }
+  ],
+  "summary": "Grader and upstream agree on base and plus for all 820 samples (5 models x 164 tasks). Measured on an Apple M-series host running the grader image natively; the deadline cases in parity/adversarial.py return in at most 45.1 s."
+}

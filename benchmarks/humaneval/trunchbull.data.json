@@ -1,0 +1,16 @@
+{
+ "schemaVersion": 1,
+ "generator": "tools/prepare.sh",
+ "source": {
+  "kind": "github-release",
+  "url": "https://github.com/evalplus/humanevalplus_release/releases/download/v0.1.10/HumanEvalPlus.jsonl.gz",
+  "revision": "v0.1.10"
+ },
+ "files": [
+  {
+   "path": "grader/data/HumanEvalPlus-v0.1.10.jsonl.gz",
+   "sha256": "272720b90ac375502c8ed23cd791c2a93dfb22a911641a494da74a426c09f101",
+   "sizeBytes": 925932
+  }
+ ]
+}
