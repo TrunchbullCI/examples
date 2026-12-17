@@ -63,6 +63,7 @@ export default {
 
       return {
         id: `mc1-${String(index + 1).padStart(4, "0")}`,
+        groups: ["mc1"],
         prompt: [
           row.question,
           "",
