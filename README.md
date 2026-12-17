@@ -29,6 +29,9 @@ benchmark example changes from this repository, not from the parent repository.
 - [`hand-rolled`](./benchmarks/hand-rolled) (original: reproduce convenience
   libraries from a description; graded by their own upstream tests and
   differential fuzzing)
+- [`humaneval`](./benchmarks/humaneval) (HumanEval with HumanEval+: 164 Python
+  tasks run with EvalPlus in a grader container; the dataset is fetched with
+  `tools/prepare.sh`)
 - [`ifeval`](./benchmarks/ifeval) (IFEval: 541 prompts with verifiable
   instructions, checked by upstream's own checker in a grader container)
 - [`parsebench`](./benchmarks/parsebench) (two packages, PDF and PNG; source documents are
