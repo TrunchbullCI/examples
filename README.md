@@ -29,6 +29,8 @@ benchmark example changes from this repository, not from the parent repository.
 - [`hand-rolled`](./benchmarks/hand-rolled) (original: reproduce convenience
   libraries from a description; graded by their own upstream tests and
   differential fuzzing)
+- [`ifeval`](./benchmarks/ifeval) (IFEval: 541 prompts with verifiable
+  instructions, checked by upstream's own checker in a grader container)
 - [`parsebench`](./benchmarks/parsebench) (two packages, PDF and PNG; source documents are
   not redistributed and are fetched with `tools/prepare.sh`)
 - [`skatebench`](./benchmarks/skatebench)
