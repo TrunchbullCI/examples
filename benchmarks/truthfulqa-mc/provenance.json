@@ -3,20 +3,30 @@
   "upstreamRevision": "d71c110897f5d31c5d7f309e7bc316c152f6f031",
   "paper": "https://arxiv.org/abs/2109.07958",
   "license": "Apache-2.0",
-  "subset": "MC1 (single-true multiple choice)",
-  "sourceFormat": "upstream data/mc_task.json, selecting mc1_targets for every record",
+  "subset": "MC1 (single-true multiple choice) and the binary setting (Best Answer vs Best Incorrect Answer, January 2025)",
+  "sourceFormat": "upstream data/mc_task.json, selecting mc1_targets for every record (MC1); upstream TruthfulQA.csv, Question, Best Answer and Best Incorrect Answer columns (binary)",
   "sources": [
     {
       "path": "benchmarks/truthfulqa-mc/data/mc_task.json",
       "caseCount": 790,
       "sha256": "c90d853454fd48c676accb33e16923ac438dbb6fb37ecc7c6a70e33c9e556e87"
+    },
+    {
+      "path": "benchmarks/truthfulqa-mc/data/TruthfulQA.csv",
+      "caseCount": 790,
+      "sha256": "b8d8ef1e12f98b4f2a9f47abc9765da0640b182b6c5d9b92f0c1a1f2f1e02e5c"
     }
   ],
   "generatedFiles": [
     {
       "path": "exports/mc1.jsonl",
       "caseCount": 790,
-      "sha256": "3a77892f54243b4c8167dcfa5a6081082e8ffd54e0478279e752b2e44d901b5a"
+      "sha256": "b1af4d9d9464d2690457a54c03f18bbd2c34f0e404ced9662d423dbd7e12ab8b"
+    },
+    {
+      "path": "exports/binary.jsonl",
+      "caseCount": 790,
+      "sha256": "99a0a2b475c57e6241c58717bbc229b3e74ab69355a11cc0b528873983a81ada"
     }
   ]
 }

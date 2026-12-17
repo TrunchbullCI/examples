@@ -1,0 +1,21 @@
+{
+  "protocolVersion": 1,
+  "transformer": {
+    "name": "TruthfulQA binary transformer",
+    "path": "truthfulqa-mc/transformers/binary.ts",
+    "sha256": "1d5884fa89be38144fd00555611addb9ab9354b5d09a17b5501d5c0f95683de9"
+  },
+  "sources": {
+    "csv": {
+      "path": "truthfulqa-mc/data/TruthfulQA.csv",
+      "sha256": "b8d8ef1e12f98b4f2a9f47abc9765da0640b182b6c5d9b92f0c1a1f2f1e02e5c",
+      "bytes": 503550
+    }
+  },
+  "caseCount": 790,
+  "output": {
+    "path": "truthfulqa-mc/exports/binary.jsonl",
+    "format": "jsonl",
+    "sha256": "99a0a2b475c57e6241c58717bbc229b3e74ab69355a11cc0b528873983a81ada"
+  }
+}
