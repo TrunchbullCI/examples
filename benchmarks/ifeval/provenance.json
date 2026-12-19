@@ -1,0 +1,64 @@
+{
+  "port": {
+    "repository": "https://github.com/TrunchbullCI/examples",
+    "path": "benchmarks/ifeval",
+    "statement": "Unofficial Trunchbull port of IFEval. Not maintained by or affiliated with Google Research, and not a replacement for the upstream project."
+  },
+  "upstream": {
+    "code": {
+      "url": "https://github.com/google-research/google-research/tree/e6890f85757dd84e27ca6df2dd30651dafad28e0/instruction_following_eval",
+      "commit": "e6890f85757dd84e27ca6df2dd30651dafad28e0",
+      "license": "Apache-2.0",
+      "vendoredPath": "grader/upstream",
+      "vendoredFiles": 9,
+      "vendoredTreeSha256": "5292935af7fc5eb0e1dd74db138291a6c3d3ec17936a29a734c7886b68f6d883",
+      "files": {
+        "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "instruction_following_eval/README.md": "fef3c44408e4b39837af345095ccce7da798853fd60ea94a1de63afa9d3d67b3",
+        "instruction_following_eval/data/input_data.jsonl": "67ffeee0fcb87c317c5b08a2de85557b4a7e96ada6178aa645b4954fe4b53d49",
+        "instruction_following_eval/evaluation_lib.py": "35decc06000718487f44d7deafa6d3f48a8ec0886281edf40162c0265b7d248c",
+        "instruction_following_eval/evaluation_main.py": "e6df07a04d25a0e7134933ba2400c26e0129a243e449c88df55043e583fc4b4a",
+        "instruction_following_eval/instructions.py": "60e086f5342a03ce8e18b64bbcccf86308f523c08aa826707a562150a52f3edf",
+        "instruction_following_eval/instructions_registry.py": "ec92d72c264f6d906978613085db262356174300370a3fffe6fefd5969ce9cfc",
+        "instruction_following_eval/instructions_util.py": "a73797261eee5bf447e279d82a2b700b1bdd3cb1193412dbab1270a85832bc6b",
+        "instruction_following_eval/requirements.txt": "1b1716c9ac21b9cc2bd0d7354ed8f7b6982ccf35598529601a7c08508acec94a"
+      },
+      "modified": false,
+      "omitted": "instructions_test.py, instructions_util_test.py, run.sh and data/input_response_data_gpt4_20231107_145030.jsonl are not in the grader context; the response file is in parity/."
+    },
+    "paper": {
+      "title": "Instruction-Following Evaluation for Large Language Models",
+      "authors": [
+        "Jeffrey Zhou",
+        "Tianjian Lu",
+        "Swaroop Mishra",
+        "Siddhartha Brahma",
+        "Sujoy Basu",
+        "Yi Luan",
+        "Denny Zhou",
+        "Le Hou"
+      ],
+      "url": "https://arxiv.org/abs/2311.07911"
+    }
+  },
+  "grader": {
+    "context": "grader",
+    "committedFiles": 13,
+    "committedTreeSha256": "59a78021797fd53ca7435ce1186995c9305bb7603e9297c86e3f308e738d4909",
+    "punkt": {
+      "url": "https://raw.githubusercontent.com/nltk/nltk_data/1d3c34b4cfd6059986bf4bc604e5929335ab92ff/packages/tokenizers/punkt.zip",
+      "sha256": "51c3078994aeaf650bfc8e028be4fb42b4a0d177d41c012b6a983979653660ec"
+    }
+  },
+  "cases": {
+    "prompts": 541,
+    "instructions": 834,
+    "source": "grader/upstream/instruction_following_eval/data/input_data.jsonl",
+    "sourceSha256": "67ffeee0fcb87c317c5b08a2de85557b4a7e96ada6178aa645b4954fe4b53d49"
+  },
+  "parity": {
+    "responses": "parity/input_response_data_gpt4_20231107_145030.jsonl",
+    "responsesSha256": "0cff1d1469b774e80296bee20ca696894df35f3c6d6539f2c886d67c07599dcb",
+    "report": "parity/report.json"
+  }
+}
