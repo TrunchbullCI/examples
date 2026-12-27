@@ -1,9 +1,9 @@
 export default {
   protocolVersion: 1,
   title: "MIHENK Public Sample",
-  version: "1.0.3",
+  version: "1.0.4",
   description:
-    "The complete 80-case public development split of the bilingual Turkish-English MIHENK reasoning benchmark.",
+    "By Görkem Ergüne. The complete 80-case public development split of the bilingual Turkish-English MIHENK reasoning benchmark.",
   license: "CC-BY-4.0",
   homepage: "https://huggingface.co/datasets/gorkemergune/mihenk-benchmark",
   tags: ["reasoning", "multilingual", "turkish", "bilingual", "ported"],

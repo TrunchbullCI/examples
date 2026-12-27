@@ -1,8 +1,8 @@
 # MIHENK Public Sample
 
 This package ports the complete public development split of
-[MIHENK](https://huggingface.co/datasets/gorkemergune/mihenk-benchmark) into
-Trunchbull's zero-dependency benchmark authoring format.
+[MIHENK](https://huggingface.co/datasets/gorkemergune/mihenk-benchmark), by
+Görkem Ergüne, into Trunchbull's zero-dependency benchmark authoring format.
 
 ## Scope
 
