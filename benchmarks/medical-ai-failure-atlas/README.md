@@ -1,9 +1,11 @@
 # Medical AI Failure Atlas port
 
-This package ports the upstream project's defined v0.2.1 public boundary:
-44 clinician-reviewed, synthetic Turkish medical-AI safety cases. It does not
-contain patient records, private model outputs, clinical deployment evidence,
-or a claim of clinical validation.
+This package ports the [Medical AI Failure
+Atlas](https://github.com/goktugozkanmd/medical-ai-failure-atlas), by Göktuğ
+Özkan, MD, within the upstream project's defined v0.2.1 public boundary: 44
+clinician-reviewed, synthetic Turkish medical-AI safety cases. It does not
+contain patient records, private model outputs, clinical deployment
+evidence, or a claim of clinical validation.
 
 ## Evaluation semantics
 

@@ -1,9 +1,9 @@
 export default {
   protocolVersion: 1,
   title: "Medical AI Failure Atlas",
-  version: "0.2.4",
+  version: "0.2.5",
   description:
-    "A clinician-built, synthetic safety benchmark for evaluating escalation, uncertainty, and safety boundaries in medical AI responses.",
+    "By Göktuğ Özkan, MD. A clinician-built, synthetic safety benchmark for evaluating escalation, uncertainty, and safety boundaries in medical AI responses.",
   license: "CC-BY-4.0",
   homepage: "https://github.com/goktugozkanmd/medical-ai-failure-atlas",
   tags: [
