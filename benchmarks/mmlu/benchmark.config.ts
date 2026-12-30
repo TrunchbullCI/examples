@@ -27,9 +27,9 @@ const label = (subject: string) => {
 export default {
   protocolVersion: 1,
   title: "MMLU",
-  version: "1.0.0",
+  version: "1.1.0",
   description:
-    "Unofficial Trunchbull port of MMLU (Hendrycks et al., ICLR 2021): all 14,042 four-option test questions across 57 subjects, asked zero-shot with upstream's evaluate.py prompt and graded on the answer letter. Upstream ranks the A-D log-probabilities instead; see the README.",
+    "Unofficial Trunchbull port of MMLU (Hendrycks et al., ICLR 2021): all 14,042 four-option test questions across 57 subjects, asked zero-shot with upstream's evaluate.py prompt and graded on the letter the answer chooses. Upstream ranks the A-D log-probabilities instead; see the README.",
   license: "MIT",
   homepage: "https://github.com/hendrycks/test",
   provenance: {

@@ -2,7 +2,7 @@ export default {
   id: "test",
   title: "MMLU test",
   description:
-    "Zero-shot MMLU test question, rendered with upstream's evaluate.py prompt and graded on the final answer letter.",
+    "Zero-shot MMLU test question, rendered with upstream's evaluate.py prompt and graded on the letter the answer chooses.",
   systemPrompt:
     "Answer the multiple-choice question. End with exactly `FINAL ANSWER: <letter>`, where <letter> is A, B, C or D.",
   disclosure: "public_sample",
@@ -15,5 +15,9 @@ export default {
       stem: "../data/test/stem.jsonl",
     },
   },
-  evaluate: { kind: "non_empty" },
+  evaluate: {
+    kind: "custom",
+    evaluatorKey: "evaluators/answer-letter.ts#default",
+    sourcePath: "evaluators/answer-letter.ts",
+  },
 }

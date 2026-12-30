@@ -7,6 +7,8 @@
 // data/test/<category>.jsonl, built verbatim from the upstream CSVs by
 // scripts/build_sources.py, one per upstream category.
 
+import { chosenLetter } from "../evaluators/answer-letter"
+
 type Row = {
   subject: string
   index: number
@@ -153,6 +155,10 @@ export default {
       if (!LETTERS.includes(row.answer)) {
         throw new Error("Invalid answer for " + row.subject + " row " + row.index)
       }
+      const lookalikes = row.choices.filter((choice, position) => {
+        const letter = chosenLetter(choice)
+        return letter !== null && letter !== LETTERS[position]
+      })
       return {
         id: "test-" + row.subject + "-" + String(row.index).padStart(4, "0"),
         groups: [row.subject, CATEGORY[subcategory]],
@@ -161,12 +167,9 @@ export default {
           formatSubject(row.subject) +
           ".\n\n" +
           formatQuestion(row),
-        evaluate: {
-          kind: "answer_bank",
-          answers: ["FINAL ANSWER: " + row.answer],
-          forbiddenAnswers: LETTERS.filter((letter) => letter !== row.answer).map(
-            (letter) => "FINAL ANSWER: " + letter
-          ),
+        data: {
+          answer: row.answer,
+          ...(lookalikes.length > 0 ? { lookalikes } : {}),
         },
       }
     })
