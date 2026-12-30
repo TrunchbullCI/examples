@@ -37,6 +37,7 @@ Files:
   ```
 
 - `transformers/index.ts`: renders the prompts and answer keys.
+- `evaluators/answer-letter.ts`: reads the chosen letter and grades it.
 - `evals/test.ts`: the eval.
 
 ## A trial
@@ -59,16 +60,47 @@ word a leading space. The system prompt is: *"Answer the multiple-choice
 question. End with exactly `FINAL ANSWER: <letter>`, where <letter> is A, B,
 C or D."*
 
-A trial passes when the output contains `FINAL ANSWER: <gold letter>` and none
-of the other three `FINAL ANSWER:` lines (case-insensitive). The score is
-accuracy over questions, micro-averaged, which is the paper's headline
-metric. Every case is in a subject group (57) and in one of upstream's four
-category groups: STEM (3,018 questions), humanities (4,705), social sciences
-(3,077) and other (3,242).
+A trial passes when the output clearly chooses the right letter:
+
+- **`FINAL ANSWER: B` decides.** When the output has a `FINAL ANSWER:` line,
+  only those lines count, and they must all name the same letter.
+- **Without one, a clear letter is enough.** Either the whole output is the
+  letter (`B`, `(B)`, `B.`, `**B**`, `B. Duodenum`), or its first or last line
+  states it (`Answer: B`, `**Answer:** Option B`, `Therefore, the correct
+  answer is B.`). Upper and lower case count the same.
+- **Anything else fails**, even when the reasoning is right: no letter, more
+  than one (`B and D`, `Answer: A, C, D`), two answers that disagree, a letter
+  that appears only in the reasoning, or the text of a choice without its
+  letter.
+
+Only the letter is graded: in `B. Duodenum`, the text after it is not checked.
+Eleven questions have a choice whose text reads as another choice's letter,
+such as `B. F. Skinner` as choice C, or a choice that is just `B`. There, an
+answer that could mean either one fails. A lone letter after `FINAL ANSWER:`
+is always read as the letter.
+
+The rule is in `evaluators/answer-letter.ts`. Run its tests with Node 24 or
+newer:
+
+```sh
+node --test evaluators/answer-letter.test.ts
+```
+
+The score is accuracy over questions, micro-averaged, which is the paper's
+headline metric. Every case is in a subject group (57) and in one of
+upstream's four category groups: STEM (3,018 questions), humanities (4,705),
+social sciences (3,077) and other (3,242).
 
 Case IDs are `test-<subject>-<row>`, where `<row>` is the zero-based row in
 the upstream CSV, padded to four digits. Every case is a public sample,
 because the dataset is public.
+
+## Versions
+
+- **1.1** accepts a clear letter without the `FINAL ANSWER:` line. Applied to
+  770 GPT-OSS 20B answers first graded under 1.0, it moves accuracy from 59.5%
+  to 86.0%, so scores are not comparable with 1.0. The prompts are unchanged.
+- **1.0** accepted only `FINAL ANSWER: <letter>`.
 
 ## Differences from upstream
 
@@ -82,9 +114,9 @@ because the dataset is public.
   Upstream reads the next-token log-probabilities of ` A`, ` B`, ` C` and
   ` D` after `Answer:` and takes the highest. Trunchbull trials return
   generated text only, so the model is asked to end with
-  `FINAL ANSWER: <letter>`. This affects all 14,042 cases. An output without
-  a recognizable final answer fails, whereas upstream always produces a
-  prediction.
+  `FINAL ANSWER: <letter>`. This affects all 14,042 cases. An output that
+  does not clearly choose one letter fails, whereas upstream always produces
+  a prediction.
 - **A system prompt is added** to ask for that final answer. Upstream has
   none.
 - **Literal `None` options are kept.** 10 test questions have an option
